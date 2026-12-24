@@ -1,21 +1,24 @@
+// src/state.js — прогресс и обратная связь в localStorage (без бэкенда).
+// Ключ watched: id видео (карточка-ролик) или id#N (карточка-клип).
+// completed — пессиматор для ротации; liked / quizDone / fullWatched — для родителя;
+// points — очки факультета (геймификация).
+
 const STORAGE_KEY = 'physicsVideosProgress';
 const PROFILE_KEY = 'currentProfileId';
+
+export const POINTS = { completed: 5, liked: 10, quiz: 10 };
 
 function nowISO() {
   return new Date().toISOString();
 }
 
-/**
- * Load progress from localStorage. Returns { profiles: {} } on miss or corruption.
- */
+/** Load progress from localStorage. Returns { profiles: {} } on miss or corruption. */
 export function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (parsed && typeof parsed === 'object' && parsed.profiles) {
-        return parsed;
-      }
+      if (parsed && typeof parsed === 'object' && parsed.profiles) return parsed;
     }
   } catch (e) {
     // corrupt data — reset
@@ -23,136 +26,106 @@ export function loadProgress() {
   return { profiles: {} };
 }
 
-/**
- * Serialise and write progress to localStorage.
- */
 export function saveProgress(progress) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  } catch (e) {
+    // localStorage может быть недоступен (private mode) — не роняем приложение
+  }
 }
 
-/**
- * Ensure a profile entry exists and return it.
- */
+/** Профиль в прогрессе (создаёт при отсутствии). */
 export function getProfileProgress(progress, profileId) {
-  if (!progress.profiles[profileId]) {
-    progress.profiles[profileId] = { watched: {} };
-  }
-  return progress.profiles[profileId];
+  if (!progress.profiles) progress.profiles = {};
+  if (!progress.profiles[profileId]) progress.profiles[profileId] = { watched: {} };
+  const prof = progress.profiles[profileId];
+  if (!prof.watched) prof.watched = {};
+  return prof;
 }
 
-/**
- * Increment viewCount and update lastWatchedAt.
- * Creates the entry if it doesn't exist.
- */
-export function recordView(progress, profileId, videoId) {
-  const prof = getProfileProgress(progress, profileId);
-  if (!prof.watched[videoId]) {
+function ensureEntry(prof, key) {
+  if (!prof.watched[key]) {
     // Полная форма записи с рождения — соответствует progress.schema.json
-    prof.watched[videoId] = { viewCount: 0, completed: false, lastWatchedAt: nowISO(), rating: null };
+    prof.watched[key] = { viewCount: 0, completed: false, lastWatchedAt: nowISO(), rating: null };
   }
-  const entry = prof.watched[videoId];
-  entry.viewCount = (entry.viewCount || 0) + 1;
-  entry.lastWatchedAt = nowISO();
-  return progress;
+  return prof.watched[key];
 }
 
-/**
- * Mark a video as completed (does NOT reset viewCount).
- */
-export function markCompleted(progress, profileId, videoId) {
+/** Отметить показ карточки: viewCount++, lastWatchedAt = now. */
+export function recordView(progress, profileId, key) {
   const prof = getProfileProgress(progress, profileId);
-  if (!prof.watched[videoId]) {
-    // Полная форма записи с рождения — соответствует progress.schema.json
-    prof.watched[videoId] = { viewCount: 0, completed: false, lastWatchedAt: nowISO(), rating: null };
-  }
-  const entry = prof.watched[videoId];
-  entry.completed = true;
-  entry.lastWatchedAt = nowISO();
-  return progress;
+  const e = ensureEntry(prof, key);
+  e.viewCount = (e.viewCount || 0) + 1;
+  e.lastWatchedAt = nowISO();
+  return e;
 }
 
-/**
- * Get / set the active profile id (persisted to localStorage).
- */
+/** Досмотрел карточку (≥90%): +5 очков один раз. Возвращает начисленное (0 если уже было). */
+export function markCompleted(progress, profileId, key) {
+  const prof = getProfileProgress(progress, profileId);
+  const e = ensureEntry(prof, key);
+  if (e.completed) return 0;
+  e.completed = true;
+  e.lastWatchedAt = nowISO();
+  return addPoints(progress, profileId, POINTS.completed);
+}
+
+/** Досмотрел полный ролик (≥90% длительности) — для родителя, без очков. */
+export function markFullWatched(progress, profileId, key) {
+  const prof = getProfileProgress(progress, profileId);
+  const e = ensureEntry(prof, key);
+  e.fullWatched = true;
+  return e;
+}
+
+/** Ответ на вопрос квиза отмечен: +10 очков один раз. */
+export function markQuizDone(progress, profileId, key) {
+  const prof = getProfileProgress(progress, profileId);
+  const e = ensureEntry(prof, key);
+  if (e.quizDone) return 0;
+  e.quizDone = true;
+  return addPoints(progress, profileId, POINTS.quiz);
+}
+
+/** «Волшебно» / «Не зашло»: liked = true|false; +10 очков за первое «Волшебно». */
+export function setLiked(progress, profileId, key, value) {
+  const prof = getProfileProgress(progress, profileId);
+  const e = ensureEntry(prof, key);
+  e.liked = !!value;
+  let added = 0;
+  if (value && !e.likeBonus) {
+    e.likeBonus = true;
+    added = addPoints(progress, profileId, POINTS.liked);
+  }
+  return added;
+}
+
+export function addPoints(progress, profileId, n) {
+  const prof = getProfileProgress(progress, profileId);
+  prof.points = (prof.points || 0) + n;
+  return n;
+}
+
+export function getPoints(progress, profileId) {
+  const prof = progress.profiles && progress.profiles[profileId];
+  return prof && Number.isFinite(prof.points) ? prof.points : 0;
+}
+
+export function getEntry(progress, profileId, key) {
+  const prof = progress.profiles && progress.profiles[profileId];
+  return prof && prof.watched ? prof.watched[key] || null : null;
+}
+
+export function isCompleted(progress, profileId, key) {
+  const e = getEntry(progress, profileId, key);
+  return !!(e && e.completed);
+}
+
+/** Активный профиль (persisted). */
 export function getCurrentProfileId() {
-  return localStorage.getItem(PROFILE_KEY);
+  try { return localStorage.getItem(PROFILE_KEY); } catch (e) { return null; }
 }
 
 export function setCurrentProfileId(id) {
-  localStorage.setItem(PROFILE_KEY, id);
-}
-
-/**
- * Pure function: apply seed videos if the profile hasn't been seeded
- * with this seedVersion yet. Does NOT call saveProgress.
- *
- * @param {object} progress
- * @param {string} profileId
- * @param {string[]} videoIds
- * @param {number} seedVersion
- * @param {string} seedDate - ISO date string
- * @returns {object} updated progress
- */
-export function applySeed(progress, profileId, videoIds, seedVersion, seedDate) {
-  const prof = getProfileProgress(progress, profileId);
-  if (prof.seeded >= seedVersion) {
-    return progress; // already seeded with this or newer version
-  }
-  for (const videoId of videoIds) {
-    prof.watched[videoId] = {
-      completed: true,
-      viewCount: 1,
-      lastWatchedAt: seedDate,
-      rating: null,
-    };
-  }
-  prof.seeded = seedVersion;
-  return progress;
-}
-
-/**
- * Check if a specific video is completed for a profile.
- */
-export function isCompleted(progress, profileId, videoId) {
-  const prof = progress.profiles[profileId];
-  if (!prof || !prof.watched) return false;
-  const entry = prof.watched[videoId];
-  return entry ? !!entry.completed : false;
-}
-
-/**
- * Check whether the profile has at least one unlocked + unwatched video.
- */
-export function hasUnwatched(videos, unlockedIndices, progress, profileId) {
-  const prof = progress.profiles[profileId];
-  const watched = (prof && prof.watched) || {};
-  return unlockedIndices.some(i => {
-    const v = videos[i];
-    return v && !(watched[v.id] && watched[v.id].completed);
-  });
-}
-
-/**
- * Choose the next video to play:
- * - If there are unlocked unwatched videos → last one in unlockedIndices order
- * - If all unlocked are watched → first unlocked (repeat), flagged isRepeat: true
- * - If nothing unlocked → null
- */
-export function pickNextVideo(videos, unlockedIndices, progress, profileId) {
-  if (!unlockedIndices || unlockedIndices.length === 0) return null;
-
-  const prof = progress.profiles[profileId];
-  const watched = (prof && prof.watched) || {};
-
-  const unwatched = unlockedIndices.filter(i => {
-    const v = videos[i];
-    return v && !(watched[v.id] && watched[v.id].completed);
-  });
-
-  if (unwatched.length > 0) {
-    return { index: unwatched[unwatched.length - 1], isRepeat: false };
-  }
-
-  // All unlocked watched → repeat first unlocked
-  return { index: unlockedIndices[0], isRepeat: true };
+  try { localStorage.setItem(PROFILE_KEY, id); } catch (e) { /* noop */ }
 }

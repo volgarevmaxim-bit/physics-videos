@@ -9,8 +9,10 @@
       "items": {
         "type": "object",
         "properties": {
-          "id":   { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$" },
-          "name": { "type": "string", "minLength": 1 }
+          "id":        { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$" },
+          "name":      { "type": "string", "minLength": 1 },
+          "maxAgeMin": { "type": "integer", "minimum": 3, "maximum": 18 },
+          "house":     { "type": "string", "enum": ["gryffindor", "slytherin", "ravenclaw", "hufflepuff"] }
         },
         "required": ["id", "name"],
         "additionalProperties": false

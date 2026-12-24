@@ -5,42 +5,60 @@
 ```
 physics-videos/
 ├── index.html, assets/app.js    # артефакты Vite — деплой Pages (коммитятся)
-├── src/                          # ИСТОЧНИКИ: index.html, main.js, scheduler.js, quiz.js, state.js, seed.js
-├── data/                         # videos.json, config.json, profiles.json, available.json
-├── schemas/                      # 5 JSON Schema (draft 2020-12): available, config, profiles, progress, videos
-├── scripts/                      # update-available.mjs (+ .test.mjs, 10 тестов), validate-data.mjs
-├── .github/workflows/            # update-available.yml — ежедневно 00:05 UTC: validate → генерация available.json → автокоммит
-├── docs/                         # этот файл + DECISIONS.md
-└── package.json, vite.config.js, CHANGELOG.md, README.md
+├── src/                          # ИСТОЧНИКИ
+│   ├── index.html                # разметка + CSS (лента: сцена + панель + гейт профиля + тост)
+│   ├── main.js                   # точка входа: карточка, состояния, кнопки, профили, тост
+│   ├── core.js                   # ЧИСТАЯ логика (без DOM): normalizeVideo, cardKey, cardsFromVideos,
+│   │                             #   buildEmbedUrl, shouldStopAt, watchedRatio, buildFeed, diversifyByTopic
+│   ├── player.js                 # адаптер Rutube embed (postMessage: ready/currentTime/changeState/rollState)
+│   ├── state.js                  # прогресс в localStorage: completed/liked/quizDone/fullWatched/points
+│   └── quiz.js                   # <details> «Обсудить» + кнопка «Ответил»
+├── data/
+│   ├── videos.json               # пул 346 (GetAClass): id, provider, title, source, duration, poster,
+│   │                             #   rank, age_min, topics, questions?, clips[]
+│   ├── config.json               # { topShuffleN: 12 } — размер перемешиваемой верхушки ленты
+│   └── profiles.json             # me (без фильтра) / son (maxAgeMin 9, house gryffindor)
+├── schemas/                      # 4 JSON Schema (draft 2020-12): videos, config, profiles, progress
+├── scripts/
+│   ├── validate-data.mjs         # ajv-валидация + инварианты клипов и уникальность id
+│   ├── import-videos.mjs         # ranked №17 + Rutube канал → data/videos.json (+ CLI: --dry, --ranked, --out)
+│   └── unit.test.mjs             # 22 теста (node --test): core, state, CSV/нормализация
+├── docs/                         # PROJECT_MAP.md, DECISIONS.md, ТЗ_лента_v2.md, ТЗ_лента_разбор.md
+└── package.json, vite.config.js, CHANGELOG.md, README.md, AGENTS.md
 ```
 
 ## Модули src/
 
-- **main.js** — точка входа, монтирование
-- **scheduler.js** — расписание поверх available.json
-- **quiz.js** — рендер вопросов
-- **state.js** — профили и прогресс в localStorage (ключ `physicsVideosProgress`, активный профиль `currentProfileId`)
-- **seed.js** — сиды профилей, маркер `seeded >= SEED_VERSION` (сравнение нестрогое, чтобы повторно применять сиды при росте версии)
+- **core.js** — вся проверяемая без браузера логика. `buildFeed(videos, progress, {profileId, maxAgeMin, today, topShuffleN})`
+  → массив карточек `{key, video, clip, clipIndex}`.
+- **player.js** — `createRutubeAdapter(iframe)`: `load(video,{startSec})` (промис по `player:ready`, таймаут 15 с),
+  `play/pause/seekTo/unmute/mute/clear/destroy`, события `ready|time|state|ended|ad|error`. Один экземпляр на ленту.
+- **state.js** — `loadProgress/saveProgress`, `recordView`, `markCompleted` (+5), `setLiked` (+10 один раз; `likeBonus`),
+  `markQuizDone` (+10), `markFullWatched`, `getPoints`, `getEntry`. Ключ watched = `id` или `id#N`.
+- **main.js** — конечный автомат карточки: `idle → loading → playing → ended | error`; кнопки «Коротко/Целиком»,
+  «Дальше», «✨ Волшебно / 🌫 Не зашло»; fallback-таймер (если `player:currentTime` не приходит); тосты.
+- **quiz.js** — вопросы опционально, ничего не блокируют.
 
-## Данные data/
+## Поток данных
 
-- **videos.json** — пул (rutube 32-hex id, title, duration сек, questions)
-- **config.json** — startDate и пороги
-- **profiles.json** — профили
-- **available.json** — ГЕНЕРИРУЕТСЯ Action'ом ежедневно, руками не править
+`GetAClassVideo/output/stage3_ranked.csv` + Rutube канал 36605448 → `npm run import` → `data/videos.json` →
+`npm run validate` → commit/push → Pages. Клипы дописываются в `clips[]` (вручную/по субтитрам/VLM после проверки).
 
-## Пайплайн контента
+## Прогресс (localStorage `physicsVideosProgress`)
 
-№17 GetAClassVideo (ранжир output/stage3_ranked.csv) → следующие N из ранжира → data/videos.json → npm run validate → commit/push. API-поиск — только проверка конкретного видео; поиск новых видео — без специального указания пользователя (см. AGENTS.md).
-
-## Релиз
-
-build → commit (артефакты+исходники) → bump package.json/CHANGELOG → тег → push --tags. Пуш main = деплой.
+```json
+{ "profiles": { "son": { "watched": { "<id>#0": { "viewCount": 1, "completed": true, "lastWatchedAt": "…",
+  "rating": null, "liked": true, "likeBonus": true, "quizDone": true } }, "points": 25 } } }
+```
 
 ## Питфоллы
 
-1) Pages-автотриггер на пуш иногда молчит → пустой коммит `git commit --allow-empty -m "Trigger Pages rebuild" && git push`, проверка GET /repos/…/pages/builds.
-2) CDN кэширует assets/app.js 10 минут (Cache-Control: max-age=600), query-param игнорируется — после деплоя проверять с `curl -H "Cache-Control: no-cache"`.
+1) Pages-автотриггер на пуш иногда молчит → пустой коммит `git commit --allow-empty -m "Trigger Pages rebuild" && git push`,
+   проверка GET /repos/…/pages/builds.
+2) CDN кэширует assets/app.js 10 минут (Cache-Control: max-age=600), query-param игнорируется — после деплоя проверять
+   с `curl -H "Cache-Control: no-cache"`.
 3) Git-токен — GITHUB_TOKEN в dotenv-профиле Hermes (~/.hermes/.env); в чат не печатать, в remote URL не оставлять.
-4) `node --test scripts/` каталогом падает на Windows — запускать явный файл.
+4) `node --test scripts/` каталогом падает на Windows — запускать явный файл (scripts/unit.test.mjs).
 5) Пуш main = деплой: коммит документации тоже триггерит Pages — это нормально.
+6) Rutube-плеер шлёт сообщения только после `player:ready`; команды до ready игнорируются (адаптер копит очередь).
+7) На localhost Rutube-поток может не стартовать (куки/сеть) — проверять плеер на github.io, а не на localhost.

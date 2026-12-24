@@ -1,6 +1,6 @@
 {
   "name": "physics-videos",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "validate": "node scripts/validate-data.mjs",
-    "test": "node --test scripts/update-available.test.mjs"
+    "test": "node --test scripts/unit.test.mjs",
+    "import": "node scripts/import-videos.mjs"
   },
   "devDependencies": {
     "ajv": "^8.20.0",

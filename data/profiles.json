@@ -2,6 +2,6 @@
   "version": 1,
   "profiles": [
     { "id": "me", "name": "Я" },
-    { "id": "son", "name": "Сын" }
+    { "id": "son", "name": "Сын", "maxAgeMin": 9, "house": "gryffindor" }
   ]
 }

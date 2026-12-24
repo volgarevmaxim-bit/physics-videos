@@ -1,226 +1,541 @@
-import { loadIndex, isUnlocked, buildEmbedUrl } from './scheduler.js';
+// src/main.js — лента physics-videos: одна карточка на экран, старт по тапу,
+// «Коротко / Целиком», кнопка «Дальше», обратная связь и очки в стиле Гарри Поттера.
+
+import { normalizeVideo, buildFeed, shouldStopAt, watchedRatio } from './core.js';
+import { createRutubeAdapter } from './player.js';
 import { renderQuestions } from './quiz.js';
-import {
-  loadProgress, saveProgress, getProfileProgress,
-  recordView, markCompleted, isCompleted,
-  getCurrentProfileId, setCurrentProfileId, pickNextVideo, applySeed,
-} from './state.js';
-import { SEED_VERSION, SEED_VIDEOS, SEED_DATE } from './seed.js';
+import * as st from './state.js';
+
+// ---------- Тема (Гарри Поттер) ----------
+
+const HOUSES = {
+  gryffindor: { name: 'Гриффиндор', gen: 'Гриффиндора', dat: 'Гриффиндору', animal: '🦁' },
+  slytherin:  { name: 'Слизерин',  gen: 'Слизерина',  dat: 'Слизерину',  animal: '🐍' },
+  ravenclaw:  { name: 'Когтевран', gen: 'Когтеврана', dat: 'Когтеврану', animal: '🦅' },
+  hufflepuff: { name: 'Пуффендуй', gen: 'Пуффендуя',  dat: 'Пуффендую',  animal: '🦡' },
+};
+
+const LIKE_PHRASES = [
+  '✨ Волшебно!',
+  '🪄 Магия в чистом виде!',
+  '🦉 Сова доставила одобрение',
+  '🏰 10 очков {DAT}!',
+  '⚡ Мистер Поттер одобряет',
+  '🧙 Чистая магия!',
+  '🗺 Шалость удалась!',
+  '🧔 Мерлинова борода, это круто!',
+];
+const DISLIKE_PHRASE = '🦉 Сова улетела. Ничего, дальше!';
+
+// ---------- DOM ----------
+
+const $ = (id) => document.getElementById(id);
+const gateEl = $('profileGate');
+const cardsEl = $('profileCards');
+const appEl = $('app');
+const videoBox = $('videoBox');
+const posterEl = $('poster');
+const playerEl = $('player');
+const sourceEl = $('source');
+const pointsEl = $('points');
+const titleEl = $('title');
+const subtitleEl = $('subtitle');
+const statusEl = $('status');
+const controlsEl = $('controls');
+const questionsEl = $('questions');
+const progressInfoEl = $('progressInfo');
+const switchBtn = $('switchProfile');
+const toastEl = $('toast');
+
+// ---------- Состояние ----------
 
 let videos = [];
-let unlockedIndices = [];
-let profilesData = [];
-let currentProgress = {};
-let currentProfileId = null;
+let config = { topShuffleN: 12 };
+let profiles = [];
+let profile = null;
+let progress = { profiles: {} };
+let feed = [];
+let index = 0;
+let round = 0;
 
-// Watcher state
-let watcherTimer = null;
-let watcherAccumulated = 0;
-let watcherDuration = 0;
-let watcherTargetIndex = -1; // which video the watcher is tracking
+let card = null;       // текущая карточка ленты (или null)
+let phase = 'idle';    // idle | loading | playing | ended | error
+let mode = 'full';     // short | full
+let startSec = 0;      // с какой секунды начали (для строки прогресса)
+let adapter = null;
+let adActive = false;
+let pausedByUser = false;
+let playbackStarted = false;   // плеер реально начал играть (state playing / первое событие времени)
+let buffering = false;
+let retryTimer = null;
+let lastTime = 0;
+let lastTimeEventAt = 0;
+let estTime = 0;
+let completedMarked = false;
+let fullMarked = false;
+let ticker = null;
+let toastTimer = null;
 
-const playerEl = document.getElementById('player');
-const selectEl = document.getElementById('videoSelect');
-const listEl = document.getElementById('videoList');
-const questionsEl = document.getElementById('questionsPanel');
-const profileGateEl = document.getElementById('profileGate');
-const profileCardsEl = document.getElementById('profileCards');
-const switchProfileBtnEl = document.getElementById('switchProfileBtn');
+// ---------- Утилиты ----------
 
-// ---------- Labels ----------
-
-// Подписи видео в списке: не длиннее двух слов, лишнее отбрасывается.
-// Служебные слова (союзы/предлоги) не считаются: «Плавление и отвердевание…» → «Плавление отвердевание».
-const STOPWORDS = new Set(['и', 'в', 'во', 'с', 'со', 'к', 'о', 'об', 'на', 'из', 'за', 'по', 'до', 'у', 'не']);
-
-function shortTitle(title) {
-  const words = String(title).trim().split(/\s+/);
-  const picked = [];
-  for (const w of words) {
-    if (picked.length > 0 && STOPWORDS.has(w.toLowerCase())) continue;
-    picked.push(w);
-    if (picked.length === 2) break;
-  }
-  return picked.join(' ');
+function fmt(sec) {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
-// ---------- Watcher ----------
-
-function clearWatcher() {
-  if (watcherTimer) {
-    clearInterval(watcherTimer);
-    watcherTimer = null;
-  }
-  watcherAccumulated = 0;
-  watcherTargetIndex = -1;
+function todayStr() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-function startWatcher(index) {
-  clearWatcher();
-  const v = videos[index];
-  if (!v) return;
+function house() {
+  return HOUSES[profile && profile.house] || HOUSES.gryffindor;
+}
 
-  // Don't track already-completed videos
-  if (isCompleted(currentProgress, currentProfileId, v.id)) return;
+function saveNow() {
+  st.saveProgress(progress);
+}
 
-  watcherTargetIndex = index;
-  watcherDuration = v.duration;
-  watcherAccumulated = 0;
+function showToast(text) {
+  toastEl.textContent = text;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2300);
+}
 
-  watcherTimer = setInterval(() => {
-    if (document.visibilityState !== 'visible') return;
-    watcherAccumulated++;
-    if (watcherAccumulated >= watcherDuration * 0.9) {
-      clearWatcher();
-      markCompleted(currentProgress, currentProfileId, v.id);
-      saveProgress(currentProgress);
-      renderVideoItems(); // refresh "уже смотрели" markers
-    }
+function makeButton(label, cls, onClick) {
+  const b = document.createElement('button');
+  if (cls) b.className = cls;
+  b.textContent = label;
+  b.addEventListener('click', onClick);
+  return b;
+}
+
+// ---------- Плеер ----------
+
+function getAdapter() {
+  if (adapter) return adapter;
+  adapter = createRutubeAdapter(playerEl);
+  adapter.on('ready', onReady);
+  adapter.on('time', onTimeEvent);
+  adapter.on('state', onState);
+  adapter.on('ended', onEnded);
+  adapter.on('ad', onAd);
+  adapter.on('error', onError);
+  return adapter;
+}
+
+function stopPlayback() {
+  stopTicker();
+  clearTimeout(retryTimer);
+  if (adapter) adapter.clear();
+  adActive = false;
+  pausedByUser = false;
+  playbackStarted = false;
+  buffering = false;
+  lastTimeEventAt = 0;
+  estTime = 0;
+  lastTime = 0;
+}
+
+function startTicker() {
+  stopTicker();
+  ticker = setInterval(() => {
+    if (phase !== 'playing' || adActive || pausedByUser || buffering || !playbackStarted) return;
+    if (Date.now() - lastTimeEventAt <= 2500) return; // события времени приходят регулярно — таймер не нужен
+    estTime += 1;
+    handleTime(estTime, false);
   }, 1000);
 }
 
-// ---------- Rendering ----------
+function stopTicker() {
+  if (ticker) { clearInterval(ticker); ticker = null; }
+}
 
-function renderVideoItems() {
-  listEl.innerHTML = '';
+function onReady() { /* load() резолвится сам; ready нужен адаптеру для очереди команд */ }
 
-  videos.forEach((v, i) => {
-    const unlocked = isUnlocked(unlockedIndices, i);
-    const completed = isCompleted(currentProgress, currentProfileId, v.id);
+function onTimeEvent(t) {
+  lastTimeEventAt = Date.now();
+  estTime = t;
+  handleTime(t, true);
+}
 
-    const item = document.createElement('div');
-    let cls = 'video-item';
-    if (!unlocked) cls += ' locked';
-    if (unlocked && completed) cls += ' rewatch';
-    item.className = cls;
+function onState(state) {
+  if (state === 'paused') pausedByUser = true;
+  if (state === 'playing') { pausedByUser = false; playbackStarted = true; buffering = false; }
+  if (state === 'buffering') buffering = true;
+  if (state === 'seeking') buffering = true;
+  if (state === 'playing' && phase === 'playing') { renderStatus(); }
+}
 
-    let text = unlocked ? shortTitle(v.title) : `🔒 ${shortTitle(v.title)}`;
-    if (unlocked && completed) text += ' · уже смотрели';
-    item.textContent = text;
+function onEnded() {
+  if (phase !== 'playing' && phase !== 'loading') return;
+  if (phase === 'loading') return; // ready не пришёл — обработает таймаут/ошибка
+  checkProgress(Math.max(lastTime, mode === 'short' && card.clip ? card.clip.end : card.video.duration));
+  finish('ended');
+}
 
-    if (unlocked) {
-      item.addEventListener('click', () => playVideo(i));
+function onAd(isAd) {
+  adActive = !!isAd;
+  if (phase === 'playing' || phase === 'loading') renderStatus();
+}
+
+function onError() {
+  if (phase === 'idle') return;
+  finish('error');
+}
+
+function handleTime(t, fromEvent) {
+  if (fromEvent) playbackStarted = true;
+  lastTime = t;
+  if (phase !== 'playing') return;
+  if (adActive) { renderStatus(); return; } // время рекламы не считаем
+  renderStatus();
+  checkProgress(t);
+  if (shouldStopAt(card.clip, mode, t)) {
+    adapter.pause();
+    finish('ended');
+  }
+}
+
+function checkProgress(t) {
+  if (!card) return;
+  if (!completedMarked && watchedRatio(card, t) >= 0.9) {
+    completedMarked = true;
+    const added = st.markCompleted(progress, profile.id, card.key);
+    if (added) {
+      saveNow();
+      renderPoints();
+      showToast(`${house().animal} +${added} очков ${house().gen}`);
     }
-    listEl.appendChild(item);
-  });
-
-  // Keep select in sync
-  selectEl.innerHTML = '';
-  videos.forEach((v, i) => {
-    const unlocked = isUnlocked(unlockedIndices, i);
-    const completed = isCompleted(currentProgress, currentProfileId, v.id);
-    const opt = document.createElement('option');
-    opt.value = i;
-    let text = unlocked ? shortTitle(v.title) : `🔒 ${shortTitle(v.title)}`;
-    if (unlocked && completed) text += ' · уже смотрели';
-    opt.textContent = text;
-    opt.disabled = !unlocked;
-    selectEl.appendChild(opt);
-  });
-}
-
-function playVideo(index) {
-  if (!isUnlocked(unlockedIndices, index)) return;
-
-  clearWatcher();
-  const v = videos[index];
-
-  playerEl.src = buildEmbedUrl(v);
-  selectEl.value = index;
-  document.querySelectorAll('.video-item').forEach((el, i) => {
-    el.classList.toggle('active', i === index);
-  });
-  renderQuestions(questionsEl, v);
-
-  // Record view & persist
-  recordView(currentProgress, currentProfileId, v.id);
-  saveProgress(currentProgress);
-
-  // Start completion-tracking timer (ignores already-completed videos)
-  startWatcher(index);
-}
-
-function render() {
-  renderVideoItems();
-
-  const next = pickNextVideo(videos, unlockedIndices, currentProgress, currentProfileId);
-  if (next) {
-    playVideo(next.index);
-  } else {
-    questionsEl.innerHTML = '<div class="lock-note">Новое видео появится совсем скоро 🙂</div>';
+  }
+  if (card.clip && mode === 'full' && !fullMarked && t >= 0.9 * (card.video.duration || 0)) {
+    fullMarked = true;
+    st.markFullWatched(progress, profile.id, card.key);
+    saveNow();
   }
 }
 
-selectEl.addEventListener('change', () => playVideo(Number(selectEl.value)));
-switchProfileBtnEl.addEventListener('click', () => showProfileGate());
-
-// ---------- Profile gate ----------
-
-function showProfileGate() {
-  clearWatcher();
-  profileGateEl.classList.add('visible');
-  switchProfileBtnEl.style.display = 'none';
+function finish(p) {
+  phase = p;
+  renderStatus();
+  renderControls();
 }
 
-function hideProfileGate() {
-  profileGateEl.classList.remove('visible');
-  switchProfileBtnEl.style.display = ''; // flex из CSS-класса .hamburger-btn
+// ---------- Карточка ----------
+
+function showCard() {
+  stopPlayback();
+  card = feed.length ? feed[index % feed.length] : null;
+  phase = 'idle';
+  completedMarked = false;
+  fullMarked = false;
+  if (!card) {
+    sourceEl.textContent = ''; titleEl.textContent = 'Пока нет видео';
+    subtitleEl.textContent = ''; statusEl.textContent = '';
+    controlsEl.innerHTML = ''; questionsEl.hidden = true;
+    pointsEl.textContent = '';
+    return;
+  }
+  mode = card.clip ? 'short' : 'full';
+  renderCard();
 }
 
-async function selectProfile(id) {
-  setCurrentProfileId(id);
-  currentProfileId = id;
-  hideProfileGate();
-  await initApp();
+function renderCard() {
+  const v = card.video;
+  const entry = st.getEntry(progress, profile.id, card.key);
+
+  videoBox.classList.add('idle');
+  videoBox.classList.remove('playing');
+  if (v.poster) {
+    posterEl.src = v.poster;
+    posterEl.style.display = '';
+  } else {
+    posterEl.removeAttribute('src');
+    posterEl.style.display = 'none';
+  }
+  posterEl.alt = v.title;
+
+  sourceEl.textContent = v.source;
+
+  const parts = [];
+  if (card.clip && card.clip.title) parts.push(card.clip.title);
+  parts.push(card.clip
+    ? `${fmt(card.clip.end - card.clip.start)} из ${fmt(v.duration)}`
+    : fmt(v.duration));
+  if (entry && entry.completed) parts.push('уже смотрели');
+  subtitleEl.textContent = parts.join(' · ');
+  titleEl.textContent = v.title;
+  progressInfoEl.textContent = round > 0 ? 'по второму кругу' : '';
+
+  renderQuestions(questionsEl, v, {
+    quizDone: !!(entry && entry.quizDone),
+    onAnswer: onQuizAnswer,
+  });
+  renderPoints();
+  renderStatus();
+  renderControls();
 }
 
-async function initApp() {
-  currentProgress = loadProgress();
-
-  // Apply seeds (safe to call every start — applySeed checks the marker)
-  applySeed(currentProgress, 'son', SEED_VIDEOS, SEED_VERSION, SEED_DATE);
-  saveProgress(currentProgress);
-
-  const result = await loadIndex();
-  videos = result.videos;
-  unlockedIndices = result.unlockedIndices;
-  render();
+function renderPoints() {
+  const h = house();
+  pointsEl.textContent = `${h.animal} Очки ${h.gen}: ${st.getPoints(progress, profile.id)}`;
 }
 
-// ---------- Startup ----------
+function totalForStatus() {
+  if (mode === 'short' && card.clip) return card.clip.end - startSec;
+  return (card.video.duration || 0) - startSec;
+}
 
-async function startUp() {
+function renderStatus() {
+  if (!card) { statusEl.textContent = ''; return; }
+  if (adActive && (phase === 'playing' || phase === 'loading')) { statusEl.textContent = 'реклама…'; return; }
+  switch (phase) {
+    case 'idle':
+      statusEl.textContent = card.clip
+        ? 'Коротко — самое интересное'
+        : '';
+      break;
+    case 'loading':
+      statusEl.textContent = 'Загружаем…';
+      break;
+    case 'playing':
+      if (!playbackStarted) statusEl.textContent = 'Загружаем видео…';
+      else statusEl.textContent = `${mode === 'short' ? 'Коротко' : 'Целиком'} · ${fmt(Math.max(0, lastTime - startSec))} / ${fmt(totalForStatus())}`;
+      break;
+    case 'ended':
+      statusEl.textContent = mode === 'short' ? 'Клип закончился' : 'Ролик закончился';
+      break;
+    case 'error':
+      statusEl.textContent = 'Не получилось загрузить 😕';
+      break;
+    default:
+      statusEl.textContent = '';
+  }
+}
+
+function likeRow() {
+  const entry = st.getEntry(progress, profile.id, card.key);
+  const liked = entry ? entry.liked : null;
+  const row = document.createElement('div');
+  row.className = 'row';
+  row.append(
+    makeButton('✨ Волшебно', liked === true ? 'selected' : '', () => onLike(true)),
+    makeButton('🌫 Не зашло', liked === false ? 'selected' : '', () => onLike(false)),
+  );
+  return row;
+}
+
+function renderControls() {
+  controlsEl.innerHTML = '';
+  if (!card) return;
+  const v = card.video;
+  const clipLen = card.clip ? card.clip.end - card.clip.start : 0;
+
+  if (phase === 'idle') {
+    if (card.clip) {
+      controlsEl.append(makeButton(`▶ Коротко · ${fmt(clipLen)}`, 'primary', () => startPlayback('short')));
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.append(makeButton(`Целиком · ${fmt(v.duration)}`, 'secondary', () => startPlayback('full')));
+      controlsEl.append(row);
+    } else {
+      controlsEl.append(makeButton(`▶ Смотреть · ${fmt(v.duration)}`, 'primary', () => startPlayback('full')));
+    }
+    controlsEl.append(makeButton('Дальше →', 'ghost', nextCard));
+    return;
+  }
+
+  if (phase === 'loading') {
+    controlsEl.append(makeButton('Дальше →', 'ghost', nextCard));
+    return;
+  }
+
+  if (phase === 'playing') {
+    if (card.clip) {
+      if (mode === 'short') controlsEl.append(makeButton(`Целиком · ${fmt(v.duration)}`, 'secondary', () => setMode('full')));
+      else controlsEl.append(makeButton(`Коротко · ${fmt(clipLen)}`, 'secondary', () => setMode('short')));
+    }
+    controlsEl.append(likeRow());
+    controlsEl.append(makeButton('Дальше →', 'ghost', nextCard));
+    return;
+  }
+
+  if (phase === 'ended') {
+    controlsEl.append(makeButton('▶ Дальше', 'primary', nextCard));
+    if (card.clip && mode === 'short') {
+      controlsEl.append(makeButton(`Целиком · ${fmt(v.duration)}`, 'secondary', () => setMode('full')));
+    }
+    controlsEl.append(likeRow());
+    return;
+  }
+
+  if (phase === 'error') {
+    controlsEl.append(makeButton('▶ Дальше', 'primary', nextCard));
+    const a = document.createElement('a');
+    a.className = 'ext-link';
+    a.href = v.provider === 'youtube'
+      ? `https://www.youtube.com/watch?v=${v.id}`
+      : `https://rutube.ru/video/${v.id}/`;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Открыть на сайте';
+    controlsEl.append(a);
+  }
+}
+
+// ---------- Действия ----------
+
+async function startPlayback(choice) {
+  if (!card) return;
+  mode = choice;
+  startSec = (mode === 'short' && card.clip) ? card.clip.start : 0;
+  phase = 'loading';
+  completedMarked = false;
+  fullMarked = false;
+  adActive = false;
+  pausedByUser = false;
+  playbackStarted = false;
+  buffering = false;
+  lastTime = startSec;
+  estTime = startSec;
+  lastTimeEventAt = 0;
+
+  videoBox.classList.remove('idle');
+  videoBox.classList.add('playing');
+  renderStatus();
+  renderControls();
+
+  st.recordView(progress, profile.id, card.key);
+  saveNow();
+
+  const a = getAdapter();
   try {
-    const resp = await fetch('data/profiles.json');
-    const data = await resp.json();
-    profilesData = data.profiles || [];
+    await a.load(card.video, { startSec });
   } catch (e) {
-    profilesData = [{ id: 'me', name: 'Я' }, { id: 'son', name: 'Сын' }];
+    if (phase === 'loading') finish('error');
+    return;
   }
+  if (phase !== 'loading') return; // карточку уже сменили
+  a.play();                        // страховка: если autoplay не сработал
+  phase = 'playing';
+  startTicker();
+  renderStatus();
+  renderControls();
+  clearTimeout(retryTimer);
+  retryTimer = setTimeout(() => {
+    if (phase === 'playing' && !playbackStarted) a.play();
+  }, 2500);
+}
 
-  // Populate gate cards
-  profileCardsEl.innerHTML = '';
-  for (const p of profilesData) {
-    const card = document.createElement('div');
-    card.className = 'profile-card';
-    card.textContent = p.name;
-    card.addEventListener('click', () => selectProfile(p.id));
-    profileCardsEl.appendChild(card);
+function setMode(next) {
+  if (!card || !card.clip) return;
+  mode = next;
+  if (phase === 'playing' && next === 'short') {
+    lastTime = card.clip.start;
+    estTime = card.clip.start;
+    adapter.seekTo(card.clip.start);
+  } else if (phase === 'ended' && next === 'full') {
+    phase = 'playing';
+    startTicker();
+    adapter.play();
   }
+  renderStatus();
+  renderControls();
+}
 
-  // Check if a profile was already selected
-  const savedId = getCurrentProfileId();
-  if (savedId && profilesData.some(p => p.id === savedId)) {
-    currentProfileId = savedId;
-    hideProfileGate();
-    await initApp();
+function nextCard() {
+  if (!feed.length) return;
+  index += 1;
+  if (index >= feed.length) { index = 0; round += 1; }
+  showCard();
+}
+
+function onLike(value) {
+  if (!card) return;
+  const added = st.setLiked(progress, profile.id, card.key, value);
+  saveNow();
+  renderPoints();
+  renderControls();
+  if (value) {
+    const phrase = LIKE_PHRASES[Math.floor(Math.random() * LIKE_PHRASES.length)];
+    showToast(phrase.replace('{DAT}', house().dat));
   } else {
-    showProfileGate();
+    showToast(DISLIKE_PHRASE);
   }
 }
 
-startUp().catch(e => {
+function onQuizAnswer() {
+  if (!card) return;
+  const added = st.markQuizDone(progress, profile.id, card.key);
+  saveNow();
+  renderPoints();
+  renderControls();
+  showToast(added ? `🏰 10 очков ${house().dat}!` : '✨ Уже отмечено');
+}
+
+// ---------- Профили ----------
+
+function showGate() {
+  stopPlayback();
+  gateEl.classList.add('visible');
+  appEl.hidden = true;
+}
+
+function selectProfile(id) {
+  profile = profiles.find((p) => p.id === id) || profiles[0];
+  st.setCurrentProfileId(profile.id);
+  gateEl.classList.remove('visible');
+  appEl.hidden = false;
+
+  progress = st.loadProgress();
+  feed = buildFeed(videos, progress, {
+    profileId: profile.id,
+    maxAgeMin: profile.maxAgeMin ?? null,
+    today: todayStr(),
+    topShuffleN: Number.isFinite(config.topShuffleN) ? config.topShuffleN : 12,
+  });
+  index = 0;
+  round = 0;
+  showCard();
+}
+
+switchBtn.addEventListener('click', showGate);
+
+// ---------- Старт ----------
+
+async function boot() {
+  const [vRes, pRes] = await Promise.all([
+    fetch('data/videos.json'),
+    fetch('data/profiles.json'),
+  ]);
+  const rawVideos = await vRes.json();
+  videos = rawVideos.map(normalizeVideo).filter(Boolean);
+  profiles = (await pRes.json()).profiles || [];
+  try {
+    const cRes = await fetch('data/config.json');
+    if (cRes.ok) config = await cRes.json();
+  } catch (e) { /* дефолт */ }
+
+  cardsEl.innerHTML = '';
+  for (const p of profiles) {
+    const b = document.createElement('button');
+    b.className = 'profile-card';
+    b.textContent = p.name;
+    b.addEventListener('click', () => selectProfile(p.id));
+    cardsEl.appendChild(b);
+  }
+
+  const saved = st.getCurrentProfileId();
+  if (saved && profiles.some((p) => p.id === saved)) selectProfile(saved);
+  else showGate();
+}
+
+boot().catch((e) => {
   console.error('Startup error:', e);
-  // Fallback: show gate
-  showProfileGate();
+  const t = document.createElement('div');
+  t.className = 'empty-note';
+  t.textContent = 'Ошибка загрузки данных. Обнови страницу.';
+  document.body.appendChild(t);
+  showGate();
 });

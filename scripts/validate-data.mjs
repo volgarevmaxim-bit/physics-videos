@@ -1,12 +1,10 @@
 /**
- * scripts/validate-data.mjs — Валидация JSON-файлов данных по JSON Schema (draft 2020-12).
+ * scripts/validate-data.mjs — Валидация JSON-файлов данных по JSON Schema (draft 2020-12)
+ * + инварианты, которые JSON Schema не выражает (арифметика клипов, уникальность id).
  *
- * Используется ajv/dist/2020 (draft 2020-12) со строгой валидацией форматов.
- * Форматы date / date-time проверяются через кастомные regexp-форматы,
- * добавленные методом addFormat (строгий режим форматов — preferred).
- *
- * Валидируются: videos.json, config.json, profiles.json, available.json.
+ * Валидируются: videos.json, config.json, profiles.json.
  * progress.schema.json — документация контракта localStorage, не валидируется здесь.
+ * available.json / расписание удалены (v0.3.0): лента открыта целиком.
  */
 
 import Ajv from 'ajv/dist/2020.js';
@@ -17,23 +15,20 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 
-// --- Инициализация ajv (draft 2020-12) со строгой валидацией форматов ---
 const ajv = new Ajv({
   strictSchema: true,
   strict: true,
-  allowUnionTypes: true,  // для anyOf: null | integer
+  allowUnionTypes: true,  // для anyOf: null | integer / null | boolean
 });
 
-// Кастомные форматы — строгая проверка (предпочтительный режим)
+// Кастомные форматы — строгая проверка
 ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
 ajv.addFormat('date-time', /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$/);
 
-// --- Загрузка схем ---
 const SCHEMAS = [
-  { file: 'videos.schema.json',    dataFile: 'data/videos.json' },
-  { file: 'config.schema.json',    dataFile: 'data/config.json' },
-  { file: 'profiles.schema.json',  dataFile: 'data/profiles.json' },
-  { file: 'available.schema.json', dataFile: 'data/available.json' },
+  { file: 'videos.schema.json',   dataFile: 'data/videos.json' },
+  { file: 'config.schema.json',   dataFile: 'data/config.json' },
+  { file: 'profiles.schema.json', dataFile: 'data/profiles.json' },
 ];
 
 function loadJSON(path) {
@@ -45,33 +40,72 @@ function loadJSON(path) {
   return JSON.parse(readFileSync(fullPath, 'utf8'));
 }
 
-// --- Валидация ---
 let allOk = true;
 
 for (const { file, dataFile } of SCHEMAS) {
-  const schemaPath = `schemas/${file}`;
-  const dataPath   = dataFile;
-
-  const schema = loadJSON(schemaPath);
-  const data   = loadJSON(dataPath);
-
+  const schema = loadJSON(`schemas/${file}`);
+  const data = loadJSON(dataFile);
   const validate = ajv.compile(schema);
-  const valid = validate(data);
-
-  if (!valid) {
+  if (!validate(data)) {
     allOk = false;
-    console.error(`\nОШИБКА: ${dataFile} не прошёл валидацию по ${schemaPath}:`);
+    console.error(`\nОШИБКА: ${dataFile} не прошёл валидацию по schemas/${file}:`);
     for (const err of validate.errors) {
       console.error(`  ${err.instancePath || '(root)'} — ${err.message}`);
-      if (err.params) {
-        console.error(`    params: ${JSON.stringify(err.params)}`);
-      }
+      if (err.params) console.error(`    params: ${JSON.stringify(err.params)}`);
     }
   }
 }
 
+// --- Инварианты videos.json, которых нет в JSON Schema ---
+
+const CLIP_MIN_WARN = 120;  // сек: ориентир «короткого» фрагмента
+const CLIP_MAX_WARN = 420;
+
+const videos = loadJSON('data/videos.json');
+const seenIds = new Set();
+const warnings = [];
+
+videos.forEach((v, i) => {
+  const label = `videos[${i}] «${v.title}» (${v.id})`;
+
+  if (seenIds.has(v.id)) {
+    allOk = false;
+    console.error(`\nОШИБКА: дублируется id: ${label}`);
+  }
+  seenIds.add(v.id);
+
+  const clips = [...(v.clips || [])].map((c, j) => ({ ...c, _j: j })).sort((a, b) => a.start - b.start);
+  let prevEnd = 0;
+  for (const c of clips) {
+    const where = `${label} clips[${c._j}]`;
+    if (c.start < 0 || c.end <= c.start) {
+      allOk = false;
+      console.error(`\nОШИБКА: некорректный интервал ${c.start}..${c.end}: ${where}`);
+    }
+    if (c.end > v.duration) {
+      allOk = false;
+      console.error(`\nОШИБКА: clip.end=${c.end} > duration=${v.duration}: ${where}`);
+    }
+    if (c.start < prevEnd) {
+      allOk = false;
+      console.error(`\nОШИБКА: клипы пересекаются (${prevEnd} > ${c.start}): ${where}`);
+    }
+    prevEnd = Math.max(prevEnd, c.end);
+
+    const len = c.end - c.start;
+    if (len < CLIP_MIN_WARN || len > CLIP_MAX_WARN) {
+      warnings.push(`${label}: клип ${c.start}..${c.end} длится ${len} с (ориентир ${CLIP_MIN_WARN}–${CLIP_MAX_WARN} с)`);
+    }
+    if (c.origin === 'vlm' && c.reviewed === false) {
+      warnings.push(`${where}: vlm-клип не проверен (reviewed:false) — в ленту не попадёт`);
+    }
+  }
+});
+
+for (const w of warnings) console.warn(`предупреждение: ${w}`);
+
 if (allOk) {
-  console.log('OK: data/*.json валидны');
+  console.log(`OK: data/*.json валидны (видео: ${videos.length}, предупреждений: ${warnings.length})`);
   process.exit(0);
 } else {
   process.exit(1);

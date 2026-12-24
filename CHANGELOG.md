@@ -61,5 +61,32 @@
 
 [0.2.2]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.2.2
 
+## [0.3.0] - 2026-12-24
+
+### Добавлено
+
+- Бесконечная лента вместо дозатора: все видео открыты сразу, порядок — по рангу из №17 с дневным сидом,
+  просмотренное уходит в хвост, соседи — из разных тем, фильтр `age_min <= maxAgeMin` профиля.
+- Режимы «Коротко / Целиком»: карточка-клип из `clips[]` (ключ `id#N`), стоп по времени плеера
+  (`player:currentTime`), переключение «Целиком» без перезагрузки iframe.
+- Плеерный адаптер Rutube (`src/player.js`): один iframe на ленту, postMessage-команды и события
+  (ready/currentTime/changeState/rollState/adStart/adEnd/error).
+- Обратная связь и геймификация в стиле Гарри Поттера: «✨ Волшебно» / «🌫 Не зашло», очки факультета
+  (`profile.points`, `house`), кнопка «Ответил» у вопросов; +5 за просмотр, +10 за «Волшебно», +10 за ответ.
+- Схема videos v2: `provider`, `source`, `poster`, `rank`, `age_min`, `topics`, `clips[]`
+  (start/end/type/title/origin/confidence/reviewed) + `age_min`/`maxAgeMin`/`house` у профиля.
+- Импортёр `scripts/import-videos.mjs`: ранжир №17 → канал Rutube → `data/videos.json` (346 видео,
+  из них 186 с `age_min <= 9`).
+- 22 unit-теста чистой логики (`scripts/unit.test.mjs`): порядок ленты, ключи, стоп клипа, URL, прогресс, CSV.
+- Портретная раскладка + подсказка «поверни телефон».
+
+### Удалено
+
+- Расписание и замок: `data/available.json`, `schemas/available.schema.json`, `scripts/update-available.mjs`
+  (+ тесты), `.github/workflows/update-available.yml`, `src/scheduler.js`, `src/seed.js`.
+- Обязательный квиз-блок и подписи-«двусловники» прежнего списка.
+
+[0.3.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.0
+
 [0.1.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.1.0
 [0.2.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.2.0

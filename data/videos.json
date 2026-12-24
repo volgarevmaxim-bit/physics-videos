@@ -1,74 +1,5940 @@
 [
   {
-    "id": "8b7d93e0affeb91dee75ab682befc52e",
-    "title": "Летающая гречка",
-    "duration": 258,
-    "questions": [
-      "Как ты думаешь, почему гречка «летала»? Что заставляло её двигаться?",
-      "Видел ли ты дома предметы, которые дрожат или подпрыгивают из-за звука или вибрации?"
-    ]
-  },
-  {
-    "id": "ae7e47f99eeb117cd5fe58adb00a37e2",
-    "title": "Крякающий стаканчик",
-    "duration": 685,
-    "questions": [
-      "Что издавало звук, похожий на кряканье? Как получался этот звук?",
-      "Можешь ли ты придумать другой предмет, который тоже можно заставить «крякать»?"
-    ]
-  },
-  {
-    "id": "a7456f6195cffc787d8794d2e927c923",
-    "title": "Объём тела",
-    "duration": 288,
-    "questions": [
-      "Как в опыте измерили объём предмета неправильной формы?",
-      "Как бы ты сам измерил объём картофелины или камня дома?"
-    ]
-  },
-  {
-    "id": "09cce125281e59ac985e5b81d37a1cb4",
-    "title": "Плотность вещества",
-    "duration": 387,
-    "questions": [
-      "Почему одни предметы тонут в воде, а другие плавают?",
-      "Назови два предмета дома, у которых разная плотность."
-    ]
-  },
-  {
-    "id": "c14bc755bd761983639720f0a22022b5",
-    "title": "Плавление и отвердевание кристаллических тел",
-    "duration": 231,
-    "questions": [
-      "Что происходит с веществом, когда оно плавится?",
-      "Приведи пример вещества, которое ты видел плавящимся или замерзающим."
-    ]
-  },
-  {
     "id": "b7fbaa2abf77ed83d9d0d027f191ca90",
+    "provider": "rutube",
     "title": "Электрические заряды",
+    "source": "GetAClass",
     "duration": 630,
+    "poster": "https://pic.rtbcdn.ru/video/2024-10-14/55/77/5577b067a7668aae070c55e9951bc828.jpg",
+    "rank": 9.05,
+    "age_min": 8,
+    "topics": [
+      "электризация",
+      "электрический заряд",
+      "электрон",
+      "силы взаимного отталкивания"
+    ],
+    "clips": [
+      {
+        "start": 18,
+        "end": 198,
+        "type": "demo",
+        "title": "Опыты: трубка и бумажки, гильзы и палочки",
+        "origin": "manual",
+        "reviewed": true
+      }
+    ],
     "questions": [
       "Почему натёртая трубка притягивает бумажки? Откуда берётся притяжение?",
       "Какие два вида зарядов бывают и как они ведут себя друг с другом?"
     ]
   },
   {
+    "id": "be1a285920337de402b9c032c4840079",
+    "provider": "rutube",
+    "title": "Закон Паскаля",
+    "source": "GetAClass",
+    "duration": 328,
+    "poster": "https://pic.rtbcdn.ru/video/5b/0a/5b0a3bf698ab4c44bf294edb007e7fc0.jpg",
+    "rank": 8,
+    "age_min": 9,
+    "topics": [
+      "давление",
+      "жидкости",
+      "газы",
+      "Закон Паскаля"
+    ],
+    "clips": [
+      {
+        "start": 15,
+        "end": 195,
+        "type": "demo",
+        "title": "Опыты: стакан, бутылка, шар Паскаля, шприцы",
+        "origin": "manual",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "id": "5091e9e33d29205327cf9cd5ccb19f07",
+    "provider": "rutube",
+    "title": "Инерция",
+    "source": "GetAClass",
+    "duration": 489,
+    "poster": "https://pic.rtbcdn.ru/video/33/30/33307038bf7fbc14c2e3539a76ba0e09.jpg",
+    "rank": 8,
+    "age_min": 8,
+    "topics": [
+      "инерция",
+      "сила трения",
+      "инерция покоя",
+      "инерция движения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c01f1414a2931b5352807b202e7c5f86",
+    "provider": "rutube",
+    "title": "Наклонная плоскость",
+    "source": "GetAClass",
+    "duration": 282,
+    "poster": "https://pic.rtbcdn.ru/video/a0/b3/a0b3d843182aec3b1e4fc505e812a13a.jpg",
+    "rank": 8,
+    "age_min": 8,
+    "topics": [
+      "наклонная плоскость",
+      "груз",
+      "блок",
+      "мысленный эксперимент"
+    ],
+    "clips": [
+      {
+        "start": 0,
+        "end": 130,
+        "type": "demo",
+        "title": "Тележка на наклонной плоскости и мысленный эксперимент Стевина",
+        "origin": "manual",
+        "reviewed": true
+      }
+    ],
+    "questions": [
+      "Почему по наклонной плоскости поднимать груз легче?",
+      "Где ты видел наклонные плоскости вокруг себя — дома или на улице?"
+    ]
+  },
+  {
+    "id": "890ae85453a967ab34e535ecee9203ba",
+    "provider": "rutube",
+    "title": "Плавание тел",
+    "source": "GetAClass",
+    "duration": 420,
+    "poster": "https://pic.rtbcdn.ru/video/51/3f/513f78a8ee2984a0dfbc014bfdd69984.jpg",
+    "rank": 8,
+    "age_min": 8,
+    "topics": [
+      "сила тяжести",
+      "выталкивающая сила",
+      "Архимедова сила",
+      "плотность"
+    ],
+    "clips": [
+      {
+        "start": 195,
+        "end": 375,
+        "type": "demo",
+        "title": "Опыт с баночкой и ватерлиния",
+        "origin": "manual",
+        "reviewed": true
+      }
+    ]
+  },
+  {
     "id": "88d8839f54ea2941bab5698a2f32b441",
+    "provider": "rutube",
     "title": "Самозапускающийся сифон",
+    "source": "GetAClass",
     "duration": 504,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-15/bc/8d/bc8d2efe0c69d92083936f03a8013f83.jpg",
+    "rank": 8,
+    "age_min": 8,
+    "topics": [
+      "сифон",
+      "самозапускающийся сифон",
+      "пищевой краситель",
+      "отсасывать"
+    ],
+    "clips": [
+      {
+        "start": 75,
+        "end": 225,
+        "type": "demo",
+        "title": "Как устроен самозапускающийся сифон: опыт с аквариумом",
+        "origin": "manual",
+        "reviewed": true
+      }
+    ],
     "questions": [
       "Как сифон поднимает воду через препятствие без насоса?",
       "Чем самозапускающийся сифон отличается от обычного?"
     ]
   },
   {
-    "id": "c01f1414a2931b5352807b202e7c5f86",
-    "title": "Наклонная плоскость",
-    "duration": 282,
+    "id": "c04ce80d5d5c77708903fbc231a66f6f",
+    "provider": "rutube",
+    "title": "Теплопроводность, конвекция, излучение",
+    "source": "GetAClass",
+    "duration": 785,
+    "poster": "https://pic.rtbcdn.ru/video/62/ac/62acbd8d45997536c0521d0266ae2b77.jpg",
+    "rank": 7.27,
+    "age_min": 9,
+    "topics": [
+      "теплопроводность",
+      "конвекция",
+      "излучение",
+      "температура"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0fea17e9afcada5e1d98e0c46322cb3d",
+    "provider": "rutube",
+    "title": "Гидравлика берёзового сока",
+    "source": "GetAClass",
+    "duration": 430,
+    "poster": "https://pic.rtbcdn.ru/video/2026-04-30/e0/3e/e03efb766976d334eeacbca8959055f8.jpg",
+    "rank": 7,
+    "age_min": 9,
+    "topics": [
+      "капиллярный эффект",
+      "микроны",
+      "мембрана",
+      "ионы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8d65467ee25641f6c226c2b01af5d981",
+    "provider": "rutube",
+    "title": "Гидростатический парадокс",
+    "source": "GetAClass",
+    "duration": 324,
+    "poster": "https://pic.rtbcdn.ru/video/b2/75/b2752e7cc27566aeb7498fcca4b41c68.jpg",
+    "rank": 7,
+    "age_min": 9,
+    "topics": [
+      "гидростатический парадокс",
+      "давление",
+      "водяной столб",
+      "закон Паскаля"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f529ec7997588973a4d74473e42e1d4e",
+    "provider": "rutube",
+    "title": "Гидростатическое давление",
+    "source": "GetAClass",
+    "duration": 468,
+    "poster": "https://pic.rtbcdn.ru/video/bc/bb/bcbba04f6c8d7909934702129092a8d9.jpg",
+    "rank": 7,
+    "age_min": 9,
+    "topics": [
+      "гидростатическое давление",
+      "столб жидкости",
+      "плотность",
+      "площадь дна"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d45d0134e71ef98223bba7ac2e9ea5ab",
+    "provider": "rutube",
+    "title": "Дуть в свои паруса ● 1",
+    "source": "GetAClass",
+    "duration": 289,
+    "poster": "https://pic.rtbcdn.ru/video/28/69/28691c83e0648517fb89c0be1c94c40e.jpg",
+    "rank": 7,
+    "age_min": 9,
+    "topics": [
+      "импульс",
+      "третий закон Ньютона",
+      "реактивная тяга"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6c7626fbc1133bf7127b8915d098bebb",
+    "provider": "rutube",
+    "title": "Закон Архимеда",
+    "source": "GetAClass",
+    "duration": 341,
+    "poster": "https://pic.rtbcdn.ru/video/d2/97/d297b624e5c7169fe677247afa665fc5.jpg",
+    "rank": 7,
+    "age_min": 8,
+    "topics": [
+      "Закон Архимеда",
+      "Динамометр",
+      "Ньютон",
+      "Гидростатическое давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "555dad049f8afa1c250b650b6f86b722",
+    "provider": "rutube",
+    "title": "Закон рычага",
+    "source": "GetAClass",
+    "duration": 413,
+    "poster": "https://pic.rtbcdn.ru/video/57/e5/57e506c773597666b2d274787188cd09.jpg",
+    "rank": 7,
+    "age_min": 8,
+    "topics": [
+      "рычаг",
+      "плечо груза",
+      "ось рычага",
+      "равновесие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3385725b180a38ffd79fe1c583ff9851",
+    "provider": "rutube",
+    "title": "Измерение физических величин",
+    "source": "GetAClass",
+    "duration": 423,
+    "poster": "https://pic.rtbcdn.ru/video/ec/d0/ecd0259bbd753aefa66776cbdde73111.jpg",
+    "rank": 7,
+    "age_min": 8,
+    "topics": [
+      "физические величины",
+      "единица измерения",
+      "международная система единиц (СИ)",
+      "дециметр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c8d8032e00300d70fec5121de88735fc",
+    "provider": "rutube",
+    "title": "Маятник Уилберфорса ● 2",
+    "source": "GetAClass",
+    "duration": 125,
+    "poster": "https://pic.rtbcdn.ru/video/4a/b0/4ab0741e7566f8538c8560e3ee50caca.jpg",
+    "rank": 7,
+    "age_min": 9,
+    "topics": [
+      "маятник Вильберфорса",
+      "колебания",
+      "пружина",
+      "скручивание"
+    ],
+    "clips": []
+  },
+  {
+    "id": "61714938d018669826c6f7e53036ff8b",
+    "provider": "rutube",
+    "title": "Насос из трубы",
+    "source": "GetAClass",
+    "duration": 183,
+    "poster": "https://pic.rtbcdn.ru/video/2026-06-25/47/51/4751507fe0721157ee81fcd71ccebf9f.jpg",
+    "rank": 7,
+    "age_min": 8,
+    "topics": [
+      "насос",
+      "инерция",
+      "клапан",
+      "давление воздуха"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9ef2c4327cbf05edfb8eb27e3557305b",
+    "provider": "rutube",
+    "title": "Сообщающиеся сосуды",
+    "source": "GetAClass",
+    "duration": 316,
+    "poster": "https://pic.rtbcdn.ru/video/2025-11-14/fa/7e/fa7e84dcd796c828a77e7faefc7dbb1a.jpg",
+    "rank": 7,
+    "age_min": 8,
+    "topics": [
+      "уровень моря",
+      "отвес",
+      "перпендикулярна",
+      "сообщающиеся сосуды"
+    ],
+    "clips": []
+  },
+  {
+    "id": "222ce0e943fcf9a19abc8c812688b161",
+    "provider": "rutube",
+    "title": "Увеличительное стекло и микроскоп Левенгука",
+    "source": "GetAClass",
+    "duration": 628,
+    "poster": "https://pic.rtbcdn.ru/video/d7/53/d753699ac2ae50080934b4d743071acd.jpg",
+    "rank": 6.55,
+    "age_min": 9,
+    "topics": [
+      "лупа",
+      "собирающая линза",
+      "ход лучей",
+      "предмет"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b6d32d58de22bd40947353a1bed3e6d8",
+    "provider": "rutube",
+    "title": "Влажность воздуха",
+    "source": "GetAClass",
+    "duration": 294,
+    "poster": "https://pic.rtbcdn.ru/video/ba/00/ba004f3011ee7fb338e741cc110f64c6.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "влажность воздуха",
+      "водяные пары",
+      "равновесие",
+      "насыщенный пар"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8d7e97f4325cf6825d7f24468930da60",
+    "provider": "rutube",
+    "title": "Ареометр",
+    "source": "GetAClass",
+    "duration": 267,
+    "poster": "https://pic.rtbcdn.ru/video/d8/8b/d88baec535b3ccc64d23ef9490c1399b.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "ареометр",
+      "плотность жидкостей",
+      "закон Архимеда",
+      "свинцовая дробь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a292529f79a1ca6ee37b81d49e3b4632",
+    "provider": "rutube",
+    "title": "Балка на двух опорах",
+    "source": "GetAClass",
+    "duration": 257,
+    "poster": "https://pic.rtbcdn.ru/video/8f/ef/8fefce9400b8b030f6bcf27780422578.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "опора",
+      "груз",
+      "распределение нагрузки",
+      "рычаг"
+    ],
+    "clips": []
+  },
+  {
+    "id": "eef75b57441bd4efa05fad31ee6e89f2",
+    "provider": "rutube",
+    "title": "Загадки отопления",
+    "source": "GetAClass",
+    "duration": 250,
+    "poster": "https://pic.rtbcdn.ru/video/96/f4/96f4a2f2edd1f2d266e83e31d811ca8c.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "теплоизолирующий материал",
+      "электрическая мощность",
+      "закон сохранения энергии",
+      "тепловой поток"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2d39a9314a75a67b288ede8ce3f1ca2a",
+    "provider": "rutube",
+    "title": "Золотое правило механики",
+    "source": "GetAClass",
+    "duration": 221,
+    "poster": "https://pic.rtbcdn.ru/video/7d/f0/7df0d261854516b155dda7e3dc37d73c.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "рычаг",
+      "плечо рычага",
+      "сила",
+      "груз"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ac39b1891af1cb3ed9e7335e7cf57dec",
+    "provider": "rutube",
+    "title": "Картезианский водолаз",
+    "source": "GetAClass",
+    "duration": 351,
+    "poster": "https://pic.rtbcdn.ru/video/88/56/88565b1d8a81a64d002a255a59b4c488.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "Картезианский водолаз",
+      "Закон Паскаля",
+      "Закон Архимеда",
+      "Средняя плотность тела"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1e6f679fdc58998ba2564453b99e3c9a",
+    "provider": "rutube",
+    "title": "Кораблик с паровым водомётом",
+    "source": "GetAClass",
+    "duration": 439,
+    "poster": "https://pic.rtbcdn.ru/video/28/9c/289c86e00164ab3a3144c6a08ef115bc.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "реактивный двигатель",
+      "реактивная тяга",
+      "паровой котел",
+      "импульс"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b5850c69aa6eea4c0ffa7c1629444c91",
+    "provider": "rutube",
+    "title": "Механическая работа",
+    "source": "GetAClass",
+    "duration": 264,
+    "poster": "https://pic.rtbcdn.ru/video/e4/25/e4252a12c0ad1d1b20a443dd2ee45255.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "энергия",
+      "механическая работа",
+      "сила",
+      "перемещение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "006c30ffe2b61d3804507bc1f0d53319",
+    "provider": "rutube",
+    "title": "Парадоксы вращения",
+    "source": "GetAClass",
+    "duration": 428,
+    "poster": "https://pic.rtbcdn.ru/video/2025-08-28/08/67/0867c7bc61afac8f3ef806ba4b9e86b2.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "линия перемены дат",
+      "солнечные сутки",
+      "кругосветное плавание",
+      "меридиан"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f1d2e706069ce51c47c827ca517fbcee",
+    "provider": "rutube",
+    "title": "Плотность воздуха",
+    "source": "GetAClass",
+    "duration": 374,
+    "poster": "https://pic.rtbcdn.ru/video/13/bc/13bc583661caf1c656c56398bc9a8ec1.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "плотность",
+      "масса",
+      "вес",
+      "Архимедова сила"
+    ],
+    "clips": []
+  },
+  {
+    "id": "dfdce241698780cc94caa4303fc5110b",
+    "provider": "rutube",
+    "title": "Солевые пальцы",
+    "source": "GetAClass",
+    "duration": 381,
+    "poster": "https://pic.rtbcdn.ru/video/a1/9d/a19d8745c3da75ef4912b03cf3cf68bd.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "кювета",
+      "плотность",
+      "диффузия",
+      "избыточная плотность"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8016b85ce52b037d84d9dccf9c92874d",
+    "provider": "rutube",
+    "title": "Сосуд Мариотта",
+    "source": "GetAClass",
+    "duration": 246,
+    "poster": "https://pic.rtbcdn.ru/video/05/30/0530ac6befa97b44e1545c60204927be.jpg",
+    "rank": 6,
+    "age_min": 9,
+    "topics": [
+      "гидростатическое давление",
+      "атмосферное давление",
+      "скорость вытекания",
+      "расход"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fb51512117ba2fc531ddc1b38599b96b",
+    "provider": "rutube",
+    "title": "Центр тяжести",
+    "source": "GetAClass",
+    "duration": 380,
+    "poster": "https://pic.rtbcdn.ru/video/a0/52/a052e261859d96f233d1d4c8b2461669.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "центр тяжести",
+      "равновесное положение",
+      "отвес",
+      "безразличное равновесие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7d011a294edc1a2204ae7785c09aa72a",
+    "provider": "rutube",
+    "title": "Цистерна Маха",
+    "source": "GetAClass",
+    "duration": 273,
+    "poster": "https://pic.rtbcdn.ru/video/32/0c/320c05b34b8675eb5c4739086046ba44.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "реактивное движение",
+      "силы трения",
+      "инерция",
+      "водяное колесо Маха"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4f38a314e758f349a31ce7f554df7b9d",
+    "provider": "rutube",
+    "title": "Чем удерживается вода в перевёрнутом стакане?",
+    "source": "GetAClass",
+    "duration": 118,
+    "poster": "https://pic.rtbcdn.ru/video/78/c0/78c05fde4d67420fd177ce91bce63800.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "атмосферное давление",
+      "разность давлений",
+      "поверхностное натяжение",
+      "одна атмосфера"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f4a5ed11c77b459aa43901becfc37705",
+    "provider": "rutube",
+    "title": "Чудесная кружка Пифагора",
+    "source": "GetAClass",
+    "duration": 369,
+    "poster": "https://pic.rtbcdn.ru/video/c8/28/c8282ff9a974ce91dedea47838e6f4b2.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "кружка справедливости",
+      "сообщающиеся сосуды",
+      "сифон",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a53d2f6c22fb7c147e7937ebace2009b",
+    "provider": "rutube",
+    "title": "Эффекты силы трения, или Как удержать слона?",
+    "source": "GetAClass",
+    "duration": 241,
+    "poster": "https://pic.rtbcdn.ru/video/1a/ab/1aabbde2cef4f93b55a4e7e391694005.jpg",
+    "rank": 6,
+    "age_min": 8,
+    "topics": [
+      "сила трения",
+      "ньютон",
+      "геометрическая прогрессия",
+      "сила приложенная"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4ac57df3e957de43d4736e0ae79558ad",
+    "provider": "rutube",
+    "title": "Какого цвета снег?",
+    "source": "GetAClass",
+    "duration": 542,
+    "poster": "https://pic.rtbcdn.ru/video/70/2d/702d366ce4163717ea9cd4b2b762a67b.jpg",
+    "rank": 5.99,
+    "age_min": 9,
+    "topics": [
+      "Рылеевское рассеяние света",
+      "Длина волны",
+      "Видимый спектр",
+      "Фоторецепторы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ec7e7b09aa482bbf3558741a70f1e6e3",
+    "provider": "rutube",
+    "title": "Лентикулярная линза и человек-невидимка",
+    "source": "GetAClass",
+    "duration": 387,
+    "poster": "https://pic.rtbcdn.ru/video/ac/e9/ace9c5655b24e93323db0a7508c6c10d.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "лентикулярная линза",
+      "полуцилиндрические выступы",
+      "преломление лучей",
+      "фокусировка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ca80fdda83dde32053dadeafdfe42413",
+    "provider": "rutube",
+    "title": "Рассеянный свет",
+    "source": "GetAClass",
+    "duration": 415,
+    "poster": "https://pic.rtbcdn.ru/video/51/fa/51faa45fd079b106c85541b696a23046.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "рассеяние света",
+      "лазерная указка",
+      "геометрическая оптика",
+      "дифракционные эффекты"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3663915eebea709f4cf9dd2453406642",
+    "provider": "rutube",
+    "title": "Тень и полутень",
+    "source": "GetAClass",
+    "duration": 274,
+    "poster": "https://pic.rtbcdn.ru/video/92/99/929974f822f18e1cb5bcc2b454dcc350.jpg",
+    "rank": 5.5,
+    "age_min": 8,
+    "topics": [
+      "источник света",
+      "прямые лучи",
+      "тень",
+      "полутень"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9db6415906d8cf9dd649a6e86e5ed3af",
+    "provider": "rutube",
+    "title": "Физика кипящего чайника",
+    "source": "GetAClass",
+    "duration": 202,
+    "poster": "https://pic.rtbcdn.ru/video/f2/cd/f2cd6c38f298a64d07c5213d823b68d4.jpg",
+    "rank": 5.5,
+    "age_min": 8,
+    "topics": [
+      "растворённый воздух",
+      "пар",
+      "конденсируется",
+      "центры парообразования"
+    ],
+    "clips": []
+  },
+  {
+    "id": "77fa22b20212bbeb54ee34f718617892",
+    "provider": "rutube",
+    "title": "Муаровые узоры",
+    "source": "GetAClass",
+    "duration": 686,
+    "poster": "https://pic.rtbcdn.ru/video/d1/44/d1442f1a80e2b83b4d10004fb6d0ac57.jpg",
+    "rank": 5.27,
+    "age_min": 9,
+    "topics": [
+      "муаровые узоры",
+      "исследователь",
+      "интерференция волн",
+      "конструктивная интерференция"
+    ],
+    "clips": []
+  },
+  {
+    "id": "cab264dc975153b980f7960b34e485f6",
+    "provider": "rutube",
+    "title": "Электростатическая индукция",
+    "source": "GetAClass",
+    "duration": 632,
+    "poster": "https://pic.rtbcdn.ru/video/2024-10-21/1c/36/1c36869dc94a4ebeca1904c93dac6fba.jpg",
+    "rank": 5.04,
+    "age_min": 10,
+    "topics": [
+      "электростатическая индукция",
+      "электроскоп",
+      "электроны",
+      "заряд"
+    ],
+    "clips": []
+  },
+  {
+    "id": "564ddd04a7791e97761f7d9a69476e72",
+    "provider": "rutube",
+    "title": "Акустика заполняемой бутылки",
+    "source": "GetAClass",
+    "duration": 254,
+    "poster": "https://pic.rtbcdn.ru/video/9c/fe/9cfec71ef84f635f8589691a0e8debc2.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "резонатор",
+      "спектрограмма",
+      "частота",
+      "звуковые колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b726af83487ddf572752ec4ce76c301f",
+    "provider": "rutube",
+    "title": "Воздухоплавание и закон Архимеда",
+    "source": "GetAClass",
+    "duration": 346,
+    "poster": "https://pic.rtbcdn.ru/video/bb/c7/bbc77df4ffbdb80936b78f6849144c31.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "воздухоплавание",
+      "воздушный шар",
+      "горячий воздух",
+      "водород"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d571ac7ed371616a046454df9d6fac77",
+    "provider": "rutube",
+    "title": "Гидравлическая машина",
+    "source": "GetAClass",
+    "duration": 251,
+    "poster": "https://pic.rtbcdn.ru/video/a9/26/a9260675610ecba73b966b38a06d7c37.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "закон Паскаля",
+      "давление в жидкости",
+      "гидравлическая машина",
+      "поршень"
+    ],
+    "clips": []
+  },
+  {
+    "id": "346554623f9079ca54cf0fb3e9c1f47e",
+    "provider": "rutube",
+    "title": "Дробь тонет, лодка всплывает",
+    "source": "GetAClass",
+    "duration": 60,
+    "poster": "https://pic.rtbcdn.ru/video/6c/fc/6cfcbf3477b683a501f5a0b2cef9e6ae.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "плотность",
+      "давление воды",
+      "закон Архимеда",
+      "напор"
+    ],
+    "clips": []
+  },
+  {
+    "id": "076bf7449330dcc0fd546b301b2ee834",
+    "provider": "rutube",
+    "title": "Закон Паскаля в действии",
+    "source": "GetAClass",
+    "duration": 268,
+    "poster": "https://pic.rtbcdn.ru/video/2026-04-22/85/c8/85c8d2c915ec9a00f9e2b92d036186ab.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "Закон Архимеда",
+      "гидростатическое давление",
+      "средняя плотность тела",
+      "условия плавания тел"
+    ],
+    "clips": []
+  },
+  {
+    "id": "87e7bed9fe64a92b280b990680724130",
+    "provider": "rutube",
+    "title": "Как возникает солнечная дорожка?",
+    "source": "GetAClass",
+    "duration": 230,
+    "poster": "https://pic.rtbcdn.ru/video/88/eb/88eb6ab9f18bf70efaceba91c4ac8535.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "солнечная дорожка",
+      "отражение",
+      "зеркало",
+      "рябь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "28d17f659359db7c406ceb8ffb18cc16",
+    "provider": "rutube",
+    "title": "Как Фалес Милетский измерял высоту пирамиды",
+    "source": "GetAClass",
+    "duration": 497,
+    "poster": "https://pic.rtbcdn.ru/video/19/77/1977e121919f769e6d6217e0ccec9523.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "геометрия",
+      "солнечные затмения",
+      "луч света",
+      "прямоугольный треугольник"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c1955b97cdfcced2ad909dd6b77fbf15",
+    "provider": "rutube",
+    "title": "Клапан Теслы: почему он не работает?",
+    "source": "GetAClass",
+    "duration": 228,
+    "poster": "https://pic.rtbcdn.ru/video/24/ac/24acd21767e4ad8b289e5d64a39f56e9.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "гидравлический клапан",
+      "поток жидкости/газа",
+      "3D-принтер",
+      "компьютерная модель"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3a5b24da60ba1442fe5d93adcb631961",
+    "provider": "rutube",
+    "title": "Куда приложена архимедова сила?",
+    "source": "GetAClass",
+    "duration": 440,
+    "poster": "https://pic.rtbcdn.ru/video/0c/f8/0cf81abd686c61e0f53f03160528b82d.jpg",
+    "rank": 5,
+    "age_min": 10,
+    "topics": [
+      "гидростатика",
+      "гидродинамика",
+      "равнодействующая сила",
+      "давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4917017f918000eb8dbc91dc52439eff",
+    "provider": "rutube",
+    "title": "Музыкальные звуки",
+    "source": "GetAClass",
+    "duration": 216,
+    "poster": "https://pic.rtbcdn.ru/video/82/80/8280402867a560e02d1bfe196491167d.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "звуковые колебания",
+      "электрические сигналы",
+      "частота",
+      "Гц (Герц)"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6fe0d49e421566a612fbd3737533999c",
+    "provider": "rutube",
+    "title": "Непростое равновесие",
+    "source": "GetAClass",
+    "duration": 388,
+    "poster": "https://pic.rtbcdn.ru/video/2025-10-07/be/de/bedece4eb84f8e1fe9c55bb857a0fc13.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "физическое явление",
+      "качественное объяснение",
+      "конструкция",
+      "гирька"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a7456f6195cffc787d8794d2e927c923",
+    "provider": "rutube",
+    "title": "Объём тела",
+    "source": "GetAClass",
+    "duration": 288,
+    "poster": "https://pic.rtbcdn.ru/video/0a/8c/0a8c7b6236b4dfc8ad0645a77e3534ee.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "физическая величина",
+      "кубический дециметр",
+      "кубический метр",
+      "кубический сантиметр"
+    ],
+    "clips": [],
     "questions": [
-      "Почему по наклонной плоскости поднимать груз легче?",
-      "Где ты видел наклонные плоскости вокруг себя — дома или на улице?"
+      "Как в опыте измерили объём предмета неправильной формы?",
+      "Как бы ты сам измерил объём картофелины или камня дома?"
     ]
+  },
+  {
+    "id": "260c95e40ea7b8deeab8149fbfe7b04b",
+    "provider": "rutube",
+    "title": "Огненный торнадо",
+    "source": "GetAClass",
+    "duration": 230,
+    "poster": "https://pic.rtbcdn.ru/video/0e/4c/0e4ce2ed92febe887b3db9632335f3d3.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "огненный торнадо",
+      "вихрь",
+      "инерция",
+      "ось вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8ff4a13e178664dc610653d0900150b8",
+    "provider": "rutube",
+    "title": "Оптика вогнутых и выпуклых зеркал",
+    "source": "GetAClass",
+    "duration": 482,
+    "poster": "https://pic.rtbcdn.ru/video/51/b9/51b951ea5b8098c3aab01f0d037408a1.jpg",
+    "rank": 5,
+    "age_min": 10,
+    "topics": [
+      "оптика",
+      "вогнутое зеркало",
+      "выпуклое зеркало",
+      "параболическое зеркало"
+    ],
+    "clips": []
+  },
+  {
+    "id": "63dc57931e3ea698ba5b86cb34448a81",
+    "provider": "rutube",
+    "title": "Осенняя монета",
+    "source": "GetAClass",
+    "duration": 310,
+    "poster": "https://pic.rtbcdn.ru/video/2025-07-23/f2/07/f207e0fb89d2f85dfba77478051d2ee9.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "физический эксперимент",
+      "турнир юных физиков",
+      "скоростная камера",
+      "авторитирующая пластинка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "138858565c714400ed08dcd6c9047791",
+    "provider": "rutube",
+    "title": "Перекачка воды с помощью эрлифта",
+    "source": "GetAClass",
+    "duration": 365,
+    "poster": "https://pic.rtbcdn.ru/video/cd/83/cd833a384ebd6b97723a91a045913846.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "плотность",
+      "взвеси",
+      "сообщающиеся сосуды",
+      "водно-воздушная смесь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "09cce125281e59ac985e5b81d37a1cb4",
+    "provider": "rutube",
+    "title": "Плотность вещества",
+    "source": "GetAClass",
+    "duration": 387,
+    "poster": "https://pic.rtbcdn.ru/video/7e/3a/7e3ac5339c2a0f89a6cdde0ccc80b9df.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "плотность вещества",
+      "масса",
+      "объём",
+      "кубический сантиметр"
+    ],
+    "clips": [],
+    "questions": [
+      "Почему одни предметы тонут в воде, а другие плавают?",
+      "Назови два предмета дома, у которых разная плотность."
+    ]
+  },
+  {
+    "id": "a0e820f8afc6dc65bb85daa36eb97cdf",
+    "provider": "rutube",
+    "title": "Почему мокрый песок темнее сухого?",
+    "source": "GetAClass",
+    "duration": 198,
+    "poster": "https://pic.rtbcdn.ru/video/2e/8d/2e8d48ee67024aee8dbb929cc170f681.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "преломление света",
+      "рассеивание света",
+      "поглощение света",
+      "показатель преломления"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0e566bcc0124922a171a91c1dc35617e",
+    "provider": "rutube",
+    "title": "Притяжение на плаву",
+    "source": "GetAClass",
+    "duration": 236,
+    "poster": "https://pic.rtbcdn.ru/video/a4/fb/a4fb050996eb35f4d33ede668fe3ecaa.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "поверхностное натяжение",
+      "миниск",
+      "смачиваются",
+      "капилляр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f80c65884e3dd02bd389d6c69485b049",
+    "provider": "rutube",
+    "title": "Процарапанная голограмма",
+    "source": "GetAClass",
+    "duration": 189,
+    "poster": "https://pic.rtbcdn.ru/video/6f/35/6f353f13fd9162a07e156283e7d32252.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "циркуль микрометра",
+      "равностоящие точки",
+      "концентрические окружности",
+      "голограмма"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ad6ef551a67640e794d6d52b4254a14d",
+    "provider": "rutube",
+    "title": "Светосила объектива",
+    "source": "GetAClass",
+    "duration": 188,
+    "poster": "https://pic.rtbcdn.ru/video/e4/fa/e4faf02714f5857ffbedeae3accb764a.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "линза",
+      "изображение",
+      "световые лучи",
+      "собирающая линза"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b84e3204efdf3867a7ee9dc891be5e9a",
+    "provider": "rutube",
+    "title": "Сила. Единицы силы",
+    "source": "GetAClass",
+    "duration": 385,
+    "poster": "https://pic.rtbcdn.ru/video/4e/bf/4ebf7e3fa8a00cdc863848c9c300ec9e.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "сила тяжести",
+      "скорость",
+      "деформация",
+      "компенсируют друг друга"
+    ],
+    "clips": []
+  },
+  {
+    "id": "00c67190a2f9ffad5eca73ec84c4abe3",
+    "provider": "rutube",
+    "title": "Синхронизация метрономов",
+    "source": "GetAClass",
+    "duration": 290,
+    "poster": "https://pic.rtbcdn.ru/video/85/66/8566426a7deafee9a63b58c221fc2ac7.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "метроном",
+      "фаза",
+      "противофаза",
+      "синхронизация"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c29a9ad6cf074ae1be834d16371527ca",
+    "provider": "rutube",
+    "title": "Тепловое расширение и подъём воды",
+    "source": "GetAClass",
+    "duration": 221,
+    "poster": "https://pic.rtbcdn.ru/video/6c/1d/6c1dc17e76a87c66f8c4d10bd228598f.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "тепловое расширение",
+      "атмосферное давление",
+      "концентрация кислорода",
+      "углекислый газ"
+    ],
+    "clips": []
+  },
+  {
+    "id": "492c80c7611c9780b884922147522e7f",
+    "provider": "rutube",
+    "title": "Тонущие пузыри",
+    "source": "GetAClass",
+    "duration": 293,
+    "poster": "https://pic.rtbcdn.ru/video/ca/28/ca28dee43747f7d75c36f1cf049f0fa0.jpg",
+    "rank": 5,
+    "age_min": 9,
+    "topics": [
+      "плотность",
+      "архимедова сила",
+      "ускорение свободного падения",
+      "амплитуда колебаний"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5019d6341813c90d0496d84b347c1cd6",
+    "provider": "rutube",
+    "title": "Удивительный фонтан из бус",
+    "source": "GetAClass",
+    "duration": 264,
+    "poster": "https://pic.rtbcdn.ru/video/2e/60/2e609e3fceda92838b1758c944253759.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "сила тяжести",
+      "инерция",
+      "скорость",
+      "упругая нить"
+    ],
+    "clips": []
+  },
+  {
+    "id": "336812eb2e48b01a9ae97bb5bccc91ac",
+    "provider": "rutube",
+    "title": "Фонтан Герона",
+    "source": "GetAClass",
+    "duration": 194,
+    "poster": "https://pic.rtbcdn.ru/video/72/be/72be01b253b68fe79ba3d1cb9974692d.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "сообщающиеся сосуды",
+      "сжатый воздух",
+      "давление воздуха",
+      "Пневматика"
+    ],
+    "clips": []
+  },
+  {
+    "id": "31a372698b4922b521ffa8716225be66",
+    "provider": "rutube",
+    "title": "Эффект чайника",
+    "source": "GetAClass",
+    "duration": 209,
+    "poster": "https://pic.rtbcdn.ru/video/42/5c/425c6c8c0349c8cf05bb37e9711ff7e9.jpg",
+    "rank": 5,
+    "age_min": 8,
+    "topics": [
+      "эффект чайника",
+      "смачивается",
+      "мениск",
+      "поверхностное натяжение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6a7e75318038df855011c9827a1ba802",
+    "provider": "rutube",
+    "title": "Вес тела",
+    "source": "GetAClass",
+    "duration": 543,
+    "poster": "https://pic.rtbcdn.ru/video/c1/8c/c18c7abec9f524d8771716be763dc591.jpg",
+    "rank": 4.98,
+    "age_min": 10,
+    "topics": [
+      "вес тела",
+      "сила тяжести",
+      "опора",
+      "подвес"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9f6a3761ca9f041a9cc8bf1a8a1bcca5",
+    "provider": "rutube",
+    "title": "Загадки филлотаксиса ● 1",
+    "source": "GetAClass",
+    "duration": 759,
+    "poster": "https://pic.rtbcdn.ru/video/82/1e/821efbc3ae9f8c509b936671870b56d0.jpg",
+    "rank": 4.9,
+    "age_min": 9,
+    "topics": [
+      "филлотоксис",
+      "индексы спиралей",
+      "последовательность Фибоначчи",
+      "порастихи"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a0924a46a4732c3c67b44adecb3adbd6",
+    "provider": "rutube",
+    "title": "Что такое теплоёмкость?",
+    "source": "GetAClass",
+    "duration": 716,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/80/3b/803bf3e4ea26515245cf252871c83dff.jpg",
+    "rank": 4.62,
+    "age_min": 9,
+    "topics": [
+      "теплоёмкость",
+      "удельная теплоёмкость",
+      "теплород",
+      "флогистон"
+    ],
+    "clips": []
+  },
+  {
+    "id": "59cc27bcee10db55824e555bba51c1fb",
+    "provider": "rutube",
+    "title": "Глаз и зрение",
+    "source": "GetAClass",
+    "duration": 502,
+    "poster": "https://pic.rtbcdn.ru/video/95/61/9561e7cbf4ade0b6efd264f0e3a47e46.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "аккомодация хрусталика",
+      "роговица",
+      "радужная оболочка",
+      "зрачок"
+    ],
+    "clips": []
+  },
+  {
+    "id": "11504b136ee399e594176cbb15468c9a",
+    "provider": "rutube",
+    "title": "Давление водяных паров",
+    "source": "GetAClass",
+    "duration": 325,
+    "poster": "https://pic.rtbcdn.ru/video/33/8c/338c122937c8f252e950a21e985a5b6a.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "давление водяных паров",
+      "атмосферное давление",
+      "насыщенный водяной пар",
+      "кипение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ec1cb1997a5b467e61021a8e3dff59b6",
+    "provider": "rutube",
+    "title": "Делал ли Паскаль опыт с бочкой?",
+    "source": "GetAClass",
+    "duration": 343,
+    "poster": "https://pic.rtbcdn.ru/video/f2/07/f20772e61aefa95c4f27b459ba6180f8.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "гидродинамика",
+      "гидростатика",
+      "гидростатический парадокс",
+      "опыт с бочкой Паскаль"
+    ],
+    "clips": []
+  },
+  {
+    "id": "dbd273928d8aa83e2539d0dff7d9ffcf",
+    "provider": "rutube",
+    "title": "Дисперсия и спектр света",
+    "source": "GetAClass",
+    "duration": 228,
+    "poster": "https://pic.rtbcdn.ru/video/24/d0/24d0895646aa80ebd187c8210ad1f583.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "дисперсия",
+      "спектр",
+      "призма",
+      "преломление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d0e6c29fc44ac78ae38884a1c859b8ac",
+    "provider": "rutube",
+    "title": "Загадки кровяного давления",
+    "source": "GetAClass",
+    "duration": 485,
+    "poster": "https://pic.rtbcdn.ru/video/6a/64/6a64cb754fb6d03c7b5abfdf23c1fc5c.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "кровяное давление",
+      "тонометр",
+      "манжета",
+      "мм ртутного столба"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c80f04b46d6c43a59c190a3462460ae0",
+    "provider": "rutube",
+    "title": "Капиллярный вечный двигатель",
+    "source": "GetAClass",
+    "duration": 372,
+    "poster": "https://pic.rtbcdn.ru/video/a9/66/a96624e901e634864c7d68f497b63446.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "вечный двигатель",
+      "закон сохранения энергии",
+      "капиллярный эффект",
+      "капилляр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d7cb9f233b1e83686875b1ea7212a5c4",
+    "provider": "rutube",
+    "title": "Кипение и конденсация",
+    "source": "GetAClass",
+    "duration": 257,
+    "poster": "https://pic.rtbcdn.ru/video/77/7a/777a9226b9fc53d6b1c9a94a924e49b3.jpg",
+    "rank": 4.5,
+    "age_min": 8,
+    "topics": [
+      "кипение",
+      "конденсация",
+      "водяной пар",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d3a1b43357d771159b12f23f4b3b6538",
+    "provider": "rutube",
+    "title": "Почему лампа светится после выключения?",
+    "source": "GetAClass",
+    "duration": 511,
+    "poster": "https://pic.rtbcdn.ru/video/8c/a0/8ca0d3b95991ea515787a4f1cb03a94b.jpg",
+    "rank": 4.5,
+    "age_min": 9,
+    "topics": [
+      "газоразрядная лампа",
+      "датчик света",
+      "послесвечение",
+      "светодиодная лампа"
+    ],
+    "clips": []
+  },
+  {
+    "id": "558668654687ff9a774190dacf307efd",
+    "provider": "rutube",
+    "title": "Распространение света и световые лучи",
+    "source": "GetAClass",
+    "duration": 169,
+    "poster": "https://pic.rtbcdn.ru/video/82/af/82af2b13c8c711e355fa23f8d878fe5d.jpg",
+    "rank": 4.5,
+    "age_min": 8,
+    "topics": [
+      "однородная среда",
+      "прямолинейно",
+      "узкий пучок света",
+      "рассеивают"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d35d4e9cf5fe8539d90e7e5f62ee7823",
+    "provider": "rutube",
+    "title": "Что такое электрическое напряжение?",
+    "source": "GetAClass",
+    "duration": 562,
+    "poster": "https://pic.rtbcdn.ru/video/b4/bf/b4bff74059c6cd40c752d4c23f7ff3c8.jpg",
+    "rank": 4.39,
+    "age_min": 10,
+    "topics": [
+      "электрическое напряжение",
+      "электродвижущая сила",
+      "потенциал",
+      "разность потенциалов"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f48d9a921c8ea66ca2aecc7ffd919431",
+    "provider": "rutube",
+    "title": "За счёт чего сифон перекачивает воду?",
+    "source": "GetAClass",
+    "duration": 763,
+    "poster": "https://pic.rtbcdn.ru/video/5e/0c/5e0c3c9db99b8bd9ab5000eafb68eb36.jpg",
+    "rank": 4.38,
+    "age_min": 9,
+    "topics": [
+      "сифон",
+      "атмосферное давление",
+      "сообщающиеся сосуды",
+      "сила тяжести"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1cfab8dfe697c8e52021f1ae8988d3d2",
+    "provider": "rutube",
+    "title": "Потенциальная и кинетическая энергия",
+    "source": "GetAClass",
+    "duration": 800,
+    "poster": "https://pic.rtbcdn.ru/video/7e/21/7e2153b555b1b3fa129d115fb6c3e33f.jpg",
+    "rank": 4.2,
+    "age_min": 9,
+    "topics": [
+      "энергия",
+      "потенциальная энергия",
+      "кинетическая энергия",
+      "закон сохранения энергии"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fe9c6a1bac45ced8daf8fd108fea03e8",
+    "provider": "rutube",
+    "title": "Бочка Паскаля вверх ногами",
+    "source": "GetAClass",
+    "duration": 60,
+    "poster": "https://pic.rtbcdn.ru/video/ce/1e/ce1eecfe1b2a0888c26786914cde6bc6.jpg",
+    "rank": 4,
+    "age_min": 9,
+    "topics": [
+      "атмосферное давление",
+      "понижение давления",
+      "разности давлений"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e288c5d529f675c24856b16a0a7f73da",
+    "provider": "rutube",
+    "title": "Венцы от сосновой пыльцы",
+    "source": "GetAClass",
+    "duration": 285,
+    "poster": "https://pic.rtbcdn.ru/video/2026-05-13/df/37/df37bd5eca89cbf9d9a52bcdd163ac8b.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "небесное явление",
+      "рассеяние света",
+      "дифракция",
+      "длина волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "80d54fbfd7d3dc8c91f93409cd959517",
+    "provider": "rutube",
+    "title": "Воздушный насос",
+    "source": "GetAClass",
+    "duration": 376,
+    "poster": "https://pic.rtbcdn.ru/video/13/84/1384e6152eb2238db3e71722cb08adbc.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "воздушный насос",
+      "давление",
+      "вакуум",
+      "поршень"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6000fa2238b61cdc0a0be5e315c8773d",
+    "provider": "rutube",
+    "title": "Всплеск песка",
+    "source": "GetAClass",
+    "duration": 314,
+    "poster": "https://pic.rtbcdn.ru/video/cd/11/cd11d9d0ce75dca3fdac99155dae52cb.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "сыпучие материалы",
+      "кратер",
+      "замедленная съемка",
+      "гигроскопична"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a4145094faa0e2f10bfec7fe330098d0",
+    "provider": "rutube",
+    "title": "Две пружины: вверх или вниз?",
+    "source": "GetAClass",
+    "duration": 434,
+    "poster": "https://pic.rtbcdn.ru/video/d5/6d/d56d3a2c0c77f89046d8d7b75593acd2.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "пружина",
+      "груз",
+      "веревочка",
+      "последовательное соединение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "00cac054e3e7258336e56453f8ac636f",
+    "provider": "rutube",
+    "title": "Закон паскаля в действии",
+    "source": "GetAClass",
+    "duration": 59,
+    "poster": "https://pic.rtbcdn.ru/video/2026-05-15/4d/9c/4d9cabf8eaea08fa07932e9454607eb8.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "качественное объяснение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c39476ebf7311440c5a857f5f6da757f",
+    "provider": "rutube",
+    "title": "Звук гофрированной трубы",
+    "source": "GetAClass",
+    "duration": 408,
+    "poster": "https://pic.rtbcdn.ru/video/09/4a/094af863b893716a8a0dbc1cbfb315df.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "частота",
+      "герц",
+      "гармоники",
+      "основной тон"
+    ],
+    "clips": []
+  },
+  {
+    "id": "626e7223c5abe66e4e91ad754a587801",
+    "provider": "rutube",
+    "title": "Как замерзает водяная капля?",
+    "source": "GetAClass",
+    "duration": 199,
+    "poster": "https://pic.rtbcdn.ru/video/57/8d/578d51d10c31d66052babc0fd1a405f2.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "фронт замерзания",
+      "плотность",
+      "объём",
+      "коническое остриё"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a1a1db93d1cfc11a3d8000c48fc80034",
+    "provider": "rutube",
+    "title": "Как измерили расстояние до Луны ● 1",
+    "source": "GetAClass",
+    "duration": 503,
+    "poster": "https://pic.rtbcdn.ru/video/03/8c/038c0e790af124072322d5012130f14d.jpg",
+    "rank": 4,
+    "age_min": 9,
+    "topics": [
+      "лунное затмение",
+      "земная тень",
+      "гелиоцентрическая система",
+      "конус"
+    ],
+    "clips": []
+  },
+  {
+    "id": "eda555fa01bb8b302700d29edb588e8a",
+    "provider": "rutube",
+    "title": "Луч лазера в мыльном пузыре ● 1",
+    "source": "GetAClass",
+    "duration": 66,
+    "poster": "https://pic.rtbcdn.ru/video/e2/81/e281bf7e0a4b54b0b8bb5169bb8ad4ce.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "световод",
+      "луч лазера"
+    ],
+    "clips": []
+  },
+  {
+    "id": "37d5bb3beea5d481e05a043da0875325",
+    "provider": "rutube",
+    "title": "Механика верёвочной петли ● 2",
+    "source": "GetAClass",
+    "duration": 533,
+    "poster": "https://pic.rtbcdn.ru/video/82/07/82077461bd5b6175be681248523a0c22.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "баллистическая антенна",
+      "скорость вращения",
+      "сила тяжести",
+      "начальная скорость"
+    ],
+    "clips": []
+  },
+  {
+    "id": "de4e8fc0cc7d9c0515c869e7ef1fe61d",
+    "provider": "rutube",
+    "title": "Непростое равновесие",
+    "source": "GetAClass",
+    "duration": 60,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-12/87/8a/878a9004a4ec3d847b68d3b9ac7381df.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "масса",
+      "устойчивость",
+      "свойства устойчивости"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4ddd4d56d2021e4f23bed553a21952ee",
+    "provider": "rutube",
+    "title": "Оптические каустики",
+    "source": "GetAClass",
+    "duration": 156,
+    "poster": "https://pic.rtbcdn.ru/video/50/9b/509b38491f48593406d2bd8abe2c8e11.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "оптическая каустика",
+      "фокус",
+      "собирающие линзы",
+      "рассеивающие линзы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "186c4403b28cd8184fa63fa25ffbed63",
+    "provider": "rutube",
+    "title": "Парадокс пожарного ствола ● 3",
+    "source": "GetAClass",
+    "duration": 317,
+    "poster": "https://pic.rtbcdn.ru/video/42/af/42af4c811aa6d94b3228b64849b6bf3b.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "парадокс пожарного ствола",
+      "реактивная сила",
+      "инерция",
+      "умозрение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8559fa9a7e48ebf3829b4281f09e2b8c",
+    "provider": "rutube",
+    "title": "Плавание тел в воде с пузырями",
+    "source": "GetAClass",
+    "duration": 181,
+    "poster": "https://pic.rtbcdn.ru/video/6f/98/6f98400bd80513d5b7a84b7d3aebf01a.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "средняя плотность",
+      "плотность воды",
+      "растворилась",
+      "воздушный компрессор"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8f84b19c07c58208b99adb8faf7ccaf1",
+    "provider": "rutube",
+    "title": "Почему вечный двигатель невозможен?",
+    "source": "GetAClass",
+    "duration": 241,
+    "poster": "https://pic.rtbcdn.ru/video/67/ae/67ae70ddce92e819c86e8964d0fee31b.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "вечный двигатель",
+      "Перпетуумобеля",
+      "маховик",
+      "трение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c19ebacf36a7075db57f8e97dddf279d",
+    "provider": "rutube",
+    "title": "Пульсирующая тепловая трубка",
+    "source": "GetAClass",
+    "duration": 400,
+    "poster": "https://pic.rtbcdn.ru/video/4e/2d/4e2da875f2275605c03d865dc49b4b3a.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "пульсирующее кипение",
+      "реактивная струя",
+      "пар",
+      "давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2c3fab70d6ab9b45f76f0be301270def",
+    "provider": "rutube",
+    "title": "Самоцентрирующаяся ременная передача",
+    "source": "GetAClass",
+    "duration": 270,
+    "poster": "https://pic.rtbcdn.ru/video/fd/86/fd868cd961c2b7aa10ed4aa28b1e6588.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "ременная передача",
+      "ведущий валик",
+      "ведомый валик",
+      "цилиндрическая форма"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5d31b87c463ff3d6fd4639217303ce2b",
+    "provider": "rutube",
+    "title": "Световая окружность",
+    "source": "GetAClass",
+    "duration": 60,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-22/cc/8e/cc8e521b3a4deba01274b1449983b784.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "луч",
+      "пятно",
+      "окружность",
+      "явление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d9b50ebca2fe0b7de7e7701fc266526c",
+    "provider": "rutube",
+    "title": "Сложение движений и исчезновение буквы",
+    "source": "GetAClass",
+    "duration": 156,
+    "poster": "https://pic.rtbcdn.ru/video/08/20/0820897ef2eeff1bfefe5a3f8155c8ec.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "продольная ось",
+      "вертикальная ось",
+      "трение",
+      "скорости"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c0dfe3b27b2d1ae83701b55f7a050bdf",
+    "provider": "rutube",
+    "title": "Создаёт ли пламя горелки реактивную тягу?",
+    "source": "GetAClass",
+    "duration": 367,
+    "poster": "https://pic.rtbcdn.ru/video/79/84/7984ac2c4fb3add67c9760c5c2f7afe4.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "реактивная тяга",
+      "сопло",
+      "воздушно-газовая смесь",
+      "участок низ компенсированного давления"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3e29f9fcff9d8632e852ee01b41eb478",
+    "provider": "rutube",
+    "title": "Тайны колумбова яйца",
+    "source": "GetAClass",
+    "duration": 436,
+    "poster": "https://pic.rtbcdn.ru/video/3a/27/3a27d3674be8de640fd6000ba77dd7df.jpg",
+    "rank": 4,
+    "age_min": 10,
+    "topics": [
+      "центр тяжести",
+      "устойчивое положение",
+      "неустойчивое положение",
+      "момент инерции"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7ea6fb99f8d7335dce8573f4faf1cb2f",
+    "provider": "rutube",
+    "title": "Физика водяных бомбочек",
+    "source": "GetAClass",
+    "duration": 522,
+    "poster": "https://pic.rtbcdn.ru/video/5d/11/5d116fcee6e86efd968b06efba37c032.jpg",
+    "rank": 4,
+    "age_min": 8,
+    "topics": [
+      "потенциальная энергия",
+      "кинетическая энергия",
+      "давление",
+      "объем"
+    ],
+    "clips": []
+  },
+  {
+    "id": "462d174b0d5a89be72dbb144207bab6f",
+    "provider": "rutube",
+    "title": "Что такое электрический ток?",
+    "source": "GetAClass",
+    "duration": 746,
+    "poster": "https://pic.rtbcdn.ru/video/6a/c7/6ac7c759ef63a31dd6e466a3158465f5.jpg",
+    "rank": 3.97,
+    "age_min": 9,
+    "topics": [
+      "электрический ток",
+      "направление тока",
+      "величина тока",
+      "положительный заряд"
+    ],
+    "clips": []
+  },
+  {
+    "id": "63f76b5fe30012bc7edc1c96c7075981",
+    "provider": "rutube",
+    "title": "Пузыри в газировке",
+    "source": "GetAClass",
+    "duration": 574,
+    "poster": "https://pic.rtbcdn.ru/video/b7/9b/b79b196afb5813eae5d67e1cdd201914.jpg",
+    "rank": 3.83,
+    "age_min": 8,
+    "topics": [
+      "углекислый газ",
+      "давление",
+      "угольная кислота",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4045d2ac165c2af9f49c9e00553fa35c",
+    "provider": "rutube",
+    "title": "Авторотация 1 ● Рёв быка",
+    "source": "GetAClass",
+    "duration": 583,
+    "poster": "https://pic.rtbcdn.ru/video/7c/1f/7c1f7b07c2e6007ceb64bc54e103b046.jpg",
+    "rank": 3.78,
+    "age_min": 10,
+    "topics": [
+      "авторотация",
+      "скоростная камера",
+      "чистота (звука/вращения)",
+      "колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b3ca57244d93dfa764ca2d72e2eef2dc",
+    "provider": "rutube",
+    "title": "Взрывающаяся капля",
+    "source": "GetAClass",
+    "duration": 508,
+    "poster": "https://pic.rtbcdn.ru/video/37/95/379528bb7a2b2ff6384a7e92bf16cc6e.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "поверхностное натяжение",
+      "смачивание",
+      "испарение",
+      "эффект Марангони"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0b7a295d733660ff7ef1a4682073d3fd",
+    "provider": "rutube",
+    "title": "Магнитная монета вас не подведёт",
+    "source": "GetAClass",
+    "duration": 463,
+    "poster": "https://pic.rtbcdn.ru/video/0b/e7/0be7ceb87e90adc8145ef839493fea33.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "неодимовый магнит",
+      "подкручивание",
+      "замедленная съемка",
+      "магнитное поле Земли"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3ae0f41de2d90d2b0657e9f8bad02060",
+    "provider": "rutube",
+    "title": "Манометр",
+    "source": "GetAClass",
+    "duration": 390,
+    "poster": "https://pic.rtbcdn.ru/video/37/cd/37cdf497d9abbb1d8ed4146e313108f0.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "манометр",
+      "давление жидкости",
+      "давление газа",
+      "У-образный манометр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c12930862469036abbc172a571bd4f99",
+    "provider": "rutube",
+    "title": "Масса тела и её измерение",
+    "source": "GetAClass",
+    "duration": 458,
+    "poster": "https://pic.rtbcdn.ru/video/61/72/617218ef2084a6c7d266bc999e2b3d55.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "масса",
+      "физика",
+      "тележка",
+      "пружина"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6186cdbd7faf29ad3558bdde1b4dfe04",
+    "provider": "rutube",
+    "title": "Микроскоп",
+    "source": "GetAClass",
+    "duration": 216,
+    "poster": "https://pic.rtbcdn.ru/video/50/0d/500df38b931749a893bc46da970f644d.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "микроскоп",
+      "увеличенное изображение",
+      "собирающие линзы",
+      "объектив"
+    ],
+    "clips": []
+  },
+  {
+    "id": "51c8fbce4eaf1ecc6ae902cfcfb8e0db",
+    "provider": "rutube",
+    "title": "Направленная передача звука",
+    "source": "GetAClass",
+    "duration": 222,
+    "poster": "https://pic.rtbcdn.ru/video/de/80/de80e25d05dc966b6f95933bc69a96e7.jpg",
+    "rank": 3.5,
+    "age_min": 8,
+    "topics": [
+      "громкость",
+      "распространение звука",
+      "колебания",
+      "мембрана"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fb0ebd4c78d6bca4db19a2abe1a1d548",
+    "provider": "rutube",
+    "title": "Опыты со шлангом ● 1",
+    "source": "GetAClass",
+    "duration": 148,
+    "poster": "https://pic.rtbcdn.ru/video/28/4c/284c6ea143fa7e153b8ecc698e564604.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "давление",
+      "скорость струи"
+    ],
+    "clips": []
+  },
+  {
+    "id": "75c706234179956c722b5debbb9640ee",
+    "provider": "rutube",
+    "title": "Отражение звука: эхо и эхолот",
+    "source": "GetAClass",
+    "duration": 295,
+    "poster": "https://pic.rtbcdn.ru/video/c1/1b/c11b0af0e0c94693615112bb35d7fb17.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "эхо",
+      "отражение звука",
+      "звуковая дорожка",
+      "скорость звука"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c68454dcacfbed271a684ed9a6daecaf",
+    "provider": "rutube",
+    "title": "Охлаждение испарением",
+    "source": "GetAClass",
+    "duration": 227,
+    "poster": "https://pic.rtbcdn.ru/video/33/3c/333c6e4b84e58d7f195743d6b211e055.jpg",
+    "rank": 3.5,
+    "age_min": 8,
+    "topics": [
+      "испарение",
+      "теплота",
+      "температура окружающего воздуха",
+      "влажный термометр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e5f68ade31fab7a60e0b218b74ca609a",
+    "provider": "rutube",
+    "title": "Почему она так плавает?",
+    "source": "GetAClass",
+    "duration": 384,
+    "poster": "https://pic.rtbcdn.ru/video/2025-09-16/91/48/914821072408c75e89a0be5afbdc938f.jpg",
+    "rank": 3.5,
+    "age_min": 9,
+    "topics": [
+      "вращающий момент",
+      "центр тяжести",
+      "силы гидростатического давления",
+      "сила Архимеда"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b00cb3bef3d860218ef49ac3461cc98e",
+    "provider": "rutube",
+    "title": "Скорость звука",
+    "source": "GetAClass",
+    "duration": 233,
+    "poster": "https://pic.rtbcdn.ru/video/48/7f/487f7233a3c2f09401de8faac7d2ed3a.jpg",
+    "rank": 3.5,
+    "age_min": 8,
+    "topics": [
+      "немгновенно",
+      "дистанция",
+      "кадры в секунду",
+      "интервал времени"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4203817e37292d4fea31a3cfecab0e98",
+    "provider": "rutube",
+    "title": "Момент силы",
+    "source": "GetAClass",
+    "duration": 565,
+    "poster": "https://pic.rtbcdn.ru/video/be/fe/befe07e5ef3364d3641b0edac47161fc.jpg",
+    "rank": 3.38,
+    "age_min": 9,
+    "topics": [
+      "момент силы",
+      "ось вращения",
+      "рычаг",
+      "плечо силы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4f72945316f96a1c5bd60796788d0712",
+    "provider": "rutube",
+    "title": "Как измерили расстояния до ближайших звёзд?",
+    "source": "GetAClass",
+    "duration": 576,
+    "poster": "https://pic.rtbcdn.ru/video/4f/5c/4f5c27680e19b4c0f876c3451a676050.jpg",
+    "rank": 3.32,
+    "age_min": 9,
+    "topics": [
+      "параллакс",
+      "световой год",
+      "парсек",
+      "угловая секунда"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2c6cb00d3f80c5a248c6c039871d54e9",
+    "provider": "rutube",
+    "title": "Магнитный шарик и его необычное движение",
+    "source": "GetAClass",
+    "duration": 790,
+    "poster": "https://pic.rtbcdn.ru/video/d7/12/d712a18ed5fd4dbd1a1e8cf2685687ad.jpg",
+    "rank": 3.25,
+    "age_min": 9,
+    "topics": [
+      "неодимовый магнит",
+      "стальная спица",
+      "сила трения",
+      "коэффициент трения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "bb5cb6a3f8e9a76e1d0db2a21d3ff885",
+    "provider": "rutube",
+    "title": "Атмосферное давление",
+    "source": "GetAClass",
+    "duration": 630,
+    "poster": "https://pic.rtbcdn.ru/video/2c/a1/2ca1984552dbd4bba7771594cd3f7fcb.jpg",
+    "rank": 3.05,
+    "age_min": 9,
+    "topics": [
+      "атмосферное давление",
+      "воздушный океан",
+      "поршень",
+      "вакуумный насос"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c737ddad3f43e15fbf572d3fd49f601a",
+    "provider": "rutube",
+    "title": "Авторотация 2 ● Планирующая пластина",
+    "source": "GetAClass",
+    "duration": 506,
+    "poster": "https://pic.rtbcdn.ru/video/85/09/850902afd542017e8bc4222b8630383c.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "авторотация",
+      "планирующая пластина",
+      "скорость поступательного движения",
+      "угол планирования"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e8ff7d9be9e508b9c0c054b80262537e",
+    "provider": "rutube",
+    "title": "Блуждающие лучи в мыльной плёнке",
+    "source": "GetAClass",
+    "duration": 414,
+    "poster": "https://pic.rtbcdn.ru/video/dd/43/dd43a3650069f0fadd33f6428701dce5.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "мыльный раствор",
+      "плёнка",
+      "лазерная указка",
+      "луч"
+    ],
+    "clips": []
+  },
+  {
+    "id": "da4884b7ebbce267d1fdb1666b019e45",
+    "provider": "rutube",
+    "title": "Быстрее ветра и против ветра ● 1",
+    "source": "GetAClass",
+    "duration": 427,
+    "poster": "https://pic.rtbcdn.ru/video/e3/2f/e32f835e4336a9573b35ee924bebba1a.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "трансмиссия",
+      "винт самолета",
+      "относительная скорость",
+      "центр вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c63a2deb5d3d68f9519bafa18758388c",
+    "provider": "rutube",
+    "title": "Вертушка Фейнмана ● 3",
+    "source": "GetAClass",
+    "duration": 441,
+    "poster": "https://pic.rtbcdn.ru/video/97/3c/973c66752166612f6649959ffc42d85b.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "обратная вертушка",
+      "турбинка на всасывание",
+      "реактивная струя",
+      "вихрь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "afd3e7c1c88b9a72bf8910c77268948d",
+    "provider": "rutube",
+    "title": "Всегда ли звук — это волна?",
+    "source": "GetAClass",
+    "duration": 493,
+    "poster": "https://pic.rtbcdn.ru/video/2025-03-24/94/2b/942bdb90add1ed592916d3a8d7083262.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "звуковая волна",
+      "область сжатия",
+      "область разряжения",
+      "скорость звука"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5c81bd0f83c2b3cf91060a5d261ab1a2",
+    "provider": "rutube",
+    "title": "Геометрическая оптика: мир через трубу",
+    "source": "GetAClass",
+    "duration": 298,
+    "poster": "https://pic.rtbcdn.ru/video/57/8d/578d1d7886cddfe7c3c6eb146cdeb5e4.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "геометрическая оптика",
+      "отражение света",
+      "калейдоскоп",
+      "дюралевые уголки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0d961b60ed61c106638028377ba29b62",
+    "provider": "rutube",
+    "title": "Гигантская звуковая пластина",
+    "source": "GetAClass",
+    "duration": 378,
+    "poster": "https://pic.rtbcdn.ru/video/0a/b7/0ab7c47dee5ed12e7505b1293e225da9.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "колебания",
+      "перескок",
+      "демонстрационная установка",
+      "нейтральное положение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "918082e560ad6b4c1ae944dec1640486",
+    "provider": "rutube",
+    "title": "Гравитационный арбалет",
+    "source": "GetAClass",
+    "duration": 44,
+    "poster": "https://pic.rtbcdn.ru/video/2026-05-12/d3/d1/d3d1661aef796d201020d2803a5b5ee5.jpg",
+    "rank": 3,
+    "age_min": 7,
+    "topics": [
+      "блок",
+      "груз",
+      "резинка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "55d16f382082cfeab92ac31cfdba57ff",
+    "provider": "rutube",
+    "title": "Загадочное тёмное пятно",
+    "source": "GetAClass",
+    "duration": 59,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-22/79/d8/79d8be3d3d23b0308ea2729b07b73053.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "ореол",
+      "вертикально",
+      "угол"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f292357a206c6743bf0a54a9c1a3eba4",
+    "provider": "rutube",
+    "title": "Как мы работаем 2 - Физика в опытах и экспериментах",
+    "source": "GetAClass",
+    "duration": 143,
+    "poster": "https://pic.rtbcdn.ru/video/b4/18/b4188ddcfb89d234888e4aa7aa820b84.jpg",
+    "rank": 3,
+    "age_min": 7,
+    "topics": [
+      "слинки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "65e596923723221821189260b14c827c",
+    "provider": "rutube",
+    "title": "Какая сила удерживает бумагу?",
+    "source": "GetAClass",
+    "duration": 390,
+    "poster": "https://pic.rtbcdn.ru/video/b5/0a/b50adaab41097ecc70fb70f594169433.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "атмосферное давление",
+      "инерция",
+      "дециметры",
+      "килопаскаль"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4963f2764d1ca714f909e1b5d8993da4",
+    "provider": "rutube",
+    "title": "Камера-обскура",
+    "source": "GetAClass",
+    "duration": 239,
+    "poster": "https://pic.rtbcdn.ru/video/75/f0/75f02d63c15cc6c02d2328ede7ad6e49.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "камера-обскура",
+      "прямолинейные световые лучи",
+      "выдержка",
+      "резкость изображения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "94089036bddf0f161688191cdcf023ea",
+    "provider": "rutube",
+    "title": "Кельтский камень",
+    "source": "GetAClass",
+    "duration": 533,
+    "poster": "https://pic.rtbcdn.ru/video/c2/e3/c2e35053905dd36d327dfdeab233e215.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "кельтский камень",
+      "келья лодочка",
+      "против часовой стрелки",
+      "по часовой стрелке"
+    ],
+    "clips": []
+  },
+  {
+    "id": "950587d454081f316b550838c1dd46cb",
+    "provider": "rutube",
+    "title": "Клин и винт",
+    "source": "GetAClass",
+    "duration": 217,
+    "poster": "https://pic.rtbcdn.ru/video/49/48/49487b38b3b9740d8108fa475f73c6e6.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "простой механизм",
+      "наклонная плоскость",
+      "выигрыш в силе",
+      "работа (в физике)"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c199653f134de9294a17436e47b43d03",
+    "provider": "rutube",
+    "title": "Когда сделана эта гравюра?",
+    "source": "GetAClass",
+    "duration": 401,
+    "poster": "https://pic.rtbcdn.ru/video/f1/fa/f1fab2253126413441734718d3a713f5.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "гравюра",
+      "астрономия",
+      "средневековый",
+      "X век"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6a09939b0adfca280639e5aa30acfb7c",
+    "provider": "rutube",
+    "title": "Кумулятивные струи",
+    "source": "GetAClass",
+    "duration": 38,
+    "poster": "https://pic.rtbcdn.ru/video/2025-01-05/7f/d0/7fd0e4eacfeee5a5a01cfbad36d403e7.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "кумулятивные струи",
+      "воздушный колодец",
+      "поверхностное натяжение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "73bc4a793ddcc9ed8cd34d160a34654d",
+    "provider": "rutube",
+    "title": "Купола и арки",
+    "source": "GetAClass",
+    "duration": 229,
+    "poster": "https://pic.rtbcdn.ru/video/3f/7a/3f7a59e79b048ce2bbcc9789c292b51b.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "арка",
+      "распирают друг друга",
+      "пролёт",
+      "акведуки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "36b516d3bf40fd570b0ef8845e67d46c",
+    "provider": "rutube",
+    "title": "Летающая гречка",
+    "source": "GetAClass",
+    "duration": 53,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-20/ef/c3/efc3f05d5e06fb61891952d1e5e4ad0c.jpg",
+    "rank": 3,
+    "age_min": 8,
+    "topics": [
+      "струбцина",
+      "скоростная съёмка",
+      "явление",
+      "законы школьной физики"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a00a71b0d65e4d8304066774c2523b07",
+    "provider": "rutube",
+    "title": "Магнитное наклонение",
+    "source": "GetAClass",
+    "duration": 500,
+    "poster": "https://pic.rtbcdn.ru/video/4c/74/4c74b640896eb8f8dc070b06fd31522c.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "магнитное наклонение",
+      "силовые линии магнитного поля",
+      "горизонталь",
+      "вертикаль"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b7e7d2d1e04f0998a43b9d8cbcd1116e",
+    "provider": "rutube",
+    "title": "Мгновенный центр вращения",
+    "source": "GetAClass",
+    "duration": 204,
+    "poster": "https://pic.rtbcdn.ru/video/ce/f6/cef66e622d0c43ee8ee5bd90ef835cbc.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "поступательное движение",
+      "вращение вокруг оси",
+      "мгновенный центр вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4b2833001c256492c532e76a02a54bf3",
+    "provider": "rutube",
+    "title": "Мёртвая петля",
+    "source": "GetAClass",
+    "duration": 498,
+    "poster": "https://pic.rtbcdn.ru/video/ae/d9/aed9e28abf975f965a48ab604b53ab9a.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "мёртвая петля",
+      "опора в воздухе",
+      "закон сохранения энергии",
+      "сила тяжести"
+    ],
+    "clips": []
+  },
+  {
+    "id": "af771ad01acf7558c9ad06046da28b51",
+    "provider": "rutube",
+    "title": "Опыты со шлангом ● 2",
+    "source": "GetAClass",
+    "duration": 212,
+    "poster": "https://pic.rtbcdn.ru/video/02/90/02904f5cf0db268fe051266be47efb8a.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "закон сохранения энергии",
+      "вязкая жидкость",
+      "трение",
+      "сечение шланга"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f83cf9e11baefad00ba8654a576d5dfb",
+    "provider": "rutube",
+    "title": "Отражение света от плоского зеркала",
+    "source": "GetAClass",
+    "duration": 190,
+    "poster": "https://pic.rtbcdn.ru/video/97/2e/972e54239eeba988cde0be0b3cf7a465.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "зеркальное отражение",
+      "световой луч",
+      "плоское зеркало",
+      "угол падения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d8c02e7e9de7cb38aee81c2612b756c7",
+    "provider": "rutube",
+    "title": "Отыщите линзу!",
+    "source": "GetAClass",
+    "duration": 355,
+    "poster": "https://pic.rtbcdn.ru/video/90/86/908669c41925050fba0dcb31066613bc.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "оптика",
+      "линза",
+      "предмет",
+      "изображение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "82d7093364707421e4d3980a443d2198",
+    "provider": "rutube",
+    "title": "Ошибка Перельмана",
+    "source": "GetAClass",
+    "duration": 185,
+    "poster": "https://pic.rtbcdn.ru/video/bc/60/bc60dd8280a18a1a5573201dd68a3cca.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "реактивный двигатель",
+      "гребной винт",
+      "трансмиссия",
+      "закон сохранения импульса"
+    ],
+    "clips": []
+  },
+  {
+    "id": "77963537a28c99c1f0c6286247fe49e1",
+    "provider": "rutube",
+    "title": "Парадокс вытекающей воды",
+    "source": "GetAClass",
+    "duration": 400,
+    "poster": "https://pic.rtbcdn.ru/video/b5/11/b5114ddd81867d408deafdb9901977cb.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "сила тяжести",
+      "второй закон Ньютона",
+      "силы сопротивления",
+      "разность давлений"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ed58185d3b8cc962acb3f43ae125f8d3",
+    "provider": "rutube",
+    "title": "Парадокс пожарного ствола ● 1",
+    "source": "GetAClass",
+    "duration": 282,
+    "poster": "https://pic.rtbcdn.ru/video/55/69/55698c757b6f804dedcb2b0cf808732a.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "реактивное движение",
+      "реактивная тяга",
+      "объемный расход воды",
+      "массовый расход"
+    ],
+    "clips": []
+  },
+  {
+    "id": "825055e99ccd0917a350b2798966c682",
+    "provider": "rutube",
+    "title": "Паровой удар",
+    "source": "GetAClass",
+    "duration": 287,
+    "poster": "https://pic.rtbcdn.ru/video/e8/a4/e8a41d8fb27a45f4fede609bcf47a502.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "кипение",
+      "водяной пар",
+      "конденсация",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8b834e90cad179743693bd0999103093",
+    "provider": "rutube",
+    "title": "Почему чаинки собираются в центре стакана?",
+    "source": "GetAClass",
+    "duration": 330,
+    "poster": "https://pic.rtbcdn.ru/video/c1/dd/c1dd58b857fb340ead07f02758e99b8b.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "центробежная сила",
+      "инерция",
+      "разность уровней",
+      "разность давлений"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7fb25c67fead977a4e2efea870e76fc0",
+    "provider": "rutube",
+    "title": "Приливная волна в тарелке",
+    "source": "GetAClass",
+    "duration": 267,
+    "poster": "https://pic.rtbcdn.ru/video/2025-06-10/12/04/1204e047bc103dc6a7d60a7a61133529.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "система отсчёта",
+      "неинерциальная система отсчёта",
+      "центробежная сила",
+      "вязкость"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fc6049ab6613fd723c31a748c4f8da58",
+    "provider": "rutube",
+    "title": "Температура и её измерение",
+    "source": "GetAClass",
+    "duration": 268,
+    "poster": "https://pic.rtbcdn.ru/video/c2/13/c21317671616ab22d8a2ba25dbc05246.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "тепловое расширение",
+      "капилляр",
+      "шкала Цельсия",
+      "шкала Фаренгейта"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9aacce475374ce9d6ee7b5a2638559a4",
+    "provider": "rutube",
+    "title": "Тенсегрити",
+    "source": "GetAClass",
+    "duration": 331,
+    "poster": "https://pic.rtbcdn.ru/video/2025-01-27/05/fe/05fe4f3e2a5bf041dfcad32980d803ab.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "тенсегрити",
+      "целостность натяжение",
+      "Ричард бакминстер Фуллер",
+      "геодезические купола"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6131b01db7e595a45d405735a64ddf36",
+    "provider": "rutube",
+    "title": "Удар ещё удар",
+    "source": "GetAClass",
+    "duration": 259,
+    "poster": "https://pic.rtbcdn.ru/video/2026-03-25/19/ef/19ef52d4ee7fd0cc5489f373389d89a1.jpg",
+    "rank": 3,
+    "age_min": 9,
+    "topics": [
+      "маятник",
+      "период колебаний",
+      "импульс",
+      "энергия"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b8099b06af35a690510f4396621204be",
+    "provider": "rutube",
+    "title": "Физика бумажного самолётика",
+    "source": "GetAClass",
+    "duration": 510,
+    "poster": "https://pic.rtbcdn.ru/video/31/6e/316ed0e6d08930b48333af2ee9733a74.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "планер",
+      "глиссада",
+      "динамическое качество",
+      "угол атаки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0f836754275e3267e828a20e4b2a811e",
+    "provider": "rutube",
+    "title": "Фокус с цепочкой и кольцом",
+    "source": "GetAClass",
+    "duration": 320,
+    "poster": "https://pic.rtbcdn.ru/video/2024-12-11/e9/8a/e98a39662e50b93464e2412dd226b843.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "силы природы",
+      "линейная плотность",
+      "натяжение",
+      "скорость волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "91948bcec5f6c54f82b7aca68dba83ca",
+    "provider": "rutube",
+    "title": "Центр масс",
+    "source": "GetAClass",
+    "duration": 475,
+    "poster": "https://pic.rtbcdn.ru/video/e2/e4/e2e4e22c2b9e84cb8b98dbf850178188.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "центр масс",
+      "механическая система",
+      "внешние силы",
+      "прямолинейно и равномерно"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d3358e3b980e4617c15b52df95575d4e",
+    "provider": "rutube",
+    "title": "Электрофор Вольта и коронный разряд",
+    "source": "GetAClass",
+    "duration": 260,
+    "poster": "https://pic.rtbcdn.ru/video/3e/30/3e30da8a752341338d94d75323ce9f31.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "электрофор Вольта",
+      "потенциал",
+      "заряд",
+      "искровой разряд"
+    ],
+    "clips": []
+  },
+  {
+    "id": "45837a4db580ec2fb9c448580f2918ba",
+    "provider": "rutube",
+    "title": "Электрофор Вольта: как он работает?",
+    "source": "GetAClass",
+    "duration": 493,
+    "poster": "https://pic.rtbcdn.ru/video/b6/2b/b62b715c06bb54177a7cc044b71a7cf6.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "Электрофор",
+      "Заземление",
+      "Статические заряды",
+      "Электрическое поле"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0362ae04cf0e0e7736e5eda3c669986c",
+    "provider": "rutube",
+    "title": "Эффект Коанда ● 1",
+    "source": "GetAClass",
+    "duration": 490,
+    "poster": "https://pic.rtbcdn.ru/video/d3/bc/d3bc05af243593e4c5a5d6dce485c24c.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "эффект Коанда",
+      "вязкость",
+      "вязкое трение",
+      "инерция"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c5e0eb71d939fdb9453590229bc2af77",
+    "provider": "rutube",
+    "title": "Эффект Оберта",
+    "source": "GetAClass",
+    "duration": 262,
+    "poster": "https://pic.rtbcdn.ru/video/ee/c6/eec6ce9b672e34361d94def5bc3cdb89.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "эффект Оберта",
+      "парадокс Оберта",
+      "ракетостроение",
+      "космонавтика"
+    ],
+    "clips": []
+  },
+  {
+    "id": "daafbfd002c512297b71034957809f7a",
+    "provider": "rutube",
+    "title": "Ящик с секретом",
+    "source": "GetAClass",
+    "duration": 268,
+    "poster": "https://pic.rtbcdn.ru/video/d0/5f/d05f52a3dac3e4473d3cfc984127fa83.jpg",
+    "rank": 3,
+    "age_min": 10,
+    "topics": [
+      "двойной блок",
+      "равенство сил",
+      "равенство моментов",
+      "плечо силы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d37facde8b49982db8235a99625a2e52",
+    "provider": "rutube",
+    "title": "Какой брусок взлетит выше? ● 2",
+    "source": "GetAClass",
+    "duration": 549,
+    "poster": "https://pic.rtbcdn.ru/video/a4/a1/a4a1d5963329867a065912d4d9908d09.jpg",
+    "rank": 2.96,
+    "age_min": 10,
+    "topics": [
+      "центр масс",
+      "поступательное движение",
+      "вращательное движение",
+      "импульс"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2d8f354af351b76d3919e9fe0cbb80f1",
+    "provider": "rutube",
+    "title": "Вертушка Фейнмана ● 2",
+    "source": "GetAClass",
+    "duration": 556,
+    "poster": "https://pic.rtbcdn.ru/video/bf/e1/bfe169d6cf63a836b5e63c62f129f65f.jpg",
+    "rank": 2.92,
+    "age_min": 10,
+    "topics": [
+      "реактивное движение",
+      "турбина",
+      "вертушка Фейнмана",
+      "подшипники"
+    ],
+    "clips": []
+  },
+  {
+    "id": "cd0a9d062b32cfc9d5ed91523fbd7eb1",
+    "provider": "rutube",
+    "title": "Электродвигатель на батарейке",
+    "source": "GetAClass",
+    "duration": 779,
+    "poster": "https://pic.rtbcdn.ru/video/55/21/5521a8ea56391046833a49cdf9dca181.jpg",
+    "rank": 2.81,
+    "age_min": 10,
+    "topics": [
+      "магнетизм",
+      "электрический ток",
+      "сила Ампера",
+      "вращающий момент"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8cfde6ae9a070f280298348432465311",
+    "provider": "rutube",
+    "title": "Сегнерово колесо ● 1",
+    "source": "GetAClass",
+    "duration": 586,
+    "poster": "https://pic.rtbcdn.ru/video/cb/c7/cbc7e3c57ce3f7794e3f723df90d5bf5.jpg",
+    "rank": 2.77,
+    "age_min": 10,
+    "topics": [
+      "реактивное движение",
+      "реактивная струя",
+      "импульс",
+      "момент импульса"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d111a2b62b69641314c5e78db2727492",
+    "provider": "rutube",
+    "title": "Быстрее ветра и против ветра ● 3",
+    "source": "GetAClass",
+    "duration": 606,
+    "poster": "https://pic.rtbcdn.ru/video/77/84/77847df643603d001c9eb5fde88b69eb.jpg",
+    "rank": 2.67,
+    "age_min": 10,
+    "topics": [
+      "ветромобиль",
+      "трансмиссия",
+      "пропеллер",
+      "сила"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7dfc9038c67daa7b53a26ce2f59d603b",
+    "provider": "rutube",
+    "title": "Ротор Дарье: ветряк с вертикальной осью",
+    "source": "GetAClass",
+    "duration": 621,
+    "poster": "https://pic.rtbcdn.ru/video/c5/17/c517207ea2ce31499541431b57de2325.jpg",
+    "rank": 2.59,
+    "age_min": 10,
+    "topics": [
+      "Ротор Дарье",
+      "вертикальная ось",
+      "горизонтальная ось",
+      "лопасти"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2550e18b67ee86e53172d9ea3a2959b0",
+    "provider": "rutube",
+    "title": "Вечный двигатель на силе Архимеда",
+    "source": "GetAClass",
+    "duration": 237,
+    "poster": "https://pic.rtbcdn.ru/video/64/79/6479ba011fca3a3d2092359b827b700f.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "вечный двигатель",
+      "сила Архимеда",
+      "плавучесть",
+      "воздушный компрессор"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4b3bd25b51094de0620179b87a4b9673",
+    "provider": "rutube",
+    "title": "Закон Гука и сила упругости",
+    "source": "GetAClass",
+    "duration": 380,
+    "poster": "https://pic.rtbcdn.ru/video/9d/cd/9dcdb88ce170d10cfb9992314a9fa596.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "сила упругости",
+      "деформация",
+      "анаграмма",
+      "динамометр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9d96b73c2c9a7ff2fb16f606461e9ece",
+    "provider": "rutube",
+    "title": "Источники звука",
+    "source": "GetAClass",
+    "duration": 378,
+    "poster": "https://pic.rtbcdn.ru/video/2f/06/2f06f28ed30535857ae24fdd7dc6009b.jpg",
+    "rank": 2.5,
+    "age_min": 8,
+    "topics": [
+      "колебания",
+      "сгущение и разряжение воздуха",
+      "динамик",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "27bf753a69aa3e609559026ac7c1c9b6",
+    "provider": "rutube",
+    "title": "Как измерили расстояние до Луны ● 2",
+    "source": "GetAClass",
+    "duration": 320,
+    "poster": "https://pic.rtbcdn.ru/video/cc/10/cc10e46cea491e43a629c46eac5848ae.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "солнечное затмение",
+      "прямой угол",
+      "катет",
+      "гипотенуза"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1006fe93fa08b1aeec21fc443e36c26c",
+    "provider": "rutube",
+    "title": "Как Эратосфен измерил диаметр Земли?",
+    "source": "GetAClass",
+    "duration": 502,
+    "poster": "https://pic.rtbcdn.ru/video/95/0e/950ee3b14bb40383fddb7b4a5b23da7a.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "шарообразность",
+      "горизонт",
+      "широты",
+      "полярная звезда"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fcddf625380e833b869d32a3f71eabad",
+    "provider": "rutube",
+    "title": "Люминесценция и фосфоресценция",
+    "source": "GetAClass",
+    "duration": 292,
+    "poster": "https://pic.rtbcdn.ru/video/46/eb/46eb7faf2bf9c54fcfa8887408e20012.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "люминесценция",
+      "флуоресценция",
+      "фосфоресценция",
+      "спектр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f1a551515beb7f0b61dbc72d61998121",
+    "provider": "rutube",
+    "title": "Мощность",
+    "source": "GetAClass",
+    "duration": 286,
+    "poster": "https://pic.rtbcdn.ru/video/f4/f0/f4f097b7ff14120d1ac519d06ddcc6b7.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "механическая работа",
+      "двигатель",
+      "мускульная сила",
+      "паровой двигатель"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a52702ddc727272e701ccaa198bb3cae",
+    "provider": "rutube",
+    "title": "Оптическая сила линзы",
+    "source": "GetAClass",
+    "duration": 290,
+    "poster": "https://pic.rtbcdn.ru/video/b3/82/b382d2e628ebeb4b787be719fae2b136.jpg",
+    "rank": 2.5,
+    "age_min": 10,
+    "topics": [
+      "фокусное расстояние",
+      "оптическая сила",
+      "диоптрии",
+      "собирающая линза"
+    ],
+    "clips": []
+  },
+  {
+    "id": "657aa260c56c661b0acb3fdf4a2fd0ae",
+    "provider": "rutube",
+    "title": "Поверхностно-активные вещества",
+    "source": "GetAClass",
+    "duration": 214,
+    "poster": "https://pic.rtbcdn.ru/video/25/3a/253adfef36be218656ff24b198df13c0.jpg",
+    "rank": 2.5,
+    "age_min": 8,
+    "topics": [
+      "поверхностно-активные вещества",
+      "молекулы",
+      "полярные молекулы",
+      "поверхностное натяжение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c35ff28117407ef37d6f5858f76c3740",
+    "provider": "rutube",
+    "title": "С какой частотой машет крыльями комар?",
+    "source": "GetAClass",
+    "duration": 453,
+    "poster": "https://pic.rtbcdn.ru/video/bd/7a/bd7a9c1867a8cf473994acd592b022eb.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "задачи оценки",
+      "сила тяжести",
+      "подъемная сила",
+      "плотность"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1c357fb2291d26f7d9b3dad74bfb0ebf",
+    "provider": "rutube",
+    "title": "Скрещенные тени",
+    "source": "GetAClass",
+    "duration": 224,
+    "poster": "https://pic.rtbcdn.ru/video/b7/a9/b7a9cdc1e25a3fa75c88fd03ad7ec1bd.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "дифракция",
+      "полная тень",
+      "полутень",
+      "точечный источник света"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1462e92b35ed918e20c55227cb6803c7",
+    "provider": "rutube",
+    "title": "Физика Григория Остера",
+    "source": "GetAClass",
+    "duration": 345,
+    "poster": "https://pic.rtbcdn.ru/video/1a/38/1a38d796dac303cd6c78c324930e0849.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "сила тяжести",
+      "масса",
+      "вес",
+      "ньютон"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b324a0ea60fdb3d2af9588c60ab01aac",
+    "provider": "rutube",
+    "title": "Что случилось с Луной?",
+    "source": "GetAClass",
+    "duration": 396,
+    "poster": "https://pic.rtbcdn.ru/video/f9/61/f96122d221c0ae2abb8cd42b6046c269.jpg",
+    "rank": 2.5,
+    "age_min": 9,
+    "topics": [
+      "небесная сфера",
+      "плоскость земной орбиты",
+      "Северный тропик",
+      "Южный тропик"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ef7f196054d4a6d4ab3e485e5b7672e7",
+    "provider": "rutube",
+    "title": "Термоакустическая труба Рийке",
+    "source": "GetAClass",
+    "duration": 851,
+    "poster": "https://pic.rtbcdn.ru/video/7f/e5/7fe540459a59d26046c9de6183d5d5bb.jpg",
+    "rank": 2.44,
+    "age_min": 10,
+    "topics": [
+      "физический эксперимент",
+      "термоакустическая труба",
+      "газовая горелка",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3d751775acdf2e4bf1ad89cd2f0e4580",
+    "provider": "rutube",
+    "title": "Быстрее ветра и против ветра ● 4",
+    "source": "GetAClass",
+    "duration": 667,
+    "poster": "https://pic.rtbcdn.ru/video/76/77/76779c1587b7d77921b59af49bf81ead.jpg",
+    "rank": 2.36,
+    "age_min": 10,
+    "topics": [
+      "трансмиссия",
+      "пропеллер",
+      "поток воздуха",
+      "система отсчета"
+    ],
+    "clips": []
+  },
+  {
+    "id": "299ebc5365578a379e179d950a623cac",
+    "provider": "rutube",
+    "title": "Вихревой свисток",
+    "source": "GetAClass",
+    "duration": 674,
+    "poster": "https://pic.rtbcdn.ru/video/d7/4e/d74e19f0c488762b1cac848c793cbbb3.jpg",
+    "rank": 2.33,
+    "age_min": 10,
+    "topics": [
+      "аэродинамика",
+      "акустика",
+      "вихрь",
+      "касательная"
+    ],
+    "clips": []
+  },
+  {
+    "id": "11cb8487c06ab7a42094f449dbedbceb",
+    "provider": "rutube",
+    "title": "Невесомость и силы инерции",
+    "source": "GetAClass",
+    "duration": 621,
+    "poster": "https://pic.rtbcdn.ru/video/29/7e/297e42255eb9bade0d8c28365ad603d7.jpg",
+    "rank": 2.09,
+    "age_min": 10,
+    "topics": [
+      "невесомость",
+      "сила тяжести",
+      "силы инерции",
+      "орбита"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e926ae169ec541cd3c63a466f7446b67",
+    "provider": "rutube",
+    "title": "Акустический пульсатор",
+    "source": "GetAClass",
+    "duration": 506,
+    "poster": "https://pic.rtbcdn.ru/video/2026-07-08/64/ea/64ea7b6982c84121215f1af49107a994.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "акустика",
+      "воздуходувка",
+      "звуковой сигнал",
+      "спектр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "67da09ecc1ee47f20c2bf4f958127fac",
+    "provider": "rutube",
+    "title": "Аэроакустика: сирена и скакалка",
+    "source": "GetAClass",
+    "duration": 193,
+    "poster": "https://pic.rtbcdn.ru/video/07/57/075786af4beffacd08b42b0d50fa91e0.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "аэроакустика",
+      "вихревая дорожка кармана",
+      "центробежная сила",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "01dc54fe614629c18c708192639d16e3",
+    "provider": "rutube",
+    "title": "Вертушка Фейнмана ● 1",
+    "source": "GetAClass",
+    "duration": 484,
+    "poster": "https://pic.rtbcdn.ru/video/70/4d/704d4db1a44b12f1f8bf5d82de954ea1.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "реактивное движение",
+      "импульс",
+      "центробежная сила",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8cd5298e5dd9edce1b0314b39ecf8211",
+    "provider": "rutube",
+    "title": "Весы Роберваля",
+    "source": "GetAClass",
+    "duration": 228,
+    "poster": "https://pic.rtbcdn.ru/video/e5/8e/e58e3114e375968330d07a986725e2ea.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "рычаг",
+      "параллелограмм",
+      "центр тяжести",
+      "безразличное равновесие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "dba642fa74fe6742c2b5dd21073b8ad3",
+    "provider": "rutube",
+    "title": "Возможно ли действие без противодействия?",
+    "source": "GetAClass",
+    "duration": 341,
+    "poster": "https://pic.rtbcdn.ru/video/d0/80/d080c8c740789f6c97545bdf45f33698.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "действие без противодействия",
+      "парадоксальное явление",
+      "импульс",
+      "взаимодействие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "55568e873a44c3f713b7574baed44c61",
+    "provider": "rutube",
+    "title": "Длина свободного пробега",
+    "source": "GetAClass",
+    "duration": 506,
+    "poster": "https://pic.rtbcdn.ru/video/ea/71/ea71b9eecf295bc7f9640cbaa68d662b.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "длина свободного пробега",
+      "молекулы",
+      "диффузия",
+      "столкновение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5744c92331adbf353117f30ba53d2f92",
+    "provider": "rutube",
+    "title": "Капельница Кельвина",
+    "source": "GetAClass",
+    "duration": 251,
+    "poster": "https://pic.rtbcdn.ru/video/93/d6/93d67ce1809506234ee0b2ea92ace0dc.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "индуктор",
+      "электроскоп",
+      "электрический заряд",
+      "высоковольтный источник"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c5f676f7c73997cd80cc7284a571c245",
+    "provider": "rutube",
+    "title": "Коэффициент полезного действия (КПД)",
+    "source": "GetAClass",
+    "duration": 493,
+    "poster": "https://pic.rtbcdn.ru/video/4f/6b/4f6becda34e1c2893842ed268edb4334.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "механизмы",
+      "рычаг",
+      "полиспаст",
+      "наклонная плоскость"
+    ],
+    "clips": []
+  },
+  {
+    "id": "64b9dc8bca41797a9c1a6e619beedd17",
+    "provider": "rutube",
+    "title": "Кухня Getaclass: как делаются наши ролики?",
+    "source": "GetAClass",
+    "duration": 77,
+    "poster": "https://pic.rtbcdn.ru/video/6b/45/6b4581a1e73f71a4073c1522e707737b.jpg",
+    "rank": 2,
+    "age_min": 7,
+    "topics": [
+      "дюралевые уголки",
+      "калейдоскоп",
+      "светодиод",
+      "квадратная решётка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "237535e45be825f4a6a4a653f691c288",
+    "provider": "rutube",
+    "title": "Магнитный гистерезис",
+    "source": "GetAClass",
+    "duration": 298,
+    "poster": "https://pic.rtbcdn.ru/video/80/da/80dac047d35a7331f0b132c43f52904a.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "неодимовый магнит",
+      "ферромагнитные материалы",
+      "магнитно-мягкие материалы",
+      "магнитно-твёрдые материалы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c7e62a13195495a3ca7454651ced96f0",
+    "provider": "rutube",
+    "title": "Медленный спуск",
+    "source": "GetAClass",
+    "duration": 152,
+    "poster": "https://pic.rtbcdn.ru/video/84/a1/84a1e68c6b240d44857ba7b6a6739e9d.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "момент инерции",
+      "потенциальная энергия",
+      "кинетическая энергия",
+      "кинетическая энергия вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d4a83fb802ea2e82b0f217a94a88817a",
+    "provider": "rutube",
+    "title": "Муха и вертолёт ● 1",
+    "source": "GetAClass",
+    "duration": 209,
+    "poster": "https://pic.rtbcdn.ru/video/3d/2a/3d2a94fdc9c3c258b1708cdf8d97abe1.jpg",
+    "rank": 2,
+    "age_min": 9,
+    "topics": [
+      "сила тяжести",
+      "импульс",
+      "гидростатическое давление",
+      "закон Архимеда"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9c2c0ab184a4b211bfb84eeb92fee9cd",
+    "provider": "rutube",
+    "title": "На каком расстоянии человек теряется из вида?",
+    "source": "GetAClass",
+    "duration": 444,
+    "poster": "https://pic.rtbcdn.ru/video/75/6a/756a2c3e91d98f82d108cd73e09a3aec.jpg",
+    "rank": 2,
+    "age_min": 9,
+    "topics": [
+      "задачи оценки",
+      "модели и упрощения",
+      "плотность",
+      "диаметр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2df4e7cf0b24dadfbca1c5db157f3fdb",
+    "provider": "rutube",
+    "title": "Опыты с духовым ружьём",
+    "source": "GetAClass",
+    "duration": 230,
+    "poster": "https://pic.rtbcdn.ru/video/45/fd/45fd0ee00d3ba55eadf57e57bf0c9ba2.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "духовое ружьё",
+      "избыточное давление воздуха",
+      "датчик давления",
+      "килопаскаль"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a7f03f15046e2e9d338c6fdc8e022cba",
+    "provider": "rutube",
+    "title": "Парадокс всплывающего пузыря",
+    "source": "GetAClass",
+    "duration": 483,
+    "poster": "https://pic.rtbcdn.ru/video/0b/cd/0bcd6b10f979da6dcee292761c1d76f3.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "гидростатика",
+      "атмосферное давление",
+      "сжимаемость",
+      "деформация"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4f187ca02eca287eb3c41cb3dce4e968",
+    "provider": "rutube",
+    "title": "Петлевой маятник",
+    "source": "GetAClass",
+    "duration": 215,
+    "poster": "https://pic.rtbcdn.ru/video/08/b6/08b6212f315d5f746c1e9d893c718a07.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "петлевой маятник",
+      "центробежная сила",
+      "трение",
+      "выдержка (фотоаппарата)"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c14bc755bd761983639720f0a22022b5",
+    "provider": "rutube",
+    "title": "Плавление и отвердевание кристаллических тел",
+    "source": "GetAClass",
+    "duration": 231,
+    "poster": "https://pic.rtbcdn.ru/video/e5/ee/e5eef174e216aaa02dcaba401e427e5c.jpg",
+    "rank": 2,
+    "age_min": 9,
+    "topics": [
+      "плавление",
+      "отвердевание",
+      "кристаллические тела",
+      "температура плавления"
+    ],
+    "clips": [],
+    "questions": [
+      "Что происходит с веществом, когда оно плавится?",
+      "Приведи пример вещества, которое ты видел плавящимся или замерзающим."
+    ]
+  },
+  {
+    "id": "1067edf6897afc31e06494ae0ff79123",
+    "provider": "rutube",
+    "title": "Почему вилки не опрокидывают спичку?",
+    "source": "GetAClass",
+    "duration": 60,
+    "poster": "https://pic.rtbcdn.ru/video/90/b9/90b9a7739e42da7573b32e8fbe9d3106.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "центр тяжести",
+      "устойчивое равновесие",
+      "силы",
+      "вес"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2002e0849c687f416d65f22f4b40927c",
+    "provider": "rutube",
+    "title": "Прохождения Венеры по диску Солнца",
+    "source": "GetAClass",
+    "duration": 388,
+    "poster": "https://pic.rtbcdn.ru/video/f6/18/f61820732113fbc5aa8e81f700b86d00.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "прохождение Венеры по диску Солнца",
+      "орбиты планет",
+      "плоскость орбиты",
+      "линия узлов"
+    ],
+    "clips": []
+  },
+  {
+    "id": "54258b869991887e1c878ed486581d10",
+    "provider": "rutube",
+    "title": "Реактивное движение",
+    "source": "GetAClass",
+    "duration": 498,
+    "poster": "https://pic.rtbcdn.ru/video/d2/8b/d28b0540e9f83454ca3ef427ec879597.jpg",
+    "rank": 2,
+    "age_min": 9,
+    "topics": [
+      "реактивное движение",
+      "тяга реактивного двигателя",
+      "заблуждения",
+      "безвоздушное пространство"
+    ],
+    "clips": []
+  },
+  {
+    "id": "37cf58c7586fc3178d37fc0caf9d25f4",
+    "provider": "rutube",
+    "title": "Супербол: почему он так необычно отскакивает?",
+    "source": "GetAClass",
+    "duration": 404,
+    "poster": "https://pic.rtbcdn.ru/video/e2/c8/e2c8e9b7c589184f640b0a709b69915d.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "супербол",
+      "при кучесть (упругость)",
+      "подкрутка (вращение мяча)",
+      "коэффициент трения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e591c7c2045ecfd51698372f6b102fff",
+    "provider": "rutube",
+    "title": "Форма Земли",
+    "source": "GetAClass",
+    "duration": 466,
+    "poster": "https://pic.rtbcdn.ru/video/ef/fd/effd627276924f0d35eb3b801274560a.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "центробежная сила",
+      "угловая скорость",
+      "гравитация",
+      "меридиан"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a243bc8cabb02e3a15884bf982a8697b",
+    "provider": "rutube",
+    "title": "Ячейки Бенара ● 1",
+    "source": "GetAClass",
+    "duration": 382,
+    "poster": "https://pic.rtbcdn.ru/video/a7/28/a7288643a6f9dd1b5b0ebe37745d8fa1.jpg",
+    "rank": 2,
+    "age_min": 10,
+    "topics": [
+      "самоорганизация",
+      "конвективные ячейки",
+      "силиконовое масло",
+      "алюминиевая пудра"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a35c5b4b59b329fc54eac5947d0050e1",
+    "provider": "rutube",
+    "title": "Парадокс ригеля и стропил",
+    "source": "GetAClass",
+    "duration": 548,
+    "poster": "https://pic.rtbcdn.ru/video/bf/e4/bfe47ebc41fa5ab2648ceea0139ec664.jpg",
+    "rank": 1.96,
+    "age_min": 10,
+    "topics": [
+      "стропила",
+      "ригель",
+      "распирающая нагрузка",
+      "шарнирно соединены"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ddf770d884ff56e1d3c840f3825c78e1",
+    "provider": "rutube",
+    "title": "Загадка кирпича",
+    "source": "GetAClass",
+    "duration": 551,
+    "poster": "https://pic.rtbcdn.ru/video/fb/6b/fb6b27dca05ee0b21397f9017469f36c.jpg",
+    "rank": 1.94,
+    "age_min": 10,
+    "topics": [
+      "наклонная плоскость",
+      "сила тяжести",
+      "центр масс",
+      "сила реакции опоры"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f459533c9261bffd0e819021cccfb37a",
+    "provider": "rutube",
+    "title": "Вертолёт «Муха»: физика полёта",
+    "source": "GetAClass",
+    "duration": 579,
+    "poster": "https://pic.rtbcdn.ru/video/4c/a7/4ca7b248e2580665ac68f93229b467ae.jpg",
+    "rank": 1.8,
+    "age_min": 10,
+    "topics": [
+      "сила тяжести",
+      "подъёмная сила",
+      "второй закон Ньютона",
+      "ускорение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5fcb3304647e749838b10ce118a71d34",
+    "provider": "rutube",
+    "title": "Шарик на мембране",
+    "source": "GetAClass",
+    "duration": 601,
+    "poster": "https://pic.rtbcdn.ru/video/54/b8/54b8924d21de6cea15fad5cfafbcc757.jpg",
+    "rank": 1.69,
+    "age_min": 10,
+    "topics": [
+      "мембрана",
+      "волновое представление",
+      "спектральное представление",
+      "спектрограмма"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c0fb7d4fe04617f896a2b130a70a3b1f",
+    "provider": "rutube",
+    "title": "Акустическое самовозбуждение",
+    "source": "GetAClass",
+    "duration": 172,
+    "poster": "https://pic.rtbcdn.ru/video/ae/63/ae636dfc636ab33016e4bd49291aa07f.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "акустическое самовозбуждение",
+      "микрофон",
+      "динамик",
+      "усилитель"
+    ],
+    "clips": []
+  },
+  {
+    "id": "29dfd48566372d97537a7efa967d7516",
+    "provider": "rutube",
+    "title": "Аномальные свойства воды",
+    "source": "GetAClass",
+    "duration": 203,
+    "poster": "https://pic.rtbcdn.ru/video/6b/6c/6b6cb126c464d57469174a39c6b83be6.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "плотность",
+      "парафин",
+      "кристаллическая решётка",
+      "периодические пустоты"
+    ],
+    "clips": []
+  },
+  {
+    "id": "470a6e1dd90fe4ff180118e9403390bb",
+    "provider": "rutube",
+    "title": "Динамик и микрофон",
+    "source": "GetAClass",
+    "duration": 262,
+    "poster": "https://pic.rtbcdn.ru/video/9f/08/9f0833e6b7f8ab8e7ca573f98ed2af4f.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "звуковые колебания",
+      "электрические колебания",
+      "диффузор",
+      "переменный ток"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fe078641994c1fa048ac8dc95d8d7d90",
+    "provider": "rutube",
+    "title": "Интерференция в кольцах Кетле",
+    "source": "GetAClass",
+    "duration": 271,
+    "poster": "https://pic.rtbcdn.ru/video/6f/ab/6fab2008642f6a2fa135e587c109b4a2.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "интерференция",
+      "диффузно рассеялся",
+      "зеркальная подложка",
+      "когерентными"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9807463705d7094354b892410e731a83",
+    "provider": "rutube",
+    "title": "Исторический эксперимент с бусами и дрелью",
+    "source": "GetAClass",
+    "duration": 328,
+    "poster": "https://pic.rtbcdn.ru/video/36/9b/369bae350ee9a7e4c257cad5fdd0081b.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "физический эксперимент",
+      "фонтан из бус",
+      "замедленная съемка",
+      "черный ящик"
+    ],
+    "clips": []
+  },
+  {
+    "id": "88827918fad797724fb9f2c3b1868cf7",
+    "provider": "rutube",
+    "title": "Какая струя бьёт дальше всех?",
+    "source": "GetAClass",
+    "duration": 265,
+    "poster": "https://pic.rtbcdn.ru/video/2024-11-18/71/67/71675ff77e1e9ff4b3058398cd7a0bd6.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "напор воды",
+      "время полёта",
+      "скорость",
+      "оптимизация"
+    ],
+    "clips": []
+  },
+  {
+    "id": "49eec42c88018d8bc7c449da463580fb",
+    "provider": "rutube",
+    "title": "Линза Френеля",
+    "source": "GetAClass",
+    "duration": 165,
+    "poster": "https://pic.rtbcdn.ru/video/ef/0f/ef0f1a2f650413ba8e87bd5d8d95cbea.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "линза Френеля",
+      "преломление света",
+      "фокус",
+      "фокусное расстояние"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f88c9559e6294422db99637dacf8d06e",
+    "provider": "rutube",
+    "title": "Луч лазера в мыльном пузыре ● 3",
+    "source": "GetAClass",
+    "duration": 289,
+    "poster": "https://pic.rtbcdn.ru/video/23/02/23023d5b5346d9c95086b65a701b2e44.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "луч",
+      "луч лазера",
+      "волновод",
+      "световод"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1c88375c5d86729da0332ca622ae8412",
+    "provider": "rutube",
+    "title": "Перегрузка и испытания на центрифуге",
+    "source": "GetAClass",
+    "duration": 388,
+    "poster": "https://pic.rtbcdn.ru/video/bf/fc/bffce7c7e5a05a570187b123e73c9321.jpg",
+    "rank": 1.5,
+    "age_min": 10,
+    "topics": [
+      "перегрузка",
+      "сила тяжести",
+      "сила реакции опоры",
+      "ускорение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c423261519e8fc2fdb6227bf0d8fdb04",
+    "provider": "rutube",
+    "title": "Последовательное и параллельное соединение проводников",
+    "source": "GetAClass",
+    "duration": 181,
+    "poster": "https://pic.rtbcdn.ru/video/bb/c6/bbc61952c6c6f929554774cdb29bd5fe.jpg",
+    "rank": 1.5,
+    "age_min": 10,
+    "topics": [
+      "резистор",
+      "сопротивление",
+      "мультиметр",
+      "Ом"
+    ],
+    "clips": []
+  },
+  {
+    "id": "58e758697708b9b2fe4e8d0dfe4d22e4",
+    "provider": "rutube",
+    "title": "Почему мы устаём, когда держим груз?",
+    "source": "GetAClass",
+    "duration": 168,
+    "poster": "https://pic.rtbcdn.ru/video/1a/e9/1ae9bfed5710a58575a145ec1482ab24.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "физиологическая работа",
+      "работа в механике",
+      "сила реакции",
+      "механическая работа"
+    ],
+    "clips": []
+  },
+  {
+    "id": "46fdeeee04a20e0ed1e66bb17c8f3072",
+    "provider": "rutube",
+    "title": "Распространение звука в различных средах",
+    "source": "GetAClass",
+    "duration": 175,
+    "poster": "https://pic.rtbcdn.ru/video/bf/27/bf27c37ba6f68d77055c76d54fc1d98e.jpg",
+    "rank": 1.5,
+    "age_min": 8,
+    "topics": [
+      "вакуум",
+      "упругая среда",
+      "сейсморазведка",
+      "геофизики"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4e7fd0d521dfed23ad9ff569de56eede",
+    "provider": "rutube",
+    "title": "Стробоскопический эффект",
+    "source": "GetAClass",
+    "duration": 311,
+    "poster": "https://pic.rtbcdn.ru/video/a2/43/a2439b6175f37e916a2fab5e3c65d86c.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "стробоскопический эффект",
+      "частота",
+      "кадр",
+      "Гц (Герц)"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2bd2419422b3dae55e87dbd3bc122a6e",
+    "provider": "rutube",
+    "title": "Тепловое расширение твёрдых тел",
+    "source": "GetAClass",
+    "duration": 237,
+    "poster": "https://pic.rtbcdn.ru/video/64/7f/647f224be8585378d00ba5864667cc14.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "тепловое расширение",
+      "твёрдые тела",
+      "градусы Цельсия",
+      "нехромовая проволока"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6b3af796b3ea800730d05859e7d7f4ac",
+    "provider": "rutube",
+    "title": "Упругий ускоритель",
+    "source": "GetAClass",
+    "duration": 241,
+    "poster": "https://pic.rtbcdn.ru/video/2e/c1/2ec1ddaa7e3873225cd94db7e6dc91b7.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "упругий удар",
+      "скорость",
+      "отдача",
+      "квадрат скорости"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f9cc8d16fba6f811ca674b402323fc0d",
+    "provider": "rutube",
+    "title": "Фотоаппарат как оптический прибор",
+    "source": "GetAClass",
+    "duration": 268,
+    "poster": "https://pic.rtbcdn.ru/video/8e/45/8e4501590757406309ce1fde3982fffb.jpg",
+    "rank": 1.5,
+    "age_min": 9,
+    "topics": [
+      "догеротипами",
+      "фотоэмульсии",
+      "экспозиция",
+      "выдержка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "58793eff04006415a95fd333b96c495c",
+    "provider": "rutube",
+    "title": "Электромагнит, реле и звонок",
+    "source": "GetAClass",
+    "duration": 219,
+    "poster": "https://pic.rtbcdn.ru/video/57/a5/57a5eaf63d36a3df1160cecec032faf0.jpg",
+    "rank": 1.5,
+    "age_min": 10,
+    "topics": [
+      "электрический ток",
+      "магнитные свойства",
+      "железный сердечник",
+      "магнитное поле"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3a5a990c566623acb87af5be594b2e1d",
+    "provider": "rutube",
+    "title": "Три объяснения одного явления",
+    "source": "GetAClass",
+    "duration": 861,
+    "poster": "https://pic.rtbcdn.ru/video/49/9f/499f83ff438acab6eafec2b90690749b.jpg",
+    "rank": 1.4,
+    "age_min": 10,
+    "topics": [
+      "физическое явление",
+      "реактивные струи",
+      "давление",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9b34fbc5e3fbca3de14b68c5d66057f1",
+    "provider": "rutube",
+    "title": "Точность и погрешность измерений",
+    "source": "GetAClass",
+    "duration": 574,
+    "poster": "https://pic.rtbcdn.ru/video/6b/1e/6b1e20f45435b107cb3177d079bfa019.jpg",
+    "rank": 1.33,
+    "age_min": 9,
+    "topics": [
+      "погрешность измерений",
+      "точность измерения",
+      "цена деления",
+      "микроамперметр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "03723c7f21b98ddf01ac453abedaacd2",
+    "provider": "rutube",
+    "title": "Резонатор Гельмгольца",
+    "source": "GetAClass",
+    "duration": 587,
+    "poster": "https://pic.rtbcdn.ru/video/fa/65/fa6593f07b9b9b0cacf87133b37c6404.jpg",
+    "rank": 1.27,
+    "age_min": 9,
+    "topics": [
+      "резонанс акустический/звуковой",
+      "резонатор Гельмгольца",
+      "частота колебаний",
+      "масса"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ba1e1116e24c841c8b98a72f9ea13a24",
+    "provider": "rutube",
+    "title": "Электродвигатель на подшипниках ● 1",
+    "source": "GetAClass",
+    "duration": 688,
+    "poster": "https://pic.rtbcdn.ru/video/8d/19/8d195276f20b74a1a20ef48a6f7cac5f.jpg",
+    "rank": 1.26,
+    "age_min": 10,
+    "topics": [
+      "шарикоподшипники",
+      "источник питания",
+      "маховик",
+      "ампер"
+    ],
+    "clips": []
+  },
+  {
+    "id": "44f04013bc9fbc49f249a3f3a26ab09c",
+    "provider": "rutube",
+    "title": "Загадка Эйнштейна про спагетти ● 2",
+    "source": "GetAClass",
+    "duration": 613,
+    "poster": "https://pic.rtbcdn.ru/video/e4/71/e4716adbbde8fa9f7932c061f3419f05.jpg",
+    "rank": 1.13,
+    "age_min": 9,
+    "topics": [
+      "атмосферное давление",
+      "разность давлений",
+      "сила",
+      "площадь поперечного сечения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9c24359ec3f647b68dda2bc53065484d",
+    "provider": "rutube",
+    "title": "Поющая пробирка",
+    "source": "GetAClass",
+    "duration": 623,
+    "poster": "https://pic.rtbcdn.ru/video/ba/e5/bae57b4e09c4a96df26be3d285e3538b.jpg",
+    "rank": 1.09,
+    "age_min": 9,
+    "topics": [
+      "резонатор",
+      "частота",
+      "Гц (Герц)",
+      "длина волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4ad8ec2bf4de272607b7858cb1da7cd7",
+    "provider": "rutube",
+    "title": "Броуновское движение",
+    "source": "GetAClass",
+    "duration": 506,
+    "poster": "https://pic.rtbcdn.ru/video/e1/a6/e1a648fab0a6007bd0cac03521fb8c37.jpg",
+    "rank": 1,
+    "age_min": 9,
+    "topics": [
+      "броуновское движение",
+      "микроскоп",
+      "пыльца",
+      "молекулы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c119117046be878d3786626971db942e",
+    "provider": "rutube",
+    "title": "Вес песочных часов ● 1",
+    "source": "GetAClass",
+    "duration": 440,
+    "poster": "https://pic.rtbcdn.ru/video/03/3f/033f47ef5f01feb77d82a48b69ba8442.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "замкнутая система",
+      "импульс",
+      "ускорение свободного падения",
+      "массовый расход"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3751975fc6a88d83ddd994837a547870",
+    "provider": "rutube",
+    "title": "Гайка-барабанщик",
+    "source": "GetAClass",
+    "duration": 299,
+    "poster": "https://pic.rtbcdn.ru/video/06/35/06356f61b851401261c916e9fc90f55a.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "центробежная сила",
+      "резонатор",
+      "мембрана барабана",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c8cd2dd62b28bef7c2da39671b3c9de4",
+    "provider": "rutube",
+    "title": "Давление. Единицы давления",
+    "source": "GetAClass",
+    "duration": 481,
+    "poster": "https://pic.rtbcdn.ru/video/f6/e1/f6e1dbe1b3fff8950d2640da5dabd9fe.jpg",
+    "rank": 1,
+    "age_min": 8,
+    "topics": [
+      "давление",
+      "сила",
+      "ньютон",
+      "паскаль"
+    ],
+    "clips": []
+  },
+  {
+    "id": "90f64f2f6098e3b209bac39fe1f23d3e",
+    "provider": "rutube",
+    "title": "Дифракционная решетка",
+    "source": "GetAClass",
+    "duration": 273,
+    "poster": "https://pic.rtbcdn.ru/video/16/d2/16d2189135f040fa8377668706c6505b.jpg",
+    "rank": 1,
+    "age_min": 9,
+    "topics": [
+      "спектр",
+      "волна (света)",
+      "микрон",
+      "оптика"
+    ],
+    "clips": []
+  },
+  {
+    "id": "357290d3a0007ed93fc39ce3df2f0604",
+    "provider": "rutube",
+    "title": "Дифракция: венцы и короны",
+    "source": "GetAClass",
+    "duration": 260,
+    "poster": "https://pic.rtbcdn.ru/video/11/51/11512da46062f5e094fdb09c2dc1031f.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "дифракция",
+      "венцы",
+      "разность хода",
+      "длина волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9a4046eb253534eb5bc88b5347a6d1ca",
+    "provider": "rutube",
+    "title": "Дуть в свои паруса ● 2",
+    "source": "GetAClass",
+    "duration": 329,
+    "poster": "https://pic.rtbcdn.ru/video/88/e1/88e13cbb34f0aadf861a9ca68932d48d.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "реверс",
+      "принцип",
+      "напряжение",
+      "вибрация"
+    ],
+    "clips": []
+  },
+  {
+    "id": "084195967308fb6c3325873419981616",
+    "provider": "rutube",
+    "title": "Загадка Эйнштейна про спагетти ● 1",
+    "source": "GetAClass",
+    "duration": 220,
+    "poster": "https://pic.rtbcdn.ru/video/4e/16/4e168d58367422cda63eb1ef6a4575d9.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "атмосферное давление",
+      "теория относительности",
+      "пониженное давление",
+      "разница давлений"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1e0b989428da7ffbbda0480114c96a7f",
+    "provider": "rutube",
+    "title": "Зачем самолёты летают так высоко?",
+    "source": "GetAClass",
+    "duration": 264,
+    "poster": "https://pic.rtbcdn.ru/video/2024-11-26/3e/18/3e18a2459d433448c6864e9aeff92874.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "сила тяжести",
+      "подъёмная сила",
+      "сила тяги",
+      "сила сопротивления воздуха"
+    ],
+    "clips": []
+  },
+  {
+    "id": "deb9adea10f8a8400f73edc2928b7d9c",
+    "provider": "rutube",
+    "title": "Интерференция ультразвука",
+    "source": "GetAClass",
+    "duration": 235,
+    "poster": "https://pic.rtbcdn.ru/video/94/8d/948de45efb8985f39a2919206da132a6.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "интерференция",
+      "звуковые волны",
+      "ультразвук",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "58f975d91926f0e76199df589ef25543",
+    "provider": "rutube",
+    "title": "Как работает колесо",
+    "source": "GetAClass",
+    "duration": 458,
+    "poster": "https://pic.rtbcdn.ru/video/9d/72/9d7214141fe71f21bfa204b092e1bf0b.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "кинетическая энергия",
+      "третий закон Ньютона",
+      "мгновенный центр вращения",
+      "мощность"
+    ],
+    "clips": []
+  },
+  {
+    "id": "996d1106dc1268a8c88ab10b0470e1a9",
+    "provider": "rutube",
+    "title": "Клетка Фарадея и измерение заряда",
+    "source": "GetAClass",
+    "duration": 250,
+    "poster": "https://pic.rtbcdn.ru/video/83/d8/83d828d36d183b646333d7bdb386fad7.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "клетка Фарадея",
+      "электрический заряд",
+      "электрическое поле",
+      "заземлить"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0a4e3997cb76c9969591a3e2a90a8661",
+    "provider": "rutube",
+    "title": "Магнитная муфта",
+    "source": "GetAClass",
+    "duration": 362,
+    "poster": "https://pic.rtbcdn.ru/video/dd/1d/dd1d636a1dee7beb239776341cb28f83.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "магнитная муфта",
+      "электродвигатель",
+      "вал",
+      "постоянные магниты"
+    ],
+    "clips": []
+  },
+  {
+    "id": "170cc31fc580eae22864e9c609f905b4",
+    "provider": "rutube",
+    "title": "Магнитный монополь... почти",
+    "source": "GetAClass",
+    "duration": 252,
+    "poster": "https://pic.rtbcdn.ru/video/2024-10-07/27/47/27474b23dcbb69bdab846a960d4d9d70.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "Магнитный монополь",
+      "Ферромагнитный материал",
+      "Магнитопровод",
+      "Магнитный поток"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ab6647b393ae88f2d8fe894fb49251bf",
+    "provider": "rutube",
+    "title": "Маятник Жуковского и скрипка",
+    "source": "GetAClass",
+    "duration": 266,
+    "poster": "https://pic.rtbcdn.ru/video/89/67/8967277e436800ca92efb8a9996417ab.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "маятник Жуковского",
+      "трение",
+      "амплитуда",
+      "автоколебательный"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a4e4de49c044e42e87e5093d061543e4",
+    "provider": "rutube",
+    "title": "Муха и вертолёт ● 2",
+    "source": "GetAClass",
+    "duration": 442,
+    "poster": "https://pic.rtbcdn.ru/video/d1/f2/d1f2efa937757326a14512d8a768f674.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "давление",
+      "воздушные струи",
+      "вес",
+      "миллиньютоны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9d03621af0b9f6c9d3b64b5a942bffbe",
+    "provider": "rutube",
+    "title": "Непотопляемый диск",
+    "source": "GetAClass",
+    "duration": 175,
+    "poster": "https://pic.rtbcdn.ru/video/c6/9d/c69d15c0220558e6f55d8da94f498ac3.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "плотность",
+      "сила поверхностного натяжения воды",
+      "гидравлический прыжок",
+      "гидростатическое давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7176c174f4304489b05c26f465264888",
+    "provider": "rutube",
+    "title": "От Фалеса к триангуляционной сети",
+    "source": "GetAClass",
+    "duration": 492,
+    "poster": "https://pic.rtbcdn.ru/video/25/30/25302b3873d85f9fe77a53a70442a9f9.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "геодезическая сеть",
+      "астрономические пункты",
+      "широта и долгота",
+      "базис"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3a86b845e235c956fe0fcbecfbd89607",
+    "provider": "rutube",
+    "title": "Почему спутник не падает на Землю",
+    "source": "GetAClass",
+    "duration": 250,
+    "poster": "https://pic.rtbcdn.ru/video/ce/bc/cebcf1e3f08d24d9bfd61ea654f3a028.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "ускорение свободного падения",
+      "плоская земля",
+      "сферическая земля",
+      "сопротивление воздуха"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c751e7d8a2f87e6eea2347b68d2831f6",
+    "provider": "rutube",
+    "title": "Солнечная батарея",
+    "source": "GetAClass",
+    "duration": 232,
+    "poster": "https://pic.rtbcdn.ru/video/a2/9c/a29c2d6eb92860e46711e65444814ff6.jpg",
+    "rank": 1,
+    "age_min": 9,
+    "topics": [
+      "фотоэффект",
+      "фотоэлемент",
+      "КПД (коэффициент полезного действия)",
+      "фотодиод"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3cb01ee0ecbd479ceb1ab15ddeca529f",
+    "provider": "rutube",
+    "title": "Столкновение шаров на уголковом желобе",
+    "source": "GetAClass",
+    "duration": 155,
+    "poster": "https://pic.rtbcdn.ru/video/12/bf/12bf4c8912b266de9b0a61c7469e5ed9.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "энергия вращательного движения",
+      "энергия поступательного движения",
+      "сила трения",
+      "ось вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f09e35b47028f880316a6105bb6ba3b5",
+    "provider": "rutube",
+    "title": "Танцующий цилиндр",
+    "source": "GetAClass",
+    "duration": 235,
+    "poster": "https://pic.rtbcdn.ru/video/41/dd/41ddb893120ef67e55101984994e4dcc.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "трение",
+      "проскальзывание",
+      "сила реакции опоры",
+      "вращающий момент"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d2fe6cc65afb4eb7a8dd5f7bdb98452d",
+    "provider": "rutube",
+    "title": "Телескоп-рефрактор",
+    "source": "GetAClass",
+    "duration": 220,
+    "poster": "https://pic.rtbcdn.ru/video/ca/ec/caec891de8078040b41f33a5f689abf3.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "телескоп-рефрактор",
+      "собирающие линзы",
+      "объектив",
+      "окуляр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6fe7f690950ae6d51ba094186769f141",
+    "provider": "rutube",
+    "title": "Температура спутника",
+    "source": "GetAClass",
+    "duration": 323,
+    "poster": "https://pic.rtbcdn.ru/video/85/a1/85a1e10718ff7de0369304383c37a528.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "излучение",
+      "тепловой баланс",
+      "закон стефана-больцмана",
+      "градусы кельвина"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f87b589c3ce6395b33a95dd86fec7ed5",
+    "provider": "rutube",
+    "title": "Цепная линия и её центр тяжести",
+    "source": "GetAClass",
+    "duration": 223,
+    "poster": "https://pic.rtbcdn.ru/video/9e/d9/9ed91dcbcb73ea7034670c78ff76c0c1.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "центр тяжести",
+      "цепная линия",
+      "парабола",
+      "механическая работа"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5b380b2767019ca23535fbee2572413b",
+    "provider": "rutube",
+    "title": "Шуховская башня",
+    "source": "GetAClass",
+    "duration": 188,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-03/b0/17/b017e6b8c0edf37267f04630f6f07b2a.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "инженер",
+      "конструкция",
+      "стальные сетчатые оболочки",
+      "стальные стержни"
+    ],
+    "clips": []
+  },
+  {
+    "id": "523b4b5f9da0652ede7c330e8776b3c4",
+    "provider": "rutube",
+    "title": "Эффект Лейденфроста",
+    "source": "GetAClass",
+    "duration": 167,
+    "poster": "https://pic.rtbcdn.ru/video/5c/b7/5cb7ccc54c4e16d6777b0096af0e8372.jpg",
+    "rank": 1,
+    "age_min": 10,
+    "topics": [
+      "эффект Лейденфроста",
+      "испарение",
+      "температура кипения",
+      "атмосферное давление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b8ba15274968bb6c18ec73894fd781a7",
+    "provider": "rutube",
+    "title": "Почему он возвращается?",
+    "source": "GetAClass",
+    "duration": 786,
+    "poster": "https://pic.rtbcdn.ru/video/bc/9a/bc9ac681450945af038eab146dfb3ebd.jpg",
+    "rank": 0.77,
+    "age_min": 10,
+    "topics": [
+      "физический эксперимент",
+      "цилиндр",
+      "шарик",
+      "траектория"
+    ],
+    "clips": []
+  },
+  {
+    "id": "894c235679fb026ae76b7a77493d34bf",
+    "provider": "rutube",
+    "title": "Гравитационный арбалет",
+    "source": "GetAClass",
+    "duration": 601,
+    "poster": "https://pic.rtbcdn.ru/video/2026-03-12/d1/db/d1db06dce7c94e70e84e9287f14f56f7.jpg",
+    "rank": 0.69,
+    "age_min": 9,
+    "topics": [
+      "гравитация",
+      "потенциальная энергия",
+      "кинетическая энергия",
+      "энергия деформации"
+    ],
+    "clips": []
+  },
+  {
+    "id": "094d6a927fd65921f0f5c099598bdcd6",
+    "provider": "rutube",
+    "title": "Притяжение магнитов",
+    "source": "GetAClass",
+    "duration": 635,
+    "poster": "https://pic.rtbcdn.ru/video/40/8c/408ccfaf8cf932d2e02b15e2d85c1a0b.jpg",
+    "rank": 0.52,
+    "age_min": 9,
+    "topics": [
+      "магнитное поле",
+      "неодимовый магнит",
+      "магнитный диполь",
+      "магнитные заряды"
+    ],
+    "clips": []
+  },
+  {
+    "id": "035bee66345646bf4512fe1bd2cb0ecf",
+    "provider": "rutube",
+    "title": "Зачем вертолёту такой большой винт?",
+    "source": "GetAClass",
+    "duration": 638,
+    "poster": "https://pic.rtbcdn.ru/video/7e/28/7e284a2e2eead5e2d31c64d1cfdd0ca8.jpg",
+    "rank": 0.51,
+    "age_min": 10,
+    "topics": [
+      "тяговооруженность",
+      "энерговооруженность",
+      "импульсная теория гребного винта",
+      "плотность среды"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4d1144715ccafec8d5199ef8f69d3312",
+    "provider": "rutube",
+    "title": "Амперметр и вольтметр: что у них внутри?",
+    "source": "GetAClass",
+    "duration": 390,
+    "poster": "https://pic.rtbcdn.ru/video/e3/9f/e39f7cfec28536376904a738e7f4f22a.jpg",
+    "rank": 0.5,
+    "age_min": 10,
+    "topics": [
+      "амперметр",
+      "вольтметр",
+      "сила тока",
+      "напряжение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c3cf784e1ebdb2ebed3d9398edc6deda",
+    "provider": "rutube",
+    "title": "Ареометр ● 2",
+    "source": "GetAClass",
+    "duration": 300,
+    "poster": "https://pic.rtbcdn.ru/video/11/b0/11b0fc9876c1f5270b1ab44f1f59e7f5.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "ареометр",
+      "закон Архимеда",
+      "плотность",
+      "объем"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1347c1bc2e5e64f03e2c2c4cd545180d",
+    "provider": "rutube",
+    "title": "Бросок под углом к горизонту",
+    "source": "GetAClass",
+    "duration": 247,
+    "poster": "https://pic.rtbcdn.ru/video/8e/a0/8ea0b8aa7c4cca6b6a82e457927d6c0b.jpg",
+    "rank": 0.5,
+    "age_min": 10,
+    "topics": [
+      "горизонтальное движение",
+      "вертикальное падение",
+      "скоростная камера",
+      "мысленный эксперимент"
+    ],
+    "clips": []
+  },
+  {
+    "id": "681598fb6809086543c618e113601c2e",
+    "provider": "rutube",
+    "title": "Громкость звука",
+    "source": "GetAClass",
+    "duration": 359,
+    "poster": "https://pic.rtbcdn.ru/video/b5/e2/b5e29231e60826fb1f2ff692a4e44147.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "интенсивность звука",
+      "звуковые волны",
+      "датчик уровня громкости звука",
+      "амплитуда"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5bddb31d625370a7fd8776c21c52fc74",
+    "provider": "rutube",
+    "title": "Как измерили расстояние до Солнца?",
+    "source": "GetAClass",
+    "duration": 536,
+    "poster": "https://pic.rtbcdn.ru/video/2024-12-02/49/7e/497e8bb9f4256db22bc88ce7d4ecbb28.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "астрономическая единица",
+      "параллакс",
+      "прохождение Венеры по диску Солнца",
+      "орбита планеты"
+    ],
+    "clips": []
+  },
+  {
+    "id": "aff584dc8c3590d6262346ef65e34790",
+    "provider": "rutube",
+    "title": "Куда исчезло магнитное поле?",
+    "source": "GetAClass",
+    "duration": 203,
+    "poster": "https://pic.rtbcdn.ru/video/cc/a5/cca55779c1172b02a3c933ddddebcb2a.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "неодимовый магнит",
+      "остаточная магнитная индукция",
+      "магнитное поле B",
+      "Тесла"
+    ],
+    "clips": []
+  },
+  {
+    "id": "819857e336b4610c0f078d7f87de9e8e",
+    "provider": "rutube",
+    "title": "Луч лазера в мыльном пузыре ● 2",
+    "source": "GetAClass",
+    "duration": 56,
+    "poster": "https://pic.rtbcdn.ru/video/25/4e/254ecd6309690c84664bfeaa10fcfb15.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "лазерный луч",
+      "явление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "842013e4b113473474ee3e05f024a079",
+    "provider": "rutube",
+    "title": "Первый закон Ньютона",
+    "source": "GetAClass",
+    "duration": 246,
+    "poster": "https://pic.rtbcdn.ru/video/a7/69/a769d35a97904c90c301c2c1d7c55dcf.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "инерция",
+      "сила тяжести",
+      "сила упругости",
+      "сила сопротивления"
+    ],
+    "clips": []
+  },
+  {
+    "id": "56f3d125df116b88e3139fd64d5637c4",
+    "provider": "rutube",
+    "title": "Равномерное и неравномерное движение",
+    "source": "GetAClass",
+    "duration": 258,
+    "poster": "https://pic.rtbcdn.ru/video/d7/a7/d7a7040d3d7d36948202d13a07468be9.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "равномерное движение",
+      "неравномерное движение",
+      "скорость",
+      "расстояние"
+    ],
+    "clips": []
+  },
+  {
+    "id": "bb2e10750b418651bd5088da644895ca",
+    "provider": "rutube",
+    "title": "Самоходный перевёртыш",
+    "source": "GetAClass",
+    "duration": 328,
+    "poster": "https://pic.rtbcdn.ru/video/2024-12-02/f3/b0/f3b03745279256aa5c502184b1d3e81f.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "самоходный",
+      "наклонная доска",
+      "наждачная бумага",
+      "скоростная съёмка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6dae80e80894e85d661a139cee21a683",
+    "provider": "rutube",
+    "title": "Сложение движений",
+    "source": "GetAClass",
+    "duration": 229,
+    "poster": "https://pic.rtbcdn.ru/video/0f/67/0f67824d464aba1fd0dfbd7ee374259f.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "сложение движений",
+      "прямолинейное равномерное движение",
+      "колебательное движение",
+      "трассировка"
+    ],
+    "clips": []
+  },
+  {
+    "id": "cb0849ec74a221da16ba0cc9af0d680b",
+    "provider": "rutube",
+    "title": "Удар ещё удар",
+    "source": "GetAClass",
+    "duration": 51,
+    "poster": "https://pic.rtbcdn.ru/video/2026-05-03/2d/e2/2de24c9fc620114673535f96f491d97f.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "массивный шар",
+      "чётные удары",
+      "качественное объяснение",
+      "законы физики"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e721150f0c4ac77a02b0aab2216dca58",
+    "provider": "rutube",
+    "title": "Ультрафиолетовое излучение",
+    "source": "GetAClass",
+    "duration": 215,
+    "poster": "https://pic.rtbcdn.ru/video/ff/c3/ffc3590eca7fd23e92dd9c163a701a11.jpg",
+    "rank": 0.5,
+    "age_min": 9,
+    "topics": [
+      "ультрафиолетовое излучение",
+      "спектр",
+      "дифракционная решётка",
+      "видимый свет"
+    ],
+    "clips": []
+  },
+  {
+    "id": "320299aae6e01e4baf1250a74b98416b",
+    "provider": "rutube",
+    "title": "Электродвижущая сила (ЭДС)",
+    "source": "GetAClass",
+    "duration": 498,
+    "poster": "https://pic.rtbcdn.ru/video/9a/28/9a284b2eab5967d749afeb7941a7369d.jpg",
+    "rank": 0.5,
+    "age_min": 10,
+    "topics": [
+      "Электродвижущая сила (ЭДС)",
+      "Литий-ионный аккумулятор",
+      "Динамо машина",
+      "Термоэлектрический элемент"
+    ],
+    "clips": []
+  },
+  {
+    "id": "bfd6c8ca572f421b6f4edc5b51bb2355",
+    "provider": "rutube",
+    "title": "Как возникает тяга в дымовых трубах",
+    "source": "GetAClass",
+    "duration": 655,
+    "poster": "https://pic.rtbcdn.ru/video/cc/4c/cc4cbe9b8eaa3bd8d0232f2c5f51a429.jpg",
+    "rank": 0.42,
+    "age_min": 10,
+    "topics": [
+      "тяга",
+      "гидростатическое давление",
+      "вязкое трение",
+      "плотность"
+    ],
+    "clips": []
+  },
+  {
+    "id": "563d032c7727eecb447d1ab8fe0fbbee",
+    "provider": "rutube",
+    "title": "Свободное падение",
+    "source": "GetAClass",
+    "duration": 862,
+    "poster": "https://pic.rtbcdn.ru/video/77/22/77225dcf17135be120bb15a4d6679736.jpg",
+    "rank": 0.39,
+    "age_min": 9,
+    "topics": [
+      "Свободное падение",
+      "Воззрения Аристотеля",
+      "Галилео Галилей",
+      "Сопротивление воздуха"
+    ],
+    "clips": []
+  },
+  {
+    "id": "97603566d61742c7ba7bdef674c4bc74",
+    "provider": "rutube",
+    "title": "Флейта и автоколебания",
+    "source": "GetAClass",
+    "duration": 697,
+    "poster": "https://pic.rtbcdn.ru/video/7b/db/7bdb349c3c6d591db16bcfe90ddbde75.jpg",
+    "rank": 0.21,
+    "age_min": 10,
+    "topics": [
+      "автоколебания",
+      "гармоники",
+      "обертона",
+      "продольные колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "a9e3ce9cccd4a4e3dab044bd404f4a22",
+    "provider": "rutube",
+    "title": "Закон Ома",
+    "source": "GetAClass",
+    "duration": 819,
+    "poster": "https://pic.rtbcdn.ru/video/67/49/6749d09a70dfa97e662121ecd5398be3.jpg",
+    "rank": 0.1,
+    "age_min": 10,
+    "topics": [
+      "Закон Ома",
+      "напряжение",
+      "ток",
+      "сопротивление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "85e32c46c0fe00c746304a3b9f2ffca8",
+    "provider": "rutube",
+    "title": "Вращение обруча и пропеллер на палочке",
+    "source": "GetAClass",
+    "duration": 275,
+    "poster": "https://pic.rtbcdn.ru/video/b6/21/b621e87a3af93b027496b0cfd36f8456.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "центробежная сила",
+      "сила трения",
+      "вибрация",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ef983b7dcb0f9a9b75add6705dad709d",
+    "provider": "rutube",
+    "title": "Гироскоп из подручных материалов",
+    "source": "GetAClass",
+    "duration": 48,
+    "poster": "https://pic.rtbcdn.ru/video/2026-04-27/fc/8f/fc8ff9de3d642e807003b8199a3ef10f.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "гироскоп",
+      "армилярная сфера",
+      "эффект Дженибекова"
+    ],
+    "clips": []
+  },
+  {
+    "id": "280e0e8ef120fb0946b314d1dcf6a7b3",
+    "provider": "rutube",
+    "title": "Грузы и пружины: изменится ли нагрузка?",
+    "source": "GetAClass",
+    "duration": 448,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/0f/7c/0f7cfc87d805e9e9a203c9b536936bca.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "груз",
+      "пружина",
+      "нагрузка",
+      "масса"
+    ],
+    "clips": []
+  },
+  {
+    "id": "622458711f88456f653b3b4f4139d119",
+    "provider": "rutube",
+    "title": "Длина волны",
+    "source": "GetAClass",
+    "duration": 245,
+    "poster": "https://pic.rtbcdn.ru/video/c9/2a/c92a5ab57c777e04f3dcdd8e20cfa5ff.jpg",
+    "rank": 0,
+    "age_min": 9,
+    "topics": [
+      "генератор колебаний",
+      "частота",
+      "длина волны",
+      "скорость волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "91180506ab6f29f222b107a16728ada3",
+    "provider": "rutube",
+    "title": "Магнитная пушка и законы механики",
+    "source": "GetAClass",
+    "duration": 286,
+    "poster": "https://pic.rtbcdn.ru/video/2b/ff/2bff666b4aab6a47f4cfbe8cbe089b17.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "неодимовый магнит",
+      "законы сохранения энергии",
+      "импульс",
+      "колыбелька Ньютона"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9890adc295d9a960120eece95cea42ca",
+    "provider": "rutube",
+    "title": "Магнитный левитрон: как он работает?",
+    "source": "GetAClass",
+    "duration": 255,
+    "poster": "https://pic.rtbcdn.ru/video/ce/33/ce33766be5dbb342cd63794e7ba1435b.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "левитация",
+      "магнетизм",
+      "неустойчивое равновесие",
+      "магнитное поле"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2400db7946fd57d5aeaf7cc356029efe",
+    "provider": "rutube",
+    "title": "Парадокс перевозбуждения ● 1",
+    "source": "GetAClass",
+    "duration": 116,
+    "poster": "https://pic.rtbcdn.ru/video/bf/f5/bff5a8631a717e03ba726c546510ced7.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "положительная обратная связь",
+      "акустическое самовозбуждение",
+      "обратная связь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6b1ab8a17794afd8dded430735a7344d",
+    "provider": "rutube",
+    "title": "Сколько весит падающая цепочка?",
+    "source": "GetAClass",
+    "duration": 425,
+    "poster": "https://pic.rtbcdn.ru/video/9f/eb/9feb56f7119412bb544cec40388632af.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "физический эксперимент",
+      "теория",
+      "весы",
+      "показания весов"
+    ],
+    "clips": []
+  },
+  {
+    "id": "6b281ec3339452d6763a5a47937a7b2f",
+    "provider": "rutube",
+    "title": "Стоячие звуковые волны в трубах",
+    "source": "GetAClass",
+    "duration": 316,
+    "poster": "https://pic.rtbcdn.ru/video/64/ca/64cada403a5b71f0350be19b0449da64.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "стоячие звуковые волны",
+      "атмосферное давление",
+      "добавочное давление",
+      "полуволна"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b945da4f2c1d58116c759dc44f50d0ba",
+    "provider": "rutube",
+    "title": "Три шара и время удара",
+    "source": "GetAClass",
+    "duration": 349,
+    "poster": "https://pic.rtbcdn.ru/video/2026-06-25/ff/4b/ff4b51d447d999f54228680020e4fa8d.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "Колыбель Ньютона",
+      "качественное объяснение",
+      "импульс",
+      "энергия"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e6eb998f3d8b46a404f495646953c06d",
+    "provider": "rutube",
+    "title": "Удивительные свойства резины",
+    "source": "GetAClass",
+    "duration": 280,
+    "poster": "https://pic.rtbcdn.ru/video/aa/ea/aaea0df0247aca5985438d032b2ac7ae.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "каучук",
+      "латекс",
+      "синтезируется химическим путём",
+      "гистерезис"
+    ],
+    "clips": []
+  },
+  {
+    "id": "52873ea6514a36eda46543a97779b066",
+    "provider": "rutube",
+    "title": "Фоторезистор",
+    "source": "GetAClass",
+    "duration": 347,
+    "poster": "https://pic.rtbcdn.ru/video/96/a1/96a10a064f8c382700b4cbb81a5bb894.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "фоторезистор",
+      "сопротивление",
+      "мегаом",
+      "килоом"
+    ],
+    "clips": []
+  },
+  {
+    "id": "eb841d7c71d3a650f4fdef50ce05da67",
+    "provider": "rutube",
+    "title": "Циклоида и сложение движений",
+    "source": "GetAClass",
+    "duration": 171,
+    "poster": "https://pic.rtbcdn.ru/video/7d/4a/7d4a6745f1c7d1260a053cfd70748707.jpg",
+    "rank": 0,
+    "age_min": 10,
+    "topics": [
+      "циклоида",
+      "поступательное движение",
+      "вращательное движение",
+      "мгновенный центр вращения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b0cc40c70803930bffd35a999c2347d6",
+    "provider": "rutube",
+    "title": "Энергия упругой деформации пружины",
+    "source": "GetAClass",
+    "duration": 214,
+    "poster": "https://pic.rtbcdn.ru/video/16/ce/16ce827d465a81fd60d8c0a267020b67.jpg",
+    "rank": 0,
+    "age_min": 9,
+    "topics": [
+      "механическая работа",
+      "запас энергии",
+      "закон Гука",
+      "энергия упругой деформации"
+    ],
+    "clips": []
+  },
+  {
+    "id": "88c8ea0691498987aa16bb51858b1fe1",
+    "provider": "rutube",
+    "title": "Блуждания в 2 и 3 измерениях",
+    "source": "GetAClass",
+    "duration": 769,
+    "poster": "https://pic.rtbcdn.ru/video/1d/5e/1d5ed174026499ba7477529751c77b9b.jpg",
+    "rank": -0.14,
+    "age_min": 10,
+    "topics": [
+      "случайные блуждания",
+      "математическая статистика",
+      "биномиальное распределение",
+      "распределение Гаусса"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2b6ed464c9825f63f1fa4babd9ebeea7",
+    "provider": "rutube",
+    "title": "Сферический избыток треугольника",
+    "source": "GetAClass",
+    "duration": 773,
+    "poster": "https://pic.rtbcdn.ru/video/ef/06/ef068396b7be837506b2b3326f6c72d8.jpg",
+    "rank": -0.16,
+    "age_min": 10,
+    "topics": [
+      "геометрические фигуры",
+      "плоскость",
+      "сферическая поверхность",
+      "кругосветное путешествие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1f479916e41981171c0ab77decac0038",
+    "provider": "rutube",
+    "title": "Загадки правого и левого",
+    "source": "GetAClass",
+    "duration": 580,
+    "poster": "https://pic.rtbcdn.ru/video/2025-01-02/e0/29/e02972f45f327b844e9521b6aaa097bd.jpg",
+    "rank": -0.2,
+    "age_min": 10,
+    "topics": [
+      "зеркальное отражение",
+      "плоскость симметрии",
+      "векторы",
+      "тройка векторов"
+    ],
+    "clips": []
+  },
+  {
+    "id": "823a126fc23c939f34ed72380f94e2c3",
+    "provider": "rutube",
+    "title": "Пузырьковый кристалл",
+    "source": "GetAClass",
+    "duration": 420,
+    "poster": "https://pic.rtbcdn.ru/video/a3/63/a363409a9d3c5f02540e86e671470e1a.jpg",
+    "rank": -0.5,
+    "age_min": 9,
+    "topics": [
+      "кристаллы",
+      "горный хрусталь",
+      "минералы",
+      "геометрическая форма"
+    ],
+    "clips": []
+  },
+  {
+    "id": "295c650a48fc59fc449a8e010bd26d56",
+    "provider": "rutube",
+    "title": "Работа и энергия: горки Галилея",
+    "source": "GetAClass",
+    "duration": 237,
+    "poster": "https://pic.rtbcdn.ru/video/dc/ff/dcff39f29a09e852ab09c640890f0b67.jpg",
+    "rank": -0.5,
+    "age_min": 9,
+    "topics": [
+      "фото ворота",
+      "обратимое движение",
+      "вечный двигатель",
+      "работа"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1470ba1d335e3c44944ed5a450c24254",
+    "provider": "rutube",
+    "title": "Сохранение импульса и бильярдные шары",
+    "source": "GetAClass",
+    "duration": 179,
+    "poster": "https://pic.rtbcdn.ru/video/fc/2b/fc2b4291cd6f2b1fbf25c98390606088.jpg",
+    "rank": -0.5,
+    "age_min": 10,
+    "topics": [
+      "импульс",
+      "скорость",
+      "система отсчёта",
+      "упругий удар"
+    ],
+    "clips": []
+  },
+  {
+    "id": "36f5847bf276dd6ec0caa76af4a52af8",
+    "provider": "rutube",
+    "title": "Электролиз",
+    "source": "GetAClass",
+    "duration": 215,
+    "poster": "https://pic.rtbcdn.ru/video/c5/26/c526715ef3fcff7abeb9139356794eea.jpg",
+    "rank": -0.5,
+    "age_min": 10,
+    "topics": [
+      "электролиз",
+      "водный раствор",
+      "медный купорос",
+      "угольные электроды"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3e30d2e7523706ec2ae05c65a49fdf74",
+    "provider": "rutube",
+    "title": "Почему у ветряка всего три лопасти?",
+    "source": "GetAClass",
+    "duration": 643,
+    "poster": "https://pic.rtbcdn.ru/video/16/e0/16e01b9f3508c9d66361297b4e7b9844.jpg",
+    "rank": -0.52,
+    "age_min": 10,
+    "topics": [
+      "ветрогенератор",
+      "пропеллерный тип",
+      "лопасти",
+      "ротор вертолёта"
+    ],
+    "clips": []
+  },
+  {
+    "id": "59b7ddb29fcc1fc356e7bf7f0eec846f",
+    "provider": "rutube",
+    "title": "Масляные звёзды",
+    "source": "GetAClass",
+    "duration": 664,
+    "poster": "https://pic.rtbcdn.ru/video/2025-08-19/b4/cd/b4cd69bb779144fbd33da4fbbd64f385.jpg",
+    "rank": -0.63,
+    "age_min": 10,
+    "topics": [
+      "генератор механических колебаний",
+      "амплитуда колебаний",
+      "частота колебаний",
+      "гармонические колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "04f98c1c534925b7999f217e9aa7fa3f",
+    "provider": "rutube",
+    "title": "Фермы и мосты",
+    "source": "GetAClass",
+    "duration": 582,
+    "poster": "https://pic.rtbcdn.ru/video/68/40/68405b3e9ef4ff475331cdce8031238d.jpg",
+    "rank": -0.71,
+    "age_min": 11,
+    "topics": [
+      "ферма моста",
+      "транссибирская магистраль",
+      "конструкции",
+      "распределение нагрузки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8174a2c8a01115959292b479828dbba1",
+    "provider": "rutube",
+    "title": "Вихрь в магнитной мешалке",
+    "source": "GetAClass",
+    "duration": 489,
+    "poster": "https://pic.rtbcdn.ru/video/2026-01-09/3e/63/3e63a1cf5a9ffba22561b6877afd52ce.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "магнитная мешалка",
+      "водяной вихрь",
+      "воронка",
+      "торнадо"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d66108fca0e6df24994d0b8c3026a04f",
+    "provider": "rutube",
+    "title": "Газовые законы",
+    "source": "GetAClass",
+    "duration": 333,
+    "poster": "https://pic.rtbcdn.ru/video/5e/0c/5e0c77560ab19dc40b3fd220173f3af7.jpg",
+    "rank": -1,
+    "age_min": 9,
+    "topics": [
+      "давление",
+      "объём",
+      "температура",
+      "газовые законы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1fb980761360a5650bad997892b134f3",
+    "provider": "rutube",
+    "title": "Задача Штейнера и транспортный центр",
+    "source": "GetAClass",
+    "duration": 455,
+    "poster": "https://pic.rtbcdn.ru/video/55/3a/553a4577388e25a390138606c5073fe8.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "задача о транспортном центре",
+      "центр тяжести",
+      "векторная сумма",
+      "равносторонний треугольник"
+    ],
+    "clips": []
+  },
+  {
+    "id": "115b73a549b264caf4bae7c5a4e4769f",
+    "provider": "rutube",
+    "title": "Колебания струны",
+    "source": "GetAClass",
+    "duration": 225,
+    "poster": "https://pic.rtbcdn.ru/video/53/0e/530e37c143e45bb8a14b703927ee8d31.jpg",
+    "rank": -1,
+    "age_min": 9,
+    "topics": [
+      "монохорд",
+      "частота",
+      "Гц (Герц)",
+      "обратно пропорциональна"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9cf1ba314472d44def038210f8686554",
+    "provider": "rutube",
+    "title": "Маятник Уилберфорса ● 1",
+    "source": "GetAClass",
+    "duration": 436,
+    "poster": "https://pic.rtbcdn.ru/video/c7/0d/c70d5a38e786389a436649c91f11a4a8.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "маятник Уилберфорса",
+      "колебания",
+      "вертикальные колебания",
+      "вращательные колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3e295744c7346edf411dd06af9eb2897",
+    "provider": "rutube",
+    "title": "Наклонная вертикаль",
+    "source": "GetAClass",
+    "duration": 274,
+    "poster": "https://pic.rtbcdn.ru/video/bc/ae/bcae4699057d1e3f8fed0701ac3a71ae.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "гидростатическое давление",
+      "центробежная сила",
+      "плотность",
+      "ускорение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b85822a6fa09626e57ae2ee851998650",
+    "provider": "rutube",
+    "title": "Обратное подключение диода",
+    "source": "GetAClass",
+    "duration": 283,
+    "poster": "https://pic.rtbcdn.ru/video/46/d3/46d363b7a2746cbe80f0d6911e7993df.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "полупроводниковый диод",
+      "односторонний клапан",
+      "анод",
+      "катод"
+    ],
+    "clips": []
+  },
+  {
+    "id": "eaa39d27be14c69f151a8242d5f34385",
+    "provider": "rutube",
+    "title": "Потеря устойчивости трубки при изгибе",
+    "source": "GetAClass",
+    "duration": 287,
+    "poster": "https://pic.rtbcdn.ru/video/15/55/1555f2d9fb3b9f3a86c222c3352cf575.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "трубчатые балки",
+      "прочность",
+      "поперечная нагрузка",
+      "деформация"
+    ],
+    "clips": []
+  },
+  {
+    "id": "822a9dacaa702e12ffdadb0443ea1ac7",
+    "provider": "rutube",
+    "title": "Тепловое излучение и закон смещения Вина",
+    "source": "GetAClass",
+    "duration": 235,
+    "poster": "https://pic.rtbcdn.ru/video/30/a0/30a055cae729937cce4c18a12bc1c191.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "тепловое излучение",
+      "закон смещения Вина",
+      "абсолютная температура",
+      "длина волны"
+    ],
+    "clips": []
+  },
+  {
+    "id": "4acb49f11dc6e9ecb080220d7d644c05",
+    "provider": "rutube",
+    "title": "Чирикающие шары",
+    "source": "GetAClass",
+    "duration": 263,
+    "poster": "https://pic.rtbcdn.ru/video/e0/4d/e04d8271e7503fbca728514e6464ca01.jpg",
+    "rank": -1,
+    "age_min": 10,
+    "topics": [
+      "напряжение",
+      "резистор",
+      "цепь",
+      "равноускоренно"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9c818b6d6bfca1740b74183c8b1bc036",
+    "provider": "rutube",
+    "title": "Авторотация 3 ● Бумажный вертолёт",
+    "source": "GetAClass",
+    "duration": 574,
+    "poster": "https://pic.rtbcdn.ru/video/54/da/54daa7fdcc88a85a0dfc6ea373796329.jpg",
+    "rank": -1.17,
+    "age_min": 10,
+    "topics": [
+      "авторотация",
+      "лопасти",
+      "устойчивость",
+      "скоростная камера"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f9024e13f29b9bfc4c877575cf42ecdf",
+    "provider": "rutube",
+    "title": "Авторотация 4 ● Силы и моменты",
+    "source": "GetAClass",
+    "duration": 794,
+    "poster": "https://pic.rtbcdn.ru/video/84/c8/84c8188d27daa14b4d598ebc0f8ca4ff.jpg",
+    "rank": -1.27,
+    "age_min": 10,
+    "topics": [
+      "авторотация",
+      "силы",
+      "моменты сил",
+      "сила тяжести"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9dac357857e0b5c18fb4beb297ca1d94",
+    "provider": "rutube",
+    "title": "Возможно ли безопорное движение?",
+    "source": "GetAClass",
+    "duration": 599,
+    "poster": "https://pic.rtbcdn.ru/video/2025-05-30/84/89/84898c61202ee6321b29c7b3d1bf2fa0.jpg",
+    "rank": -1.3,
+    "age_min": 10,
+    "topics": [
+      "инерциоид",
+      "безопорное движение",
+      "закон сохранения импульса",
+      "замкнутая система"
+    ],
+    "clips": []
+  },
+  {
+    "id": "275bcd9232153a57c4ff4d74f94838a3",
+    "provider": "rutube",
+    "title": "Преломление света",
+    "source": "GetAClass",
+    "duration": 650,
+    "poster": "https://pic.rtbcdn.ru/video/cf/4d/cf4d7e8804450dd29fc3fa244bf060e5.jpg",
+    "rank": -1.55,
+    "age_min": 9,
+    "topics": [
+      "преломление света",
+      "световой луч",
+      "граница раздела двух сред",
+      "угол падения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ae7e47f99eeb117cd5fe58adb00a37e2",
+    "provider": "rutube",
+    "title": "Крякающий стаканчик",
+    "source": "GetAClass",
+    "duration": 685,
+    "poster": "https://pic.rtbcdn.ru/video/2025-10-20/96/bc/96bc8873e7f8937ca85d9a6d90d2fb8a.jpg",
+    "rank": -1.72,
+    "age_min": 10,
+    "topics": [
+      "трение",
+      "резонатор",
+      "колебания",
+      "синусоида"
+    ],
+    "clips": [],
+    "questions": [
+      "Что издавало звук, похожий на кряканье? Как получался этот звук?",
+      "Можешь ли ты придумать другой предмет, который тоже можно заставить «крякать»?"
+    ]
+  },
+  {
+    "id": "dc32a7a4b9eaa5731e823c169a032de6",
+    "provider": "rutube",
+    "title": "Дисперсия волн",
+    "source": "GetAClass",
+    "duration": 229,
+    "poster": "https://pic.rtbcdn.ru/video/44/34/4434f1aef1d91fc208f446b91f8f8388.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "звукооператор",
+      "резонатор",
+      "частота сигнала",
+      "герц"
+    ],
+    "clips": []
+  },
+  {
+    "id": "2bdebdecbc227ef804ee9d28f4cb2eea",
+    "provider": "rutube",
+    "title": "Сопротивление лампы накаливания",
+    "source": "GetAClass",
+    "duration": 236,
+    "poster": "https://pic.rtbcdn.ru/video/a9/10/a910f28da08a626827125861f7e60b7d.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "лампа накаливания",
+      "вольфрамовая нить",
+      "электрический ток",
+      "сопротивление"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d3d9bbc3a3abbdb707bbcb3a4b26fbb0",
+    "provider": "rutube",
+    "title": "Странности давления внутри резинового шарика",
+    "source": "GetAClass",
+    "duration": 179,
+    "poster": "https://pic.rtbcdn.ru/video/60/37/60374f6b715b98509dedb0970c5e4e54.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "избыточное давление",
+      "объём",
+      "сила давления",
+      "площадь поперечного сечения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3b5d67cca3a0948bac3bb35cb5a0d2ca",
+    "provider": "rutube",
+    "title": "Фигуры Лиссажу",
+    "source": "GetAClass",
+    "duration": 253,
+    "poster": "https://pic.rtbcdn.ru/video/49/04/4904c927a25c8497cc96a2c4fe59eabb.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "маятник с двойным подвесом",
+      "колебания",
+      "частота колебаний",
+      "гармонические колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b395b788f0583a131b8268c4316e5ef0",
+    "provider": "rutube",
+    "title": "Фотоакустический эффект",
+    "source": "GetAClass",
+    "duration": 248,
+    "poster": "https://pic.rtbcdn.ru/video/99/e7/99e78eba561c287511d9b13b1f215e9a.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "фотоакустический эффект",
+      "лампа накаливания",
+      "переменное напряжение",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e36481f712e13b61773b0f833e55c472",
+    "provider": "rutube",
+    "title": "Энергия и мощность резинового мотора",
+    "source": "GetAClass",
+    "duration": 289,
+    "poster": "https://pic.rtbcdn.ru/video/08/76/0876e2b41c49ec1ab3a2a73069df9188.jpg",
+    "rank": -2,
+    "age_min": 10,
+    "topics": [
+      "резиновый мотор",
+      "воздушный винт",
+      "датчик вращения",
+      "датчик силы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "422efef06030c018fef7b94ae51a3bf4",
+    "provider": "rutube",
+    "title": "Как возникает радуга?",
+    "source": "GetAClass",
+    "duration": 781,
+    "poster": "https://pic.rtbcdn.ru/video/2025-05-20/87/56/87564ed22a90f479efa56070b6f32143.jpg",
+    "rank": -2.21,
+    "age_min": 8,
+    "topics": [
+      "преломление света",
+      "отражение света",
+      "дисперсия",
+      "спектр"
+    ],
+    "clips": []
+  },
+  {
+    "id": "7a7980d043a152f6a3db122d169c28c4",
+    "provider": "rutube",
+    "title": "Поющий бокал",
+    "source": "GetAClass",
+    "duration": 377,
+    "poster": "https://pic.rtbcdn.ru/video/6c/80/6c8055729b73c0f57d50f2f8ec4c744b.jpg",
+    "rank": -2.5,
+    "age_min": 9,
+    "topics": [
+      "стеклянная арфа",
+      "физика",
+      "звук",
+      "колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "71ac3f90839ed46eb5a08ed6f03e9bce",
+    "provider": "rutube",
+    "title": "Сила отрыва липкой ленты",
+    "source": "GetAClass",
+    "duration": 210,
+    "poster": "https://pic.rtbcdn.ru/video/d6/2c/d62cdcb59c3b0c81f10e0a7c68046395.jpg",
+    "rank": -2.5,
+    "age_min": 9,
+    "topics": [
+      "сила отрыва",
+      "угол",
+      "мостики клеящего материала",
+      "энергия"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8b7d93e0affeb91dee75ab682befc52e",
+    "provider": "rutube",
+    "title": "Летающая гречка",
+    "source": "GetAClass",
+    "duration": 258,
+    "poster": "https://pic.rtbcdn.ru/video/2025-10-14/46/67/4667e89f6b6579a7fc14d9cd23cb1a57.jpg",
+    "rank": -3,
+    "age_min": 10,
+    "topics": [
+      "физическое явление",
+      "качественное объяснение",
+      "струбцина",
+      "скоростная съёмка"
+    ],
+    "clips": [],
+    "questions": [
+      "Как ты думаешь, почему гречка «летала»? Что заставляло её двигаться?",
+      "Видел ли ты дома предметы, которые дрожат или подпрыгивают из-за звука или вибрации?"
+    ]
+  },
+  {
+    "id": "e08d00d745457b916079db3aa90f07e7",
+    "provider": "rutube",
+    "title": "Резонанс: что о нём следует знать?",
+    "source": "GetAClass",
+    "duration": 898,
+    "poster": "https://pic.rtbcdn.ru/video/ce/2d/ce2d0e2f54ea913714b88b27f9a5e496.jpg",
+    "rank": -3.29,
+    "age_min": 10,
+    "topics": [
+      "резонанс",
+      "механический вибратор",
+      "генератор переменных колебаний",
+      "частота"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9cbc09544c506cf18ec77d3b3e2897be",
+    "provider": "rutube",
+    "title": "Закон сохранения импульса",
+    "source": "GetAClass",
+    "duration": 262,
+    "poster": "https://pic.rtbcdn.ru/video/51/f5/51f570c574aff56457671c20b913e908.jpg",
+    "rank": -3.5,
+    "age_min": 10,
+    "topics": [
+      "импульс",
+      "упругое соударение",
+      "векторная величина",
+      "абсолютно неупругое соударение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "86f766e8d490aab223d13c2e98d40091",
+    "provider": "rutube",
+    "title": "Освещённость, сила света и световой поток",
+    "source": "GetAClass",
+    "duration": 650,
+    "poster": "https://pic.rtbcdn.ru/video/07/f9/07f9f04f2222040c4705dccf02b0981b.jpg",
+    "rank": -3.55,
+    "age_min": 10,
+    "topics": [
+      "освещённость",
+      "единица площади",
+      "единица времени",
+      "люксы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d7f07dcac442259917d05e5a44911809",
+    "provider": "rutube",
+    "title": "Физика латто-латто",
+    "source": "GetAClass",
+    "duration": 684,
+    "poster": "https://pic.rtbcdn.ru/video/2024-11-11/6e/71/6e716de2b0b6e6bcf48f800233bd8bd3.jpg",
+    "rank": -3.72,
+    "age_min": 10,
+    "topics": [
+      "латта-латта",
+      "частота",
+      "амплитуда",
+      "упругое соударение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "159553667d91f0589ccc71506860848f",
+    "provider": "rutube",
+    "title": "Три груза на блоках",
+    "source": "GetAClass",
+    "duration": 424,
+    "poster": "https://pic.rtbcdn.ru/video/cc/a3/cca35cf4bf6b20832d70a2fdbc93a68e.jpg",
+    "rank": -4,
+    "age_min": 10,
+    "topics": [
+      "блоки",
+      "грузы",
+      "масса",
+      "нить"
+    ],
+    "clips": []
+  },
+  {
+    "id": "0b9e14eb39b4307353522ba7d24e0110",
+    "provider": "rutube",
+    "title": "Фрикционный осциллятор",
+    "source": "GetAClass",
+    "duration": 447,
+    "poster": "https://pic.rtbcdn.ru/video/6e/d1/6ed1a2eb0b3e0edcb813ce45108dc6cf.jpg",
+    "rank": -4,
+    "age_min": 10,
+    "topics": [
+      "фрикционный осциллятор",
+      "ременная передача",
+      "сила трения скольжения",
+      "гармонические колебания"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8440d07acce45389156d4b44795bea98",
+    "provider": "rutube",
+    "title": "Как работает генератор переменного тока?",
+    "source": "GetAClass",
+    "duration": 239,
+    "poster": "https://pic.rtbcdn.ru/video/71/34/7134fd44e0c59237dbbb5d148c3d20c6.jpg",
+    "rank": -4.5,
+    "age_min": 10,
+    "topics": [
+      "коллекторный электродвигатель",
+      "постоянное напряжение",
+      "ротор",
+      "генератор электрического напряжения"
+    ],
+    "clips": []
+  },
+  {
+    "id": "e31fb4ab392db63dcd42cb7d24d9c3db",
+    "provider": "rutube",
+    "title": "Биения связанных маятников",
+    "source": "GetAClass",
+    "duration": 735,
+    "poster": "https://pic.rtbcdn.ru/video/cd/e1/cde14568dde8d2507229dca8a1b1956b.jpg",
+    "rank": -7.98,
+    "age_min": 10,
+    "topics": [
+      "биение",
+      "связанные маятники",
+      "неодимовый магнит",
+      "собственные колебания"
+    ],
+    "clips": []
   }
 ]

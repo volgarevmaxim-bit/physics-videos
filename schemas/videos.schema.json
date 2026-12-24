@@ -5,16 +5,52 @@
   "items": {
     "type": "object",
     "properties": {
-      "id":        { "type": "string", "pattern": "^[0-9a-f]{32}$" },
-      "title":     { "type": "string", "minLength": 1 },
-      "duration":  { "type": "integer", "minimum": 1 },
+      "id":       { "type": "string", "pattern": "^([0-9a-f]{32}|[A-Za-z0-9_-]{11})$" },
+      "provider": { "type": "string", "enum": ["rutube", "youtube"] },
+      "title":    { "type": "string", "minLength": 1 },
+      "source":   { "type": "string", "minLength": 1 },
+      "duration": { "type": "integer", "minimum": 1 },
+      "poster":   { "type": "string", "pattern": "^https://" },
+      "rank":     { "type": "number" },
+      "age_min":  { "anyOf": [{ "type": "null" }, { "type": "integer", "minimum": 3, "maximum": 18 }] },
+      "topics": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
       "questions": {
         "type": "array",
         "items": { "type": "string", "minLength": 1 },
         "minItems": 1
+      },
+      "clips": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "start":      { "type": "integer", "minimum": 0 },
+            "end":        { "type": "integer", "minimum": 1 },
+            "type":       { "type": "string", "enum": ["demo", "demo_plus_explain"] },
+            "title":      { "type": "string", "minLength": 1 },
+            "origin":     { "type": "string", "enum": ["manual", "vlm"] },
+            "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+            "reviewed":   { "type": "boolean" }
+          },
+          "required": ["start", "end", "origin", "reviewed"],
+          "additionalProperties": false
+        }
       }
     },
-    "required": ["id", "title", "duration", "questions"],
-    "additionalProperties": false
+    "required": ["id", "provider", "title", "source", "duration", "poster", "clips"],
+    "additionalProperties": false,
+    "allOf": [
+      {
+        "if":   { "properties": { "provider": { "const": "rutube" } }, "required": ["provider"] },
+        "then": { "properties": { "id": { "type": "string", "pattern": "^[0-9a-f]{32}$" } } }
+      },
+      {
+        "if":   { "properties": { "provider": { "const": "youtube" } }, "required": ["provider"] },
+        "then": { "properties": { "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" } } }
+      }
+    ]
   }
 }
