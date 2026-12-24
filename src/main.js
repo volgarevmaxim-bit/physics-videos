@@ -283,8 +283,8 @@ function renderPoints() {
 }
 
 function totalForStatus() {
-  if (mode === 'short' && card.clip) return card.clip.end - startSec;
-  return (card.video.duration || 0) - startSec;
+  if (mode === 'short' && card.clip) return card.clip.end - card.clip.start;
+  return card.video.duration || 0;
 }
 
 function renderStatus() {
@@ -301,7 +301,8 @@ function renderStatus() {
       break;
     case 'playing':
       if (!playbackStarted) statusEl.textContent = 'Загружаем видео…';
-      else statusEl.textContent = `${mode === 'short' ? 'Коротко' : 'Целиком'} · ${fmt(Math.max(0, lastTime - startSec))} / ${fmt(totalForStatus())}`;
+      else if (mode === 'short' && card.clip) statusEl.textContent = `Коротко · ${fmt(Math.max(0, lastTime - card.clip.start))} / ${fmt(totalForStatus())}`;
+      else statusEl.textContent = `Целиком · ${fmt(Math.max(0, lastTime))} / ${fmt(totalForStatus())}`;
       break;
     case 'ended':
       statusEl.textContent = mode === 'short' ? 'Клип закончился' : 'Ролик закончился';
