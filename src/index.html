@@ -120,6 +120,29 @@
   .rotate-hint { display: none; font-size: 0.78rem; color: var(--muted); }
   .empty-note { padding: 16px; color: var(--muted); }
 
+  /* ---- Ландшафт: только видео на весь экран; кнопки — в портрете ---- */
+  .land-hint {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(11, 11, 15, 0.78);
+    border: 1px solid #2a2a36;
+    color: #eee;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 1rem;
+    text-align: center;
+    pointer-events: none;
+    z-index: 5;
+    max-width: 86vw;
+  }
+  @media (orientation: landscape) and (pointer: coarse) {
+    .panel { display: none; }
+    .land-hint:not([hidden]) { display: block; }
+  }
+
   /* ---- Портрет: колонка, подсказка «поверни» ---- */
   @media (orientation: portrait) {
     #app { flex-direction: column; }
@@ -194,6 +217,7 @@
               allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
               allowfullscreen></iframe>
     </div>
+    <div id="landHint" class="land-hint" hidden></div>
   </section>
 
   <aside class="panel">
@@ -206,7 +230,7 @@
     <div id="status" class="status"></div>
     <div id="controls" class="controls"></div>
     <details id="questions" class="questions" hidden></details>
-    <div class="rotate-hint">Поверни телефон — будет больше 🙂</div>
+    <div class="rotate-hint">Тапни ▶ — и поверни телефон: видео на весь экран</div>
     <div class="spacer"></div>
     <div class="foot">
       <span id="progressInfo" class="progress-info"></span>

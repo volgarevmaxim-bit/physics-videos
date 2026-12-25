@@ -101,6 +101,18 @@
 - `AGENTS.md` переписан под v0.3.0–v0.3.1 (лента, клипы, импортёр, субтитры, marker); черновик
   `docs/AGENTS_predlog_v0.3.md` применён и удалён.
 
+## [0.4.0] - 2026-12-25
+
+### Изменено
+
+- Телефон в ландшафте: панель справа убрана — видео занимает весь экран (`min(100vw, 100dvh*16/9)`);
+  в не-играющих фазах поверх постера подсказка «Поверни телефон — там кнопки». Кнопки — в портрете.
+- Тап «Коротко/Целиком/Смотреть» включает полный экран браузера (`requestFullscreen(documentElement)`);
+  «Сменить профиль» выходит из него.
+- Десктоп (pointer: fine) — без изменений: видео слева, панель справа.
+- `landscapeHint` (core.js) + тест — 23 теста.
+
+[0.4.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.0
 [0.3.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.1
 [0.3.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.0
 [0.2.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.2.0

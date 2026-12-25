@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 
 import {
   normalizeVideo, cardKey, cardsFromVideos, buildEmbedUrl, shouldStopAt,
-  watchedRatio, buildFeed, diversifyByTopic, hashString, mulberry32,
+  watchedRatio, buildFeed, diversifyByTopic, hashString, mulberry32, landscapeHint,
 } from '../src/core.js';
 import {
   recordView, markCompleted, markQuizDone, setLiked, getPoints, getEntry, POINTS,
@@ -241,6 +241,18 @@ test('state: старые записи без liked/quizDone читаются', 
   assert.equal(e.completed, true);
   assert.equal(e.liked, undefined); // не падаем
   assert.equal(setLiked(progress, 'son', RID, true), 10);
+});
+
+// ---------- подсказка в ландшафте ----------
+
+test('landscapeHint: в просмотре пусто, в остальных фазах — что делать', () => {
+  assert.equal(landscapeHint('playing', 'short'), '');
+  assert.equal(landscapeHint('playing', 'full'), '');
+  assert.match(landscapeHint('idle', 'short'), /Поверни телефон/);
+  assert.equal(landscapeHint('loading', 'short'), 'Загружаем…');
+  assert.match(landscapeHint('ended', 'short'), /Клип закончился/);
+  assert.match(landscapeHint('ended', 'full'), /Ролик закончился/);
+  assert.match(landscapeHint('error', 'full'), /Не получилось/);
 });
 
 // ---------- импортёр: CSV и нормализация названий ----------

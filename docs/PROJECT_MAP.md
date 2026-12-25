@@ -6,10 +6,10 @@
 physics-videos/
 ├── index.html, assets/app.js    # артефакты Vite — деплой Pages (коммитятся)
 ├── src/                          # ИСТОЧНИКИ
-│   ├── index.html                # разметка + CSS (лента: сцена + панель + гейт профиля + тост)
+│   ├── index.html                # разметка + CSS (лента: сцена + панель + подсказка ландшафта + гейт + тост)
 │   ├── main.js                   # точка входа: карточка, состояния, кнопки, профили, тост
 │   ├── core.js                   # ЧИСТАЯ логика (без DOM): normalizeVideo, cardKey, cardsFromVideos,
-│   │                             #   buildEmbedUrl, shouldStopAt, watchedRatio, buildFeed, diversifyByTopic
+│   │                             #   buildEmbedUrl, shouldStopAt, watchedRatio, buildFeed, diversifyByTopic, landscapeHint
 │   ├── player.js                 # адаптер Rutube embed (postMessage: ready/currentTime/changeState/rollState)
 │   ├── state.js                  # прогресс в localStorage: completed/liked/quizDone/fullWatched/points
 │   └── quiz.js                   # <details> «Обсудить» + кнопка «Ответил»
@@ -22,7 +22,7 @@ physics-videos/
 ├── scripts/
 │   ├── validate-data.mjs         # ajv-валидация + инварианты клипов и уникальность id
 │   ├── import-videos.mjs         # ranked №17 + Rutube канал → data/videos.json (+ CLI: --dry, --ranked, --out)
-│   └── unit.test.mjs             # 22 теста (node --test): core, state, CSV/нормализация
+│   └── unit.test.mjs             # 23 теста (node --test): core, state, CSV/нормализация
 ├── tools/
 │   └── marker.html               # страница-маркер: начало/конец клипа → секунды + JSON (вне бандла, inline JS)
 ├── docs/                         # PROJECT_MAP.md, DECISIONS.md, ТЗ_лента_v2.md, ТЗ_лента_разбор.md
@@ -38,7 +38,8 @@ physics-videos/
 - **state.js** — `loadProgress/saveProgress`, `recordView`, `markCompleted` (+5), `setLiked` (+10 один раз; `likeBonus`),
   `markQuizDone` (+10), `markFullWatched`, `getPoints`, `getEntry`. Ключ watched = `id` или `id#N`.
 - **main.js** — конечный автомат карточки: `idle → loading → playing → ended | error`; кнопки «Коротко/Целиком»,
-  «Дальше», «✨ Волшебно / 🌫 Не зашло»; fallback-таймер (если `player:currentTime` не приходит); тосты.
+  «Дальше», «✨ Волшебно / 🌫 Не зашло»; fallback-таймер (если `player:currentTime` не приходит); тосты;
+  `goFullscreen()` на старте воспроизведения (Fullscreen API на documentElement) и подсказка ландшафта.
 - **quiz.js** — вопросы опционально, ничего не блокируют.
 
 ## Поток данных

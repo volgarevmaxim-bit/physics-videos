@@ -1,7 +1,7 @@
 // src/main.js — лента physics-videos: одна карточка на экран, старт по тапу,
 // «Коротко / Целиком», кнопка «Дальше», обратная связь и очки в стиле Гарри Поттера.
 
-import { normalizeVideo, buildFeed, shouldStopAt, watchedRatio } from './core.js';
+import { normalizeVideo, buildFeed, shouldStopAt, watchedRatio, landscapeHint } from './core.js';
 import { createRutubeAdapter } from './player.js';
 import { renderQuestions } from './quiz.js';
 import * as st from './state.js';
@@ -46,6 +46,7 @@ const questionsEl = $('questions');
 const progressInfoEl = $('progressInfo');
 const switchBtn = $('switchProfile');
 const toastEl = $('toast');
+const landHintEl = $('landHint');
 
 // ---------- Состояние ----------
 
@@ -287,9 +288,15 @@ function totalForStatus() {
   return card.video.duration || 0;
 }
 
+function updateLandHint() {
+  const text = card ? landscapeHint(phase, mode) : '';
+  landHintEl.textContent = text;
+  landHintEl.hidden = !text;
+}
+
 function renderStatus() {
-  if (!card) { statusEl.textContent = ''; return; }
-  if (adActive && (phase === 'playing' || phase === 'loading')) { statusEl.textContent = 'реклама…'; return; }
+  if (!card) { statusEl.textContent = ''; updateLandHint(); return; }
+  if (adActive && (phase === 'playing' || phase === 'loading')) { statusEl.textContent = 'реклама…'; updateLandHint(); return; }
   switch (phase) {
     case 'idle':
       statusEl.textContent = card.clip
@@ -313,6 +320,7 @@ function renderStatus() {
     default:
       statusEl.textContent = '';
   }
+  updateLandHint();
 }
 
 function likeRow() {
@@ -387,8 +395,25 @@ function renderControls() {
 
 // ---------- Действия ----------
 
+function goFullscreen() {
+  // Полный экран браузера (жест — тап по кнопке «Коротко/Целиком/Смотреть»).
+  const el = document.documentElement;
+  try {
+    if (!document.fullscreenElement && el.requestFullscreen) {
+      el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
+    }
+  } catch (e) { /* не поддерживается — остаёмся в обычном окне */ }
+}
+
+function leaveFullscreen() {
+  try {
+    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+  } catch (e) { /* noop */ }
+}
+
 async function startPlayback(choice) {
   if (!card) return;
+  goFullscreen();
   mode = choice;
   startSec = (mode === 'short' && card.clip) ? card.clip.start : 0;
   phase = 'loading';
@@ -478,6 +503,7 @@ function onQuizAnswer() {
 // ---------- Профили ----------
 
 function showGate() {
+  leaveFullscreen();
   stopPlayback();
   gateEl.classList.add('visible');
   appEl.hidden = true;

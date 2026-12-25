@@ -75,6 +75,22 @@ export function shouldStopAt(clip, mode, t) {
   return Number.isFinite(t) && t >= clip.end - 0.3;
 }
 
+/**
+ * Подсказка поверх видео в ландшафте (там только видео, кнопок нет — они в портрете).
+ * Пустая строка = не показывать (идёт просмотр).
+ */
+export function landscapeHint(phase, mode) {
+  switch (phase) {
+    case 'idle': return 'Поверни телефон — там кнопки';
+    case 'loading': return 'Загружаем…';
+    case 'ended': return mode === 'short'
+      ? 'Клип закончился · поверни телефон → «Дальше»'
+      : 'Ролик закончился · поверни телефон → «Дальше»';
+    case 'error': return 'Не получилось загрузить · поверни телефон → «Дальше»';
+    default: return '';
+  }
+}
+
 /** Доля просмотренного: для клипа — от длины клипа, для ролика — от длительности. */
 export function watchedRatio(card, t) {
   if (!card) return 0;
