@@ -112,6 +112,18 @@
 - Десктоп (pointer: fine) — без изменений: видео слева, панель справа.
 - `landscapeHint` (core.js) + тест — 23 теста.
 
+## [0.4.1] - 2026-12-25
+
+### Добавлено
+
+- Новый источник «Галилео» (канал Rutube 295566): 25 роликов — 14 «Эксперимент…» и 11 про физику/технику
+  (3–8 мин, `rank` 7.0/6.5, `age_min` 9); «Научпок» (канал 779886): 5 роликов (`rank` 5.5).
+  Все проверены на эмбед (play/options `acl_access.allowed`), длительности сверены с каталогом.
+- `data/sources.json` — реестр источников (id, name, provider, channel_id, channel_url, caution, note)
+  + `schemas/sources.schema.json`, валидируется в `npm run validate`.
+- Пул: 376 видео (GetAClass 346, Галилео 25, Научпок 5); профиль «Сын» (maxAgeMin 9) — 216.
+
+[0.4.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.1
 [0.4.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.0
 [0.3.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.1
 [0.3.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.0

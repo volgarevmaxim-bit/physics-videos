@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/sources.schema.json",
+  "title": "Реестр источников контента",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "provider": { "type": "string", "enum": ["rutube", "youtube"] },
+      "channel_id": { "type": "string", "minLength": 1 },
+      "channel_url": { "type": "string", "pattern": "^https://" },
+      "caution": { "type": "boolean" },
+      "note": { "type": "string" }
+    },
+    "required": ["id", "name", "provider", "channel_id", "channel_url", "caution"],
+    "additionalProperties": false
+  }
+}

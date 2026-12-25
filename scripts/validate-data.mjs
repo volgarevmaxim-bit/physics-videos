@@ -2,7 +2,7 @@
  * scripts/validate-data.mjs — Валидация JSON-файлов данных по JSON Schema (draft 2020-12)
  * + инварианты, которые JSON Schema не выражает (арифметика клипов, уникальность id).
  *
- * Валидируются: videos.json, config.json, profiles.json.
+ * Валидируются: videos.json, config.json, profiles.json, sources.json.
  * progress.schema.json — документация контракта localStorage, не валидируется здесь.
  * available.json / расписание удалены (v0.3.0): лента открыта целиком.
  */
@@ -29,6 +29,7 @@ const SCHEMAS = [
   { file: 'videos.schema.json',   dataFile: 'data/videos.json' },
   { file: 'config.schema.json',   dataFile: 'data/config.json' },
   { file: 'profiles.schema.json', dataFile: 'data/profiles.json' },
+  { file: 'sources.schema.json',  dataFile: 'data/sources.json' },
 ];
 
 function loadJSON(path) {

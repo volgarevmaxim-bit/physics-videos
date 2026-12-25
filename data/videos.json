@@ -410,6 +410,230 @@
     "clips": []
   },
   {
+    "id": "936b4411c33ab403947458bd1457daf2",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Атмосферное давление",
+    "source": "Галилео",
+    "duration": 425,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/52/4f/524fe20a24536018437d1906f97428ff.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "атмосферное давление",
+      "давление воздуха",
+      "опыт"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c96bdb5d2a0cf5ced0d309d93710ed00",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Огонь трением",
+    "source": "Галилео",
+    "duration": 337,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/7e/86/7e86412a8a68e40036774607637f926b.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "трение",
+      "тепло",
+      "огонь"
+    ],
+    "clips": []
+  },
+  {
+    "id": "42054bc2fcf04283efc583a9bd8e38cd",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Пропан в шарике",
+    "source": "Галилео",
+    "duration": 317,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/66/9a/669a8208f6b736c511d0c6f646c918db.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "газ",
+      "давление",
+      "температура"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fbf9ad91548b3651c1017d446186208f",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Тефлоновое покрытие",
+    "source": "Галилео",
+    "duration": 381,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/d8/49/d849c82706fc56e1731de55e9234fb81.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "тефлон",
+      "нагревание",
+      "испарение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "9067e6aa786ff0e78580f54150b52724",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Влияние воды на разбивание вазы?",
+    "source": "Галилео",
+    "duration": 338,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/1f/61/1f616b1f071d9845a16191c563f2e612.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "удар",
+      "вода",
+      "осколки"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8b29f056500cd45a4ac5716381b742f2",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Магний в кислороде",
+    "source": "Галилео",
+    "duration": 333,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/15/1b/151be8255bf84ce479c3514098e0511b.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "магний",
+      "кислород",
+      "горение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "f598695667636c7d7923cff4e27bf6c8",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Джинн",
+    "source": "Галилео",
+    "duration": 257,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/1c/63/1c63bebdc544affc37300c3522ba223a.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "химическая реакция",
+      "дым",
+      "газы"
+    ],
+    "clips": []
+  },
+  {
+    "id": "81a6ddd7e0f2b3e2e5dd5d924a58a4d8",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Сирена",
+    "source": "Галилео",
+    "duration": 241,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/d6/63/d663f304725b985b434993c0849c666f.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "звук",
+      "частота",
+      "воздух"
+    ],
+    "clips": []
+  },
+  {
+    "id": "40adbc40083c407c4606834f5e11f166",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Магнитное колесо",
+    "source": "Галилео",
+    "duration": 206,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/3d/99/3d99b9148aa4d65c6f041d5aa8635bd9.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "магнетизм",
+      "температура",
+      "магнит"
+    ],
+    "clips": []
+  },
+  {
+    "id": "563ed8f2606df4d1f803c65c3e25e735",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Перископ",
+    "source": "Галилео",
+    "duration": 173,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/44/f1/44f1d9aa7d456338917b579df684e27c.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "перископ",
+      "отражение",
+      "зеркала"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3a4431d4adb896c00f71ded7e6c040d4",
+    "provider": "rutube",
+    "title": "Галилео | Эксперимент 〰 Двигатель из резинки",
+    "source": "Галилео",
+    "duration": 189,
+    "poster": "https://pic.rtbcdn.ru/video/2025-02-06/38/53/3853d20925000698ea131ddc92291b21.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "упругость",
+      "резинка",
+      "двигатель"
+    ],
+    "clips": []
+  },
+  {
+    "id": "46dbe92fc3397252784c88079704c4b0",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Анемометр (16:9)",
+    "source": "Галилео",
+    "duration": 815,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/58/a8/58a8b4fa82dd526209b6ef4e21fb10ce.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "анемометр",
+      "скорость ветра",
+      "измерение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "313c8df9fd86b0c5e26c234798f90a2a",
+    "provider": "rutube",
+    "title": "САМЫЙ ПЕРВЫЙ ЭКСПЕРИМЕНТ В ИСТОРИИ \"ГАЛИЛЕО\": горящая купюра",
+    "source": "Галилео",
+    "duration": 129,
+    "poster": "https://pic.rtbcdn.ru/video/2025-09-13/1f/e8/1fe825bf47bf6f0b020646b96f061fd4.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "горение",
+      "вода",
+      "спирт"
+    ],
+    "clips": []
+  },
+  {
+    "id": "d10d0500cbf8d76add91642a40837628",
+    "provider": "rutube",
+    "title": "Галилео. Эксперимент. Куры. Гипноз",
+    "source": "Галилео",
+    "duration": 343,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/56/28/5628632863351fe6252ffd821b8cef7a.jpg",
+    "rank": 7.0,
+    "age_min": 9,
+    "topics": [
+      "птицы",
+      "гипноз",
+      "опыт"
+    ],
+    "clips": []
+  },
+  {
     "id": "222ce0e943fcf9a19abc8c812688b161",
     "provider": "rutube",
     "title": "Увеличительное стекло и микроскоп Левенгука",
@@ -440,6 +664,182 @@
       "водяные пары",
       "равновесие",
       "насыщенный пар"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c90286b217879d611ac906560bbee518",
+    "provider": "rutube",
+    "title": "Физика качелей ⚛ Галилео | 3 сезон",
+    "source": "Галилео",
+    "duration": 289,
+    "poster": "https://pic.rtbcdn.ru/video/2026-11-17/f2/ec/f2ece58a57eb2369451e16495a758a99.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "колебания",
+      "маятник",
+      "качели"
+    ],
+    "clips": []
+  },
+  {
+    "id": "428e9d28fe72176e1b62b297b1dbda4f",
+    "provider": "rutube",
+    "title": "Галилео  Что гремит во время салюта? [Fireworks]",
+    "source": "Галилео",
+    "duration": 191,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/98/58/9858c593cc227c35b2e19a475777888d.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "салют",
+      "звук",
+      "взрыв"
+    ],
+    "clips": []
+  },
+  {
+    "id": "682aee22f637373c60529bdd05c1bc2e",
+    "provider": "rutube",
+    "title": "Галилео | Парашют ✈️ Parachute",
+    "source": "Галилео",
+    "duration": 278,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/49/ed/49edb618f4bf5f8431b79006138b60a9.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "парашют",
+      "сопротивление воздуха",
+      "падение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "5a5d50be33bba65f5a6182b658005a87",
+    "provider": "rutube",
+    "title": "Галилео | История изобретения лампочки",
+    "source": "Галилео",
+    "duration": 267,
+    "poster": "https://pic.rtbcdn.ru/video/2025-12-08/00/c9/00c9e9e9d1091af2b9683c901a6e5c4f.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "лампочка",
+      "электричество",
+      "изобретение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "1e42913421cd87d06b6b65b102b30166",
+    "provider": "rutube",
+    "title": "История изобретения микроволновки ♨ Галилео | 3 сезон",
+    "source": "Галилео",
+    "duration": 271,
+    "poster": "https://pic.rtbcdn.ru/video/2026-10-18/85/8e/858e0bc790aa52bb2836b23ac748f4c5.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "микроволновка",
+      "радиоволны",
+      "изобретение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "c9ce967d227334aff7dbd8f77ebef747",
+    "provider": "rutube",
+    "title": "Галилео 🥶 История изобретения кондиционера",
+    "source": "Галилео",
+    "duration": 257,
+    "poster": "https://pic.rtbcdn.ru/video/2025-10-06/8a/17/8a171f1176fed188a8e0bdb8457ddc5c.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "кондиционер",
+      "охлаждение",
+      "изобретение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "487052bd42c8398d9c30c6c1aa1b794d",
+    "provider": "rutube",
+    "title": "Галилео ☔ Куда уходит вода после дождей?",
+    "source": "Галилео",
+    "duration": 325,
+    "poster": "https://pic.rtbcdn.ru/video/2025-01-13/6c/a4/6ca4dbb080819688451a73e59cd09418.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "вода",
+      "дождь",
+      "круговорот воды"
+    ],
+    "clips": []
+  },
+  {
+    "id": "3db6e653f7a18b1a01b198321c6c5419",
+    "provider": "rutube",
+    "title": "Галилео 🥶 Как устроен автомат для изготовления льда?",
+    "source": "Галилео",
+    "duration": 191,
+    "poster": "https://pic.rtbcdn.ru/video/2025-10-31/47/b4/47b40926c44d7d0893269e2fc10b7690.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "лёд",
+      "замерзание",
+      "автомат"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b6bdcd0a8164bc2f1f6cd2c839198a35",
+    "provider": "rutube",
+    "title": "Галилео. Бронестёкла  Bulletproof glass",
+    "source": "Галилео",
+    "duration": 404,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/5e/c7/5ec742eb9c692bb1cd24f542088464e4.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "стекло",
+      "прочность",
+      "бронестекло"
+    ],
+    "clips": []
+  },
+  {
+    "id": "fd1c49ff58047b4ae31313496df6c12b",
+    "provider": "rutube",
+    "title": "Галилео. Телескопы  Telescopes",
+    "source": "Галилео",
+    "duration": 388,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/74/9c/749cb07a75a6642561181770201df46c.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "телескоп",
+      "линзы",
+      "оптика"
+    ],
+    "clips": []
+  },
+  {
+    "id": "b1e517784f54f64eb2dae0ac3fb8156f",
+    "provider": "rutube",
+    "title": "Галилео. Вариоизображение",
+    "source": "Галилео",
+    "duration": 512,
+    "poster": "https://pic.rtbcdn.ru/video/2024-09-30/97/89/9789ab6b9d0b75efe1b1f20b090fa937.jpg",
+    "rank": 6.5,
+    "age_min": 9,
+    "topics": [
+      "линза",
+      "оптика",
+      "иллюзия"
     ],
     "clips": []
   },
@@ -823,6 +1223,86 @@
       "пар",
       "конденсируется",
       "центры парообразования"
+    ],
+    "clips": []
+  },
+  {
+    "id": "ae9a0a2226c0fae6efa83c66fd0c88a9",
+    "provider": "rutube",
+    "title": "Научпок - Почему нас укачивает",
+    "source": "Научпок",
+    "duration": 108,
+    "poster": "https://pic.rtbcdn.ru/video/ba/04/ba04e0a3ac77d70a4fbdcda6d16e9b3a.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "вестибулярный аппарат",
+      "укачивание",
+      "движение"
+    ],
+    "clips": []
+  },
+  {
+    "id": "04adfd48ceeaae1a0127d5d5169cf339",
+    "provider": "rutube",
+    "title": "Научпок - Можно ли доверять своим глазам",
+    "source": "Научпок",
+    "duration": 115,
+    "poster": "https://pic.rtbcdn.ru/video/39/82/3982c8f7829e1224035215f600811437.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "зрение",
+      "иллюзии",
+      "восприятие"
+    ],
+    "clips": []
+  },
+  {
+    "id": "cc2524e2033e2e151e7bbac498a9bed6",
+    "provider": "rutube",
+    "title": "Научпок - Наука и супергерои",
+    "source": "Научпок",
+    "duration": 153,
+    "poster": "https://pic.rtbcdn.ru/video/a2/a5/a2a5919515efd763eaea1145078fb95e.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "супергерои",
+      "физика",
+      "наука"
+    ],
+    "clips": []
+  },
+  {
+    "id": "898cc7a2956bbbc5cc2978e3b84bf52b",
+    "provider": "rutube",
+    "title": "Научпок - Курица или яйцо",
+    "source": "Научпок",
+    "duration": 224,
+    "poster": "https://pic.rtbcdn.ru/video/65/a7/65a71c329adb3fe111f5ab468e79ba35.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "логика",
+      "яйцо",
+      "курица"
+    ],
+    "clips": []
+  },
+  {
+    "id": "8efe69cdf790010aea3a35932ff799e5",
+    "provider": "rutube",
+    "title": "Научпок - Почему картины за нами следят",
+    "source": "Научпок",
+    "duration": 244,
+    "poster": "https://pic.rtbcdn.ru/video/a0/78/a07878dd4a46ab356c9b1e895c323c32.jpg",
+    "rank": 5.5,
+    "age_min": 9,
+    "topics": [
+      "восприятие",
+      "взгляд",
+      "иллюзия"
     ],
     "clips": []
   },

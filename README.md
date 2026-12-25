@@ -36,7 +36,8 @@
   очки факультета, кнопка «Ответил» у вопросов.
 - Прогресс и профили («Я» / «Сын») — в `localStorage`, без сервера.
 
-Профиль «Сын»: `maxAgeMin = 9` (фильтр по `age_min` из №17) → в ленте 186 видео из 346.
+Профиль «Сын»: `maxAgeMin = 9` (фильтр по `age_min`) → в ленте 216 видео из 376
+(GetAClass 346, Галилео 25, Научпок 5; реестр источников — `data/sources.json`).
 
 ---
 
@@ -77,7 +78,7 @@
 
 | Файл | Роль |
 |---|---|
-| `videos.json` | Пул (346): `id` (Rutube 32 hex), `provider`, `title`, `source`, `duration` (сек), `poster`, `rank` (final_score №17), `age_min`, `topics[]`, `questions?[]`, `clips[]` |
+| `videos.json` | Пул (376): `id` (Rutube 32 hex), `provider`, `title`, `source`, `duration` (сек), `poster`, `rank` (final_score №17), `age_min`, `topics[]`, `questions?[]`, `clips[]` |
 | `config.json` | `{ "topShuffleN": 12 }` — размер перемешиваемой верхушки ленты |
 | `profiles.json` | `me` (без фильтра), `son` (`maxAgeMin: 9`, `house: "gryffindor"`) |
 
@@ -89,9 +90,9 @@
 
 | Файл | Роль |
 |---|---|
-| `scripts/validate-data.mjs` | ajv (draft 2020-12) для videos/config/profiles + инварианты клипов и уникальность `id` |
+| `scripts/validate-data.mjs` | ajv (draft 2020-12) для videos/config/profiles/sources + инварианты клипов и уникальность `id` |
 | `scripts/import-videos.mjs` | ранжир №17 + канал Rutube 36605448 (название+длительность) → `data/videos.json`; сохраняет `clips`/`questions`; `--dry`, `--ranked`, `--out` |
-| `scripts/unit.test.mjs` | 22 теста (node:test): нормализация, ключи, URL, стоп клипа, порядок ленты, прогресс/очки, CSV |
+| `scripts/unit.test.mjs` | 23 теста (node:test): нормализация, ключи, URL, стоп клипа, порядок ленты, прогресс/очки, CSV |
 
 ### Схема прогресса (localStorage `physicsVideosProgress`)
 

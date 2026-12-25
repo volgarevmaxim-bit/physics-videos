@@ -14,11 +14,12 @@ physics-videos/
 │   ├── state.js                  # прогресс в localStorage: completed/liked/quizDone/fullWatched/points
 │   └── quiz.js                   # <details> «Обсудить» + кнопка «Ответил»
 ├── data/
-│   ├── videos.json               # пул 346 (GetAClass): id, provider, title, source, duration, poster,
-│   │                             #   rank, age_min, topics, questions?, clips[]
+│   ├── videos.json               # пул 376 (GetAClass 346, Галилео 25, Научпок 5): id, provider, title, source,
+│   │                             #   duration, poster, rank, age_min, topics, questions?, clips[]
+│   ├── sources.json              # реестр источников: id, name, provider, channel_id, channel_url, caution, note
 │   ├── config.json               # { topShuffleN: 12 } — размер перемешиваемой верхушки ленты
 │   └── profiles.json             # me (без фильтра) / son (maxAgeMin 9, house gryffindor)
-├── schemas/                      # 4 JSON Schema (draft 2020-12): videos, config, profiles, progress
+├── schemas/                      # 5 JSON Schema (draft 2020-12): videos, config, profiles, progress, sources
 ├── scripts/
 │   ├── validate-data.mjs         # ajv-валидация + инварианты клипов и уникальность id
 │   ├── import-videos.mjs         # ranked №17 + Rutube канал → data/videos.json (+ CLI: --dry, --ranked, --out)

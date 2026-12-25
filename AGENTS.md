@@ -58,8 +58,11 @@
   (`GetAClassVideo/output/stage3_ranked.csv`, verdict yes/borderline) через `scripts/import-videos.mjs`:
   сопоставление по нормализованному названию + длительности, подтягиваются id, duration, thumbnail_url,
   rank = final_score, age_min, topics = первые 4 concepts. Ручные поля (clips, questions) сохраняются.
-- Новые источники — вручную (Галилео, Научпок, перезаливы «Как это сделано»), тот же формат записи + `source`;
-  `id` — по провайдеру (Rutube 32 hex). Записи, которых нет в ранжире, импортёр не трогает.
+- Новые источники — вручную, тот же формат записи + `source`; `id` — по провайдеру (Rutube 32 hex).
+  Реестр — `data/sources.json` (id, name, provider, channel_id, channel_url, caution, note).
+  В пуле: GetAClass 346, Галилео 25 (канал 295566, опыты и техника 3–8 мин, формальный PG 12),
+  Научпок 5 (канал 779886, 22 ролика). «Как это сделано» (перезаливы, канал 14168658, 7–23 мин) — в реестре,
+  в пул не добавлен: нужна нарезка клипов. Записи, которых нет в ранжире, импортёр не трогает.
 - Rutube API (`/api/search/video/`, `/api/video/person/{author}/`, `/api/play/options/{id}/`) — только для импорта
   и проверки конкретных видео (User-Agent обязателен); поиск новых источников — по решению пользователя.
 - Клипы: `clips: [{start, end, type, title, origin: manual|vlm, confidence?, reviewed}]`. Длина 120–420 с — ориентир

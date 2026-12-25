@@ -1,0 +1,38 @@
+[
+  {
+    "id": "getaclass",
+    "name": "GetAClass",
+    "provider": "rutube",
+    "channel_id": "36605448",
+    "channel_url": "https://rutube.ru/channel/36605448/",
+    "caution": false,
+    "note": "основной пул — ранжир №17 GetAClassVideo (stage3_ranked.csv, verdict yes/borderline)"
+  },
+  {
+    "id": "galileo",
+    "name": "Галилео",
+    "provider": "rutube",
+    "channel_id": "295566",
+    "channel_url": "https://rutube.ru/channel/295566/",
+    "caution": true,
+    "note": "на канале 240 роликов, 3–8 мин; формальный PG 12 — смотреть перед показом; отбирать опыты и технику; в пуле 25"
+  },
+  {
+    "id": "nauchpok",
+    "name": "Научпок",
+    "provider": "rutube",
+    "channel_id": "779886",
+    "channel_url": "https://rutube.ru/channel/779886/",
+    "caution": true,
+    "note": "на канале 22 ролика, 1,5–5 мин; физика не всегда — отбирать; в пуле 5"
+  },
+  {
+    "id": "kak-eto-sdelano",
+    "name": "Как это сделано",
+    "provider": "rutube",
+    "channel_id": "14168658",
+    "channel_url": "https://rutube.ru/channel/14168658/",
+    "caution": true,
+    "note": "перезаливы, 7–23 мин, клипы не размечены, права проверить — в пуле пока нет"
+  }
+]
