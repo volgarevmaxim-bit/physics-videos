@@ -123,6 +123,17 @@
   + `schemas/sources.schema.json`, валидируется в `npm run validate`.
 - Пул: 376 видео (GetAClass 346, Галилео 25, Научпок 5); профиль «Сын» (maxAgeMin 9) — 216.
 
+## [0.4.2] - 2026-12-25
+
+### Добавлено
+
+- «Как это сделано»: 2 эпизода сериала Discovery «Как это сделано?» (канал «Образовач», 2006):
+  1 сезон 1 серия (вторсырьё, фейерверки, плазменные ТВ, рельсы, картриджи) и 1 сезон 6 серия
+  (бетон, мобильный телефон, лампочка, сталь, дорожное движение) — по 5 клипов на эпизод (247–385 с),
+  разметка по транскрипту (faster-whisper), + вопросы.
+- Пул: 378 (GetAClass 346, Галилео 25, Научпок 5, Как это сделано 2); карточек в ленте 386 (14 видео с клипами).
+
+[0.4.2]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.2
 [0.4.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.1
 [0.4.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.4.0
 [0.3.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.1

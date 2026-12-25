@@ -36,8 +36,8 @@
   очки факультета, кнопка «Ответил» у вопросов.
 - Прогресс и профили («Я» / «Сын») — в `localStorage`, без сервера.
 
-Профиль «Сын»: `maxAgeMin = 9` (фильтр по `age_min`) → в ленте 216 видео из 376
-(GetAClass 346, Галилео 25, Научпок 5; реестр источников — `data/sources.json`).
+Профиль «Сын»: `maxAgeMin = 9` (фильтр по `age_min`) → в ленте 218 видео из 378
+(GetAClass 346, Галилео 25, Научпок 5, Как это сделано 2; реестр источников — `data/sources.json`).
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Файл | Роль |
 |---|---|
-| `videos.json` | Пул (376): `id` (Rutube 32 hex), `provider`, `title`, `source`, `duration` (сек), `poster`, `rank` (final_score №17), `age_min`, `topics[]`, `questions?[]`, `clips[]` |
+| `videos.json` | Пул (378): `id` (Rutube 32 hex), `provider`, `title`, `source`, `duration` (сек), `poster`, `rank` (final_score №17), `age_min`, `topics[]`, `questions?[]`, `clips[]` |
 | `config.json` | `{ "topShuffleN": 12 }` — размер перемешиваемой верхушки ленты |
 | `profiles.json` | `me` (без фильтра), `son` (`maxAgeMin: 9`, `house: "gryffindor"`) |
 

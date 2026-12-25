@@ -14,7 +14,7 @@ physics-videos/
 │   ├── state.js                  # прогресс в localStorage: completed/liked/quizDone/fullWatched/points
 │   └── quiz.js                   # <details> «Обсудить» + кнопка «Ответил»
 ├── data/
-│   ├── videos.json               # пул 376 (GetAClass 346, Галилео 25, Научпок 5): id, provider, title, source,
+│   ├── videos.json               # пул 378 (GetAClass 346, Галилео 25, Научпок 5, Как это сделано 2): id, provider, title, source,
 │   │                             #   duration, poster, rank, age_min, topics, questions?, clips[]
 │   ├── sources.json              # реестр источников: id, name, provider, channel_id, channel_url, caution, note
 │   ├── config.json               # { topShuffleN: 12 } — размер перемешиваемой верхушки ленты
