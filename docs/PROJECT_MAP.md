@@ -23,6 +23,8 @@ physics-videos/
 │   ├── validate-data.mjs         # ajv-валидация + инварианты клипов и уникальность id
 │   ├── import-videos.mjs         # ranked №17 + Rutube канал → data/videos.json (+ CLI: --dry, --ranked, --out)
 │   └── unit.test.mjs             # 22 теста (node --test): core, state, CSV/нормализация
+├── tools/
+│   └── marker.html               # страница-маркер: начало/конец клипа → секунды + JSON (вне бандла, inline JS)
 ├── docs/                         # PROJECT_MAP.md, DECISIONS.md, ТЗ_лента_v2.md, ТЗ_лента_разбор.md
 └── package.json, vite.config.js, CHANGELOG.md, README.md, AGENTS.md
 ```
@@ -42,7 +44,8 @@ physics-videos/
 ## Поток данных
 
 `GetAClassVideo/output/stage3_ranked.csv` + Rutube канал 36605448 → `npm run import` → `data/videos.json` →
-`npm run validate` → commit/push → Pages. Клипы дописываются в `clips[]` (вручную/по субтитрам/VLM после проверки).
+`npm run validate` → commit/push → Pages. Клипы и вопросы дописываются вручную по субтитрам (VTT №17; помогает
+`tools/marker.html`), VLM-клипы — после проверки (`reviewed: true`).
 
 ## Прогресс (localStorage `physicsVideosProgress`)
 

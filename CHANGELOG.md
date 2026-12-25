@@ -86,7 +86,22 @@
   (+ тесты), `.github/workflows/update-available.yml`, `src/scheduler.js`, `src/seed.js`.
 - Обязательный квиз-блок и подписи-«двусловники» прежнего списка.
 
-[0.3.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.0
+## [0.3.1] - 2026-12-25
 
-[0.1.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.1.0
+### Добавлено
+
+- Клипы: размечено ещё 7 роликов по субтитрам VTT №17 (всего 12 из цели 10–15): Инерция, Гидростатический
+  парадокс, Закон Архимеда, Закон рычага, Дуть в свои паруса ● 1, Картезианский водолаз, Чудесная кружка
+  Пифагора; у них же добавлены вопросы «Обсудить» (по 2 на ролик).
+- `tools/marker.html` — страница-маркер для ручной разметки клипов (id Rutube → «Начало»/«Конец» → секунды + JSON,
+  список размеченного за сессию); вне Vite-бандла, доступна на Pages `/tools/marker.html`.
+
+### Изменено
+
+- `AGENTS.md` переписан под v0.3.0–v0.3.1 (лента, клипы, импортёр, субтитры, marker); черновик
+  `docs/AGENTS_predlog_v0.3.md` применён и удалён.
+
+[0.3.1]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.1
+[0.3.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.3.0
 [0.2.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.2.0
+[0.1.0]: https://github.com/volgarevmaxim-bit/physics-videos/releases/tag/v0.1.0

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Маркер клипов — physics-videos</title>
+<style>
+  :root {
+    --accent: #3b82f6;
+    --gold: #f0c24b;
+    --bg: #0b0b0f;
+    --card: #16161d;
+    --line: #2a2a36;
+    --muted: #9aa0b4;
+    --ok: #4ade80;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: #eee; font-family: "Segoe UI", Arial, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 14px 16px 40px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; }
+  .hint { color: var(--muted); font-size: 0.86rem; margin: 0 0 12px; line-height: 1.35; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  input[type="text"], input[type="number"], select {
+    background: var(--card); color: #eee; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; font-size: 0.95rem; min-width: 0;
+  }
+  input[type="text"]:focus, input[type="number"]:focus, select:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+  #videoInput { flex: 1 1 320px; }
+  button {
+    background: var(--card); color: #eee; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 12px; font-size: 0.95rem; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button:active { transform: translateY(1px); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 14px; margin-top: 12px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .video-box { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
+  .video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video-box .placeholder {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 0.9rem; padding: 16px; text-align: center;
+  }
+  .video-box.has-video .placeholder { display: none; }
+  .timebar { display: flex; align-items: baseline; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+  .big-time { font-size: 2.1rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--gold); min-width: 92px; }
+  .muted { color: var(--muted); font-size: 0.85rem; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .panel h2 { font-size: 0.95rem; margin: 0; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+  .field { display: flex; gap: 8px; align-items: center; }
+  .field label { flex: 0 0 78px; color: var(--muted); font-size: 0.86rem; }
+  .field input[type="number"] { width: 92px; }
+  .field input[type="text"], .field select { flex: 1 1 auto; }
+  .clip-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .clip-buttons button { padding: 12px 8px; font-size: 1rem; font-weight: 600; }
+  #jsonOut {
+    width: 100%; min-height: 116px; background: #0f0f14; color: #cfe3ff; border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px; font-family: Consolas, Menlo, monospace; font-size: 0.82rem; resize: vertical;
+  }
+  .ok { color: var(--ok); }
+  .clips-list { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+  .clips-list .clip-item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+    font-size: 0.84rem; display: flex; gap: 8px; align-items: center; justify-content: space-between;
+  }
+  .clips-list .clip-item code { color: #cfe3ff; overflow-wrap: anywhere; }
+  .clips-list button { padding: 4px 8px; font-size: 0.8rem; }
+  kbd { background: #22222c; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Маркер клипов</h1>
+  <p class="hint">
+    Страница для ручной разметки клипов в <code>data/videos.json</code>: вставь id или ссылку Rutube → «Загрузить» →
+    на нужном слове жми «Начало» (<kbd>[</kbd>) и «Конец» (<kbd>]</kbd>) → скопируй JSON в <code>clips[]</code> видео.
+    Пробел — пауза/плей, <kbd>←</kbd>/<kbd>→</kbd> — ±1 с.
+  </p>
+
+  <div class="row">
+    <input id="videoInput" type="text" placeholder="Rutube id (32 hex) или https://rutube.ru/video/…/" autocomplete="off">
+    <button id="loadBtn" class="primary">Загрузить</button>
+  </div>
+
+  <div class="layout">
+    <section>
+      <div class="video-box" id="videoBox">
+        <div class="placeholder" id="placeholder">Вставь id видео и нажми «Загрузить»</div>
+        <iframe id="player" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="origin"></iframe>
+      </div>
+      <div class="timebar">
+        <span class="big-time" id="bigTime">0:00</span>
+        <button id="playBtn" disabled>▶ Пуск</button>
+        <button id="minusBtn" disabled>−1 с</button>
+        <button id="plusBtn" disabled>+1 с</button>
+        <span class="muted" id="status">плеер не загружен</span>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <h2>Клип</h2>
+      <div class="clip-buttons">
+        <button id="startBtn" disabled>⟵ Начало</button>
+        <button id="endBtn" disabled>Конец ⟶</button>
+      </div>
+      <div class="field">
+        <label for="startIn">начало</label>
+        <input id="startIn" type="number" min="0" step="1" value="0">
+        <span class="muted">с</span>
+      </div>
+      <div class="field">
+        <label for="endIn">конец</label>
+        <input id="endIn" type="number" min="1" step="1" value="0">
+        <span class="muted">с</span>
+      </div>
+      <div class="muted" id="lenOut">длина —</div>
+      <div class="field">
+        <label for="titleIn">название</label>
+        <input id="titleIn" type="text" placeholder="Опыты: …">
+      </div>
+      <div class="field">
+        <label for="typeIn">тип</label>
+        <select id="typeIn">
+          <option value="demo">demo</option>
+          <option value="demo_plus_explain">demo_plus_explain</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="reviewedIn">reviewed</label>
+        <input id="reviewedIn" type="checkbox" checked>
+      </div>
+      <textarea id="jsonOut" readonly></textarea>
+      <div class="row">
+        <button id="copyJsonBtn">Копировать JSON</button>
+        <button id="saveClipBtn">➕ В список</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="clipsWrap" style="display:none">
+    <h2 style="font-size:0.95rem;color:var(--muted);margin:18px 0 4px;">Размеченные в этой сессии</h2>
+    <div class="clips-list" id="clipsList"></div>
+    <div class="row" style="margin-top:8px">
+      <button id="copyAllBtn">Копировать всё</button>
+      <button id="clearAllBtn">Очистить список</button>
+    </div>
+    <textarea id="allOut" readonly style="display:none;width:100%;min-height:120px;margin-top:8px;background:#0f0f14;color:#cfe3ff;border:1px solid var(--line);border-radius:8px;padding:8px;font-family:Consolas,Menlo,monospace;font-size:0.82rem"></textarea>
+  </div>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const player = $('player');
+  const videoBox = $('videoBox');
+  const placeholder = $('placeholder');
+  const bigTime = $('bigTime');
+  const status = $('status');
+
+  let videoId = '';
+  let ready = false;
+  let playing = false;
+  let curTime = 0;
+  let lastTimeAt = 0;
+  let tick = null;
+  let sessionClips = [];
+
+  const STORAGE_KEY = 'physicsVideosMarker';
+
+  const fmt = (t) => {
+    t = Math.max(0, Math.round(Number(t) || 0));
+    return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+  };
+
+  const parseId = (raw) => {
+    const s = String(raw || '').trim();
+    const hex = s.match(/[0-9a-fA-F]{32}/);
+    if (hex) return hex[0].toLowerCase();
+    const yt = s.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+    if (yt) return yt[1];
+    return '';
+  };
+
+  function send(type, data = {}) {
+    if (!videoId || !player.contentWindow) return;
+    player.contentWindow.postMessage(JSON.stringify({ type, data }), '*');
+  }
+
+  function seek(sec) {
+    curTime = Math.max(0, sec);
+    bigTime.textContent = fmt(curTime);
+    send('player:setCurrentTime', { time: Math.round(curTime) });
+    render();
+  }
+
+  function setReady(v) {
+    ready = v;
+    for (const id of ['playBtn', 'minusBtn', 'plusBtn', 'startBtn', 'endBtn']) $(id).disabled = !v;
+    status.textContent = v ? 'плеер готов' : 'плеер не загружен';
+    status.classList.toggle('ok', !!v);
+  }
+
+  window.addEventListener('message', (ev) => {
+    if (!/^https:\/\/(www\.)?rutube\.ru$/.test(ev.origin)) return;
+    if (ev.source !== player.contentWindow) return;
+    let msg = ev.data;
+    if (typeof msg === 'string') { try { msg = JSON.parse(msg); } catch { return; } }
+    if (!msg || typeof msg !== 'object') return;
+    const d = msg.data || {};
+    switch (msg.type) {
+      case 'player:ready':
+        setReady(true);
+        break;
+      case 'player:changeState': {
+        const s = String(d.state || '');
+        if (s === 'playing') { playing = true; $('playBtn').textContent = '⏸ Пауза'; }
+        else if (s === 'paused' || s === 'pause' || s === 'stopped' || s === 'completed') {
+          playing = false; $('playBtn').textContent = '▶ Пуск';
+        }
+        break;
+      }
+      case 'player:currentTime': {
+        const t = Number(d.time ?? d.currentTime);
+        if (Number.isFinite(t)) {
+          curTime = t;
+          lastTimeAt = Date.now();
+          bigTime.textContent = fmt(t);
+        }
+        break;
+      }
+      case 'player:error':
+        status.textContent = 'ошибка плеера (ролик недоступен?)';
+        status.classList.remove('ok');
+        break;
+      default:
+        break;
+    }
+  });
+
+  function load(raw) {
+    const id = parseId(raw);
+    if (!id) { status.textContent = 'не понял id — нужен 32 hex или ссылка Rutube'; return; }
+    videoId = id;
+    ready = false;
+    playing = false;
+    curTime = 0;
+    setReady(false);
+    videoBox.classList.add('has-video');
+    $('videoInput').value = raw.trim();
+    localStorage.setItem(STORAGE_KEY, videoId);
+    player.src = `https://rutube.ru/play/embed/${videoId}?autoplay=true`;
+    bigTime.textContent = '0:00';
+    status.textContent = 'загружаю…';
+    render();
+  }
+
+  // Часы: если плеер молчит (реклама/буфер), двигаем время сами, пока играет.
+  if (tick) clearInterval(tick);
+  tick = setInterval(() => {
+    if (!playing || !ready) return;
+    const now = Date.now();
+    if (now - lastTimeAt > 1200) curTime += 0.25;
+  }, 250);
+
+  function clipObj() {
+    const obj = {
+      start: Math.max(0, Math.round(Number($('startIn').value) || 0)),
+      end: Math.max(0, Math.round(Number($('endIn').value) || 0)),
+      type: $('typeIn').value,
+      title: $('titleIn').value.trim(),
+      origin: 'manual',
+      reviewed: $('reviewedIn').checked,
+    };
+    if (!obj.title) delete obj.title;
+    return obj;
+  }
+
+  function render() {
+    const c = clipObj();
+    const len = c.end - c.start;
+    const lenEl = $('lenOut');
+    if (len > 0) {
+      const warn = len < 120 || len > 420 ? ' ⚠ вне 120–420 с' : '';
+      lenEl.textContent = `длина ${fmt(len)} (${len} с)${warn}`;
+      lenEl.style.color = warn ? 'var(--gold)' : 'var(--muted)';
+    } else {
+      lenEl.textContent = 'длина —';
+      lenEl.style.color = 'var(--muted)';
+    }
+    $('jsonOut').value = JSON.stringify(c);
+    renderClips();
+  }
+
+  function renderClips() {
+    const wrap = $('clipsWrap');
+    const list = $('clipsList');
+    wrap.style.display = sessionClips.length ? 'block' : 'none';
+    list.innerHTML = '';
+    for (let i = 0; i < sessionClips.length; i++) {
+      const it = sessionClips[i];
+      const div = document.createElement('div');
+      div.className = 'clip-item';
+      const code = document.createElement('code');
+      code.textContent = `${it.title || it.video}: ${fmt(it.clip.start)}–${fmt(it.clip.end)} (${it.clip.end - it.clip.start} с)`;
+      const btn = document.createElement('button');
+      btn.textContent = '✕';
+      btn.title = 'убрать';
+      btn.addEventListener('click', () => { sessionClips.splice(i, 1); renderClips(); });
+      div.append(code, btn);
+      list.appendChild(div);
+    }
+  }
+
+  async function copy(text, btn) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch { /* noop */ }
+      ta.remove();
+    }
+    const old = btn.textContent;
+    btn.textContent = 'Скопировано ✓';
+    setTimeout(() => { btn.textContent = old; }, 1200);
+  }
+
+  // --- UI ---
+  $('loadBtn').addEventListener('click', () => load($('videoInput').value));
+  $('videoInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') load($('videoInput').value); });
+  $('playBtn').addEventListener('click', () => { if (playing) send('player:pause'); else send('player:play'); });
+  $('minusBtn').addEventListener('click', () => seek(Math.max(0, Math.floor(curTime) - 1)));
+  $('plusBtn').addEventListener('click', () => seek(Math.floor(curTime) + 1));
+  $('startBtn').addEventListener('click', () => { $('startIn').value = Math.max(0, Math.floor(curTime)); render(); });
+  $('endBtn').addEventListener('click', () => { $('endIn').value = Math.ceil(curTime); render(); });
+  for (const id of ['startIn', 'endIn', 'titleIn', 'typeIn', 'reviewedIn']) {
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  }
+  $('copyJsonBtn').addEventListener('click', (e) => copy($('jsonOut').value, e.currentTarget));
+  $('saveClipBtn').addEventListener('click', () => {
+    const c = clipObj();
+    if (!(c.end > c.start)) { status.textContent = 'сначала поставь начало и конец'; return; }
+    const known = (window.__videos || {})[videoId];
+    sessionClips.push({ video: videoId, title: known || c.title || videoId, clip: c });
+    renderClips();
+    $('startIn').value = 0; $('endIn').value = 0; $('titleIn').value = '';
+    render();
+  });
+  $('copyAllBtn').addEventListener('click', (e) => {
+    const text = sessionClips.map((it) => JSON.stringify({ video: it.video, title: it.title, clip: it.clip })).join('\n');
+    copy(text, e.currentTarget);
+  });
+  $('clearAllBtn').addEventListener('click', () => { sessionClips = []; renderClips(); });
+
+  document.addEventListener('keydown', (e) => {
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement && document.activeElement.tagName)) return;
+    if (!videoId) return;
+    if (e.code === 'Space') { e.preventDefault(); if (playing) send('player:pause'); else send('player:play'); }
+    else if (e.key === '[') { $('startIn').value = Math.max(0, Math.floor(curTime)); render(); }
+    else if (e.key === ']') { $('endIn').value = Math.ceil(curTime); render(); }
+    else if (e.key === 'ArrowLeft') { seek(Math.max(0, Math.floor(curTime) - 1)); }
+    else if (e.key === 'ArrowRight') { seek(Math.floor(curTime) + 1); }
+  });
+
+  // автозагрузка прошлого id
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) { $('videoInput').value = saved; load(saved); }
+
+  // Справочник id → название (если рядом лежит data/videos.json)
+  fetch('../data/videos.json').then((r) => (r.ok ? r.json() : [])).then((vids) => {
+    const map = {};
+    for (const v of vids || []) map[v.id] = v.title;
+    window.__videos = map;
+  }).catch(() => {});
+
+  render();
+})();
+</script>
+</body>
+</html>
